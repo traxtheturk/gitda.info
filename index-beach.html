@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gitda.info: What can your employer afford to pay you?</title>
+<meta name="description" content="We read public companies' own financial reports and work out what raise each one can afford while staying profitable. Plain math, public sources, and letters to start organizing.">
+<style>
+  :root{--bg:#0b1a22;--bg2:#10222c;--card:rgba(255,255,255,.04);--line:rgba(255,255,255,.10);
+        --ink:#f3f4ec;--muted:#9fb7bd;--accent:#eba94e;--accent2:#ffcf7a;--accent-soft:rgba(235,169,78,.12)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+    background:radial-gradient(900px 520px at 50% -120px,rgba(235,169,78,.30),transparent 70%),
+               radial-gradient(600px 400px at 100% 40%,rgba(40,160,190,.08),transparent 70%)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  header.top{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(11,26,34,.8);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:8px}
+  .brand{font:800 20px/1 system-ui,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+  .brand span{color:var(--accent)}
+  nav a{font:500 14px system-ui,sans-serif;color:var(--muted);text-decoration:none;margin-left:20px;transition:color .2s}
+  nav a:hover{color:var(--ink)}
+  h1,h2,h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.1;letter-spacing:-.03em}
+  h1{font-size:clamp(40px,7vw,76px);font-weight:800;margin:72px 0 18px;
+     background:linear-gradient(180deg,#f6f0e3 30%,#cdb88b);-webkit-background-clip:text;background-clip:text;color:transparent}
+  h2{font-size:clamp(28px,4vw,40px);font-weight:750;margin:88px 0 14px}
+  h3{font-size:20px;margin:26px 0 8px}
+  .lead{font-size:20px;color:var(--muted);max-width:680px}
+  .hero-stat{margin:40px 0 8px;padding:28px 30px;border-radius:18px;border:1px solid rgba(235,169,78,.35);
+     background:linear-gradient(135deg,rgba(235,169,78,.16),rgba(235,169,78,.03));box-shadow:0 0 80px -20px rgba(235,169,78,.55)}
+  .hero-stat .num{font:800 clamp(44px,8vw,84px)/1 system-ui,sans-serif;letter-spacing:-.04em;color:var(--accent2);font-variant-numeric:tabular-nums}
+  .hero-stat .cap{color:var(--muted);margin-top:6px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:18px 0;
+        transition:border-color .25s,transform .25s,box-shadow .25s}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0}
+  .pillars .card{margin:0}
+  .pillars.three{grid-template-columns:repeat(3,1fr)}
+  .pillars.three .card{font-size:18px;line-height:1.5}
+  .pillars.three b{font:750 20px/1.25 system-ui,sans-serif;color:var(--ink);text-transform:none;letter-spacing:-.01em;margin:0 0 6px}
+  .stepnum{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;
+     background:var(--accent);color:#111;font:800 19px system-ui,sans-serif;box-shadow:0 0 22px -4px var(--accent)}
+  .pillars .card:hover{border-color:rgba(235,169,78,.45);transform:translateY(-3px);box-shadow:0 18px 50px -24px rgba(235,169,78,.6)}
+  .pillars b{font:700 14px system-ui,sans-serif;color:#ffcf7a;display:block;margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0}
+  .steps li{counter-increment:s;position:relative;padding:0 0 18px 50px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
+     background:var(--accent);color:#111;font:800 15px/32px system-ui,sans-serif;text-align:center;box-shadow:0 0 18px rgba(235,169,78,.6)}
+  .formula{font:14.5px/1.5 ui-monospace,Menlo,Consolas,monospace;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--accent2)}
+  table{width:100%;border-collapse:collapse;font:15.5px/1.4 system-ui,sans-serif}
+  th{font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+  td,th{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr.row{cursor:pointer;transition:background .2s}
+  tr.row:hover td{background:rgba(235,169,78,.07)}
+  .rank{color:var(--muted);width:32px}
+  .ask{font-weight:800;color:var(--accent2);font-size:17px}
+  .tick{color:#7fb3bd;font-size:13px}
+  .scroll{overflow-x:auto}
+  .btn{display:inline-block;font:700 15px system-ui,sans-serif;background:var(--accent);color:#111;text-decoration:none;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;
+       box-shadow:0 0 30px -6px rgba(235,169,78,.8);transition:transform .2s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 0 44px -4px rgba(235,169,78,.95)}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.25);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent2)}
+  .btn.sm{padding:7px 14px;font-size:14px}
+  .note{font-size:15px;color:var(--muted)}
+  input{background:rgba(255,255,255,.05)!important;color:var(--ink);border:1px solid var(--line)!important;outline:none;transition:border-color .2s,box-shadow .2s}
+  input:focus{border-color:var(--accent)!important;box-shadow:0 0 0 3px rgba(235,169,78,.25)}
+  label{color:var(--muted)}
+  /* the letter stays paper-white: it's what gets printed */
+  .letter{background:#fbfaf6;color:#1d1f1c;border-radius:10px;padding:40px 44px;font-family:Georgia,"Times New Roman",serif;box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+  .letter h2,.letter h3{color:#1d1f1c}
+  .letter h2{margin-top:0;font-size:28px}
+  .letter .note{color:#5b5f57}
+  .fill{background:#ffe3a8;padding:0 4px;border-radius:3px}
+    .sources li{margin-bottom:6px;font-size:15px}
+  footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 44px;font-size:14px;color:var(--muted)}
+  a{color:var(--accent2)}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto}}
+  @media (max-width:640px){.pillars,.pillars.three{grid-template-columns:1fr}.letter{padding:24px 20px}nav a{margin:0 14px 0 0}.hide-sm{display:none}}
+  @media print{
+    body{background:#fff;color:#000;font-size:12pt}
+    body::before{display:none}
+    body.printing-letter header.top, body.printing-letter main > *:not(#company), body.printing-letter footer,
+    body.printing-letter #company > *:not(.letter){display:none!important}
+    body.printing-letter .letter{box-shadow:none;padding:0;background:#fff}
+    .fill{background:none;border-bottom:1px solid #999}
+  }
+  .navnum{display:inline-flex;width:20px;height:20px;border-radius:50%;align-items:center;justify-content:center;font:800 11px system-ui;background:var(--accent);color:#111;margin-right:7px}
+  .hero{min-height:min(62vh,560px);display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
+  .hero h1{margin-top:40px}
+  .part{padding-top:40px;margin-top:40px;border-top:1px solid var(--line)}
+  .partlabel{display:flex;align-items:center;gap:12px;font:700 14px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+  .part h2{margin:14px 0 14px}
+  .big{font-size:19px;color:var(--muted);max-width:720px}
+  #q{width:100%;font:18px system-ui,sans-serif;padding:15px 16px;border-radius:12px;margin:22px 0 4px}
+  details summary{cursor:pointer;font:700 16px system-ui,sans-serif;color:var(--accent);list-style:none}
+  details summary::before{content:"+ ";}
+  details[open] summary::before{content:"− ";}
+  .calc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 16px;font:14px system-ui,sans-serif}
+  .calc input{width:100%;font:16px system-ui;padding:9px 10px;border-radius:8px;margin-top:4px}
+  .calcout{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--accent-soft);font:16px/1.5 system-ui,sans-serif}
+  b.rights{display:block;font:750 18px system-ui,sans-serif;margin-bottom:6px;color:var(--ink)}
+  .sign{text-align:center;font:800 clamp(30px,5vw,48px) system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink);margin:90px 0 0}
+  .sign span{color:var(--accent)}
+  #company:empty{display:none}
+  @media (max-width:640px){.calc{grid-template-columns:1fr}nav a{margin:0 12px 0 0}}
+  @media print{
+    body.printing-letter *{visibility:hidden}
+    body.printing-letter .letter, body.printing-letter .letter *{visibility:visible}
+    body.printing-letter .letter{position:absolute;left:0;top:0;width:100%}
+  }
+  /* ---------- stage (hero) ---------- */
+  header.top{position:fixed;left:0;right:0;background:transparent;border-bottom-color:transparent;transition:background .3s,border-color .3s}
+  header.top:not(.solid) nav a{color:#fff;text-shadow:0 1px 8px rgba(10,40,60,.45)}
+  header.top:not(.solid) .brand{text-shadow:0 1px 10px rgba(10,40,60,.35)}
+  header.top:not(.solid) .brand span{color:#ff6b4a}
+  header.top.solid{background:rgba(11,26,34,.82);border-bottom-color:var(--line)}
+  .stage{position:relative;height:100vh;min-height:620px;overflow:hidden;display:grid;place-items:center}
+  .land{position:absolute;inset:0;width:100%;height:100%}
+  .land g{will-change:transform}
+  .split{position:relative;width:min(1120px,92vw);height:min(64vh,560px);display:grid;grid-template-columns:44% 56%;
+         border-radius:6px;overflow:visible}
+  .glass{position:relative;border-radius:6px 0 0 6px;background:linear-gradient(160deg,rgba(255,255,255,.30),rgba(255,255,255,.10));
+         backdrop-filter:blur(14px) saturate(1.1);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.45);
+         box-shadow:0 40px 120px -40px rgba(10,50,70,.5)}
+  .word{font:800 clamp(64px,13vw,190px)/.85 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.05em;white-space:nowrap;position:absolute}
+  .word span{display:inline-block;opacity:0;transform:translateY(40px);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .w1{right:.04em;top:12%;line-height:1.18;padding-bottom:.08em;filter:drop-shadow(0 6px 24px rgba(10,60,90,.28));background:linear-gradient(180deg,rgba(255,252,244,.98),rgba(255,244,220,.62));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .w1 span{background:inherit;-webkit-background-clip:text;background-clip:text;padding-bottom:.14em}
+  .w2{left:44%;bottom:12%;line-height:1.1;color:#fffaf0;text-shadow:0 8px 40px rgba(10,60,90,.45)}
+  .w2 span:first-child{color:#ff6b4a}
+  .w1 span:nth-child(1){animation-delay:.10s}.w1 span:nth-child(2){animation-delay:.18s}.w1 span:nth-child(3){animation-delay:.26s}.w1 span:nth-child(4){animation-delay:.34s}.w1 span:nth-child(5){animation-delay:.42s}
+  .w2 span:nth-child(1){animation-delay:.70s}.w2 span:nth-child(2){animation-delay:.78s}.w2 span:nth-child(3){animation-delay:.86s}.w2 span:nth-child(4){animation-delay:.94s}.w2 span:nth-child(5){animation-delay:1.02s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .glasscap{position:absolute;left:8%;bottom:9%;margin:0;font:500 15px/1.5 system-ui,sans-serif;color:#0e3b4a;font-weight:600;max-width:80%;
+            opacity:0;animation:rise .9s 1.3s forwards}
+  .cue{text-shadow:0 2px 12px rgba(0,0,0,.4);white-space:nowrap;text-align:center;position:absolute;bottom:4.5vh;left:0;right:0;width:max-content;margin:0 auto;font:600 15px system-ui,sans-serif;color:#f6f0e3;text-decoration:none;
+       display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0;animation:rise .9s 1.6s forwards}
+  .cue span{font-size:22px;animation:bob 2s 2.4s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(7px)}}
+  .exist{padding:110px 0 30px}
+  .exist h2{font-size:clamp(34px,5.5vw,60px);margin:0 0 34px}
+  .three-big{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+  .three-big li{display:flex;gap:20px;align-items:flex-start;font-size:clamp(19px,2.3vw,24px);line-height:1.45;color:var(--muted);
+                padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+  .three-big b{color:var(--ink)}
+  .three-big .stepnum{flex:none;margin-top:2px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  @media (max-width:760px){
+    .navtxt{display:none}
+    nav a{margin:0 0 0 10px}
+    .navnum{width:28px;height:28px;font-size:13px;margin:0}
+    .w1{font-size:17vw}
+    .w2{font-size:17vw}
+    .split{grid-template-columns:1fr;height:auto;min-height:62vh}
+    .glass{border-radius:6px;min-height:62vh}
+    .w1{left:4%;right:auto;top:14%}
+    .w2{left:30%;bottom:26%}
+    .glasscap{bottom:6%}
+  }
+  @media (prefers-reduced-motion:reduce){.word span,.glasscap,.cue{animation:none;opacity:1;transform:none}.cue span{animation:none}}
+  .share{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+  .share .btn{box-shadow:none}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">gitda<span>.info</span></a>
+    <nav>
+      <a href="#why"><span class="navnum">1</span><span class="navtxt">Company</span></a>
+      <a href="#math"><span class="navnum">2</span><span class="navtxt">Math</span></a>
+      <a href="#letter"><span class="navnum">3</span><span class="navtxt">Letters to Unionize</span></a>
+    </nav>
+  </div>
+</header>
+<section class="stage" id="top" aria-label="gitda.info">
+  <svg class="land" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#4fa9dd"/><stop offset=".45" stop-color="#8fd0ea"/><stop offset=".6" stop-color="#d7eef0"/><stop offset=".62" stop-color="#fbe9c4"/>
+      </linearGradient>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#fffbe6"/><stop offset=".16" stop-color="#fff1b8"/><stop offset=".42" stop-color="#ffd36b" stop-opacity=".5"/><stop offset="1" stop-color="#ffc24a" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb4cf"/><stop offset=".35" stop-color="#1f93b5"/><stop offset="1" stop-color="#0f6a8a"/></linearGradient>
+      <linearGradient id="glint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6cf" stop-opacity=".85"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></linearGradient>
+      <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e4b8"/><stop offset=".5" stop-color="#eccb91"/><stop offset="1" stop-color="#d9ad6c"/></linearGradient>
+      <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a22" stop-opacity="0"/><stop offset="1" stop-color="#0b1a22"/></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <g data-depth="0.05"><circle cx="1120" cy="300" r="300" fill="url(#sun)"/><circle cx="1120" cy="300" r="62" fill="#fffbea"/></g>
+    <g data-depth="0.10">
+      <rect y="555" width="1600" height="345" fill="url(#sea)"/>
+      <path fill="url(#glint)" d="M1085 556 L1155 556 L1210 900 L1030 900Z" opacity=".55"/>
+      <g stroke="#ffffff" stroke-opacity=".35" stroke-width="2" fill="none">
+        <path d="M120 600 h90 M420 620 h140 M760 640 h110 M1300 612 h120 M980 680 h160 M240 700 h130 M1380 690 h90"/>
+      </g>
+    </g>
+    <g data-depth="0.22">
+      <path fill="#ffffff" fill-opacity=".85" d="M0 742 C180 726 300 752 470 738 C640 724 780 756 960 740 C1140 724 1300 754 1600 734 L1600 760 L0 770Z"/>
+    </g>
+    <g data-depth="0.32"><path fill="url(#sand)" d="M0 765 C220 748 420 772 690 758 C960 744 1200 774 1600 752 L1600 900 L0 900Z"/></g>
+    <g data-depth="0.5">
+      <path fill="#4a3524" d="M1408 900 Q1374 665.0 1269 430 L1291 430 Q1410 665.0 1452 900Z"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1392 848 q21 8 42 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1377 796 q20 8 40 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1361 743 q19 8 38 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1346 691 q18 8 35 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1330 639 q16 8 32 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1315 587 q15 8 30 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1300 534 q14 8 28 0"/><path stroke="#00000022" stroke-width="2.5" fill="none" d="M1284 482 q12 8 25 0"/><path fill="#1d3b2f" d="M1280 430 Q1192 376 1095 478 Q1186 401 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1211 333 1111 437 Q1191 358 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1259 315 1191 408 Q1229 340 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1301 322 1268 402 Q1266 347 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1336 309 1341 400 Q1303 334 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1372 320 1426 422 Q1348 345 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1378 368 1461 469 Q1369 393 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1196 413 1126 508 Q1205 438 1280 430Z"/><path fill="#1d3b2f" d="M1280 430 Q1354 406 1437 501 Q1360 431 1280 430Z"/><circle cx="1272" cy="440" r="9" fill="#3a2a1c"/><circle cx="1289" cy="442" r="9" fill="#3a2a1c"/>
+      <path fill="#4a3524" d="M1274 900 Q1262 730.0 1222 560 L1238 560 Q1288 730.0 1306 900Z"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1268 862 q15 5 31 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1262 824 q14 5 29 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1256 787 q14 5 27 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1251 749 q13 5 25 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1245 711 q12 5 23 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1239 673 q11 5 22 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1233 636 q10 5 20 0"/><path stroke="#00000022" stroke-width="1.8" fill="none" d="M1228 598 q9 5 18 0"/><path fill="#24493a" d="M1230 560 Q1167 521 1097 594 Q1163 539 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1181 490 1108 565 Q1166 508 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1215 477 1166 544 Q1193 495 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1245 483 1221 540 Q1220 501 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1271 473 1274 539 Q1247 491 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1297 480 1335 554 Q1279 498 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1300 516 1360 588 Q1294 534 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1169 548 1119 616 Q1176 566 1230 560Z"/><path fill="#24493a" d="M1230 560 Q1283 543 1343 611 Q1287 561 1230 560Z"/><circle cx="1225" cy="567" r="6" fill="#3a2a1c"/><circle cx="1236" cy="569" r="6" fill="#3a2a1c"/>
+      <path fill="#4a3524" d="M95 900 Q120 750.0 192 600 L208 600 Q145 750.0 125 900Z"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M106 867 q14 5 29 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M116 833 q14 5 27 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M127 800 q13 5 26 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M138 767 q12 5 24 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M149 733 q11 5 22 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M160 700 q10 5 20 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M171 667 q9 5 19 0"/><path stroke="#00000022" stroke-width="1.7" fill="none" d="M182 633 q8 5 17 0"/><path fill="#24493a" d="M200 600 Q140 563 74 632 Q136 580 200 600Z"/><path fill="#24493a" d="M200 600 Q153 534 85 605 Q140 551 200 600Z"/><path fill="#24493a" d="M200 600 Q186 522 139 585 Q165 539 200 600Z"/><path fill="#24493a" d="M200 600 Q214 527 192 581 Q191 544 200 600Z"/><path fill="#24493a" d="M200 600 Q238 518 241 580 Q216 535 200 600Z"/><path fill="#24493a" d="M200 600 Q263 525 299 595 Q246 542 200 600Z"/><path fill="#24493a" d="M200 600 Q266 558 323 626 Q260 575 200 600Z"/><path fill="#24493a" d="M200 600 Q143 589 95 653 Q149 606 200 600Z"/><path fill="#24493a" d="M200 600 Q250 584 307 648 Q254 601 200 600Z"/><circle cx="195" cy="607" r="6" fill="#3a2a1c"/><circle cx="206" cy="608" r="6" fill="#3a2a1c"/>
+    </g>
+    <rect y="800" width="1600" height="100" fill="url(#fade)"/>
+  </svg>
+  <div class="split">
+    <div class="glass">
+      <div class="word w1" aria-hidden="true"><span>g</span><span>i</span><span>t</span><span>d</span><span>a</span></div>
+      <p class="glasscap">Your company reports its profits.<br>We do the math on your share.</p>
+    </div>
+    <div class="word w2" aria-hidden="true"><span>.</span><span>i</span><span>n</span><span>f</span><span>o</span></div>
+  </div>
+  <a class="cue" href="#exist" aria-label="Scroll down">Why does this website exist? <span>↓</span></a>
+</section>
+
+<main class="wrap">
+
+  <section id="exist" class="exist reveal">
+    <h2>Why does this website exist?</h2>
+    <ol class="three-big">
+      <li><span class="stepnum">1</span><div><b>You may be underpaid.</b> We investigate what your company could afford to pay you.</div></li>
+      <li><span class="stepnum">2</span><div><b>We show the math.</b> Using the company's own public numbers, so anyone can check it.</div></li>
+      <li><span class="stepnum">3</span><div><b>You share the letter.</b> Give it to coworkers to start organizing a union.</div></li>
+    </ol>
+  </section>
+
+  <!-- 1. WHY -->
+  <section id="why" class="part reveal">
+    <div class="partlabel"><span class="stepnum">1</span> The investigation</div>
+    <h2>Your work makes the profit. You should see the numbers.</h2>
+    <p class="big">Every year, public companies report exactly how much they earned. The people who stock the shelves and run the registers help earn it, but almost nobody shows them what that money could mean for their paycheck. We do.</p>
+    <input id="q" type="search" placeholder="Type your company's name…" aria-label="Search companies">
+    <div class="card scroll" style="padding:6px 14px">
+      <table>
+        <thead><tr>
+          <th class="rank">#</th><th>Company</th>
+          <th class="num">Raise it can afford</th>
+          <th class="num hide-sm">Per year, full-time</th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div id="more"></div>
+    <p class="note">Tap a company to see its numbers and its letter.</p>
+    <div id="company" aria-live="polite"></div>
+  </section>
+
+  <!-- 2. THE MATH -->
+  <section id="math" class="part reveal">
+    <div class="partlabel"><span class="stepnum">2</span> How we do the math</div>
+    <h2>Simple enough to check yourself.</h2>
+    <div class="pillars three">
+      <div class="card"><b>Find the profit</b>We take the company's yearly profit from its own report.</div>
+      <div class="card"><b>Split it fairly</b>For every $3 of profit, $2 goes to workers. The company keeps $1, so it stays profitable.</div>
+      <div class="card"><b>Divide by hours</b>Spread the workers' share over everyone's hours. That's your raise.</div>
+    </div>
+    <details class="card">
+      <summary>Show the full math</summary>
+      <ol class="steps" style="margin-top:18px">
+        <li><strong>Find the profit.</strong> Net income from the company's latest annual report.</li>
+        <li><strong>Count the hours.</strong> Employees × 1,500 hours a year, a blend of full-time (about 2,000) and part-time (about 1,000).</li>
+        <li><strong>Workers' share.</strong> Two-thirds of the profit goes toward raises. One-third stays with the company.</li>
+        <li><strong>Taxes.</strong> Raises add about 8% in payroll taxes but lower the company's income tax (24%). Each $1 of raise costs about 82¢ of profit.</li>
+        <li><strong>Divide.</strong> <span class="formula">Raise per hour = (profit × ⅔) ÷ (hours × 0.82)</span></li>
+        <li><strong>A ceiling.</strong> The permanent raise can't be more than the company's own median hourly pay (median yearly pay from its proxy statement ÷ 1,500), so pay at most doubles. Anything above that is paid as a bonus.</li>
+        <li><strong>Growth bonus.</strong> If profits rise later, workers' share of the increase is paid as a bonus after each earnings report.</li>
+      </ol>
+      <p class="note">These are estimates from public figures, and every number links to its source. If a company doesn't report median pay, we use the government's average wage for its industry. The raise is an opening ask for bargaining, not a promise of what a company will agree to.</p>
+      <h3>Check any company yourself</h3>
+      <div class="calc">
+        <label>Yearly profit ($ millions)<input id="cni" type="number" value="1100" min="0"></label>
+        <label>Number of employees<input id="cemp" type="number" value="52000" min="1"></label>
+        <label>Median yearly pay ($)<input id="cmed" type="number" value="24376" min="0"></label>
+      </div>
+      <div id="cout" class="calcout"></div>
+    </details>
+  </section>
+
+  <!-- 3. THE LETTER -->
+  <section id="letter" class="part reveal">
+    <div class="partlabel"><span class="stepnum">3</span> Share the letter</div>
+    <h2>Start the conversation at work.</h2>
+    <div class="pillars three">
+      <div class="card"><b>Find your company</b>Search for it in step 1 and tap its name.</div>
+      <div class="card"><b>Print its letter</b>Every company has one, with its real numbers already filled in.</div>
+      <div class="card"><b>Hand it out</b>Give it to coworkers on breaks or after your shift, never on the clock.</div>
+    </div>
+    <div class="card">
+      <b class="rights">Talking about pay and unions is your legal right.</b>
+      Under federal law, your employer can't fire, punish, threaten or question you for supporting a union, even before one exists. Use your own phone and time, not company email or printers. <a href="https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/your-rights-during-union-organizing" rel="noopener">Read your rights.</a>
+    </div>
+    <p><a class="btn" href="#why">Find your company's letter</a></p>
+    <p class="note">Questions, or want your company added? Text <strong style="color:var(--ink)">(307) 240-9822</strong>. Everything you share stays confidential.</p>
+  </section>
+
+  <p class="sign">git da <span>info</span></p>
+</main>
+
+<footer>
+  <div class="wrap">gitda.info is an independent project by workers. We are not affiliated with or endorsed by any company named here. Figures are estimates drawn from public reports. This is not legal or financial advice.</div>
+</footer>
+
+<script>
+/* ---- Data: one entry per company. To add a company, add an entry. ----
+   ni = net income, $ millions, latest full fiscal year
+   emp = total employees (from the annual report)            */
+const COMPANIES = [
+  {id:"tractor-supply", med:24376, medYear:"2025", medSrc:"https://www.sec.gov/Archives/edgar/data/916365/000119312526126620/d16327ddef14a.htm", name:"Tractor Supply", fy:"fiscal 2025 (ended Dec 2025)", ni:1100, emp:52000,
+   team:"team members",
+   contact:"Text (307) 240-9822.", committee:"The Tractor Supply Workers Organizing Committee",
+   extra:[
+     ["Median team member pay in 2025: $24,376 a year.",""],
+     ["CEO pay ratio in 2025: 1,324 to 1.",""],
+     ["Returned to shareholders in 2024: $1.03 billion"," in stock buybacks and dividends."]],
+   sources:[
+     ["Fiscal 2025 results: net income $1.10 billion","https://marketchameleon.com/articles/b/2026/1/29/tractor-supply-fiscal-2025-solid-growth-2026-outlook"],
+     ["2025 Economic Impact Report: about 26,000 full-time and 26,000 part-time team members","https://s23.q4cdn.com/539497486/files/doc_downloads/2026/05/TSCO-2025-Economic-Impact-Report-vFINAL.pdf"],
+     ["2026 Proxy Statement: median pay and CEO pay ratio","https://www.sec.gov/Archives/edgar/data/916365/000119312526126620/d16327ddef14a.htm"],
+     ["2024 Stewardship Tear Sheet: $1.03B returned to shareholders","https://s23.q4cdn.com/539497486/files/doc_downloads/2025/05/TSCO25-Tear-Sheet_FINAL-5-14-25.pdf"]]},
+  {id:"home-depot", med:35196, medYear:"fiscal 2024", medSrc:"https://www.sec.gov/Archives/edgar/data/354950/000035495025000123/hd-20250407.htm", name:"Home Depot", fy:"fiscal 2025 (ended Feb 2026)", ni:14200, emp:470000, team:"associates",
+   sources:[["Q4 and fiscal 2025 results: net earnings $14.2 billion","https://corporate.homedepot.com/news/earnings/home-depot-announces-fourth-quarter-2025-earnings"],
+            ["Fiscal 2025 10-K: over 470,000 associates","https://www.prismnews.com/workplace/home-depot/home-depot-files-fiscal-2025-annual-report-revealing"]]},
+  {id:"lowes", med:37371, medYear:"fiscal 2025", medSrc:"https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm", name:"Lowe's", fy:"fiscal 2025 (ended Jan 2026)", ni:6654, emp:300000, team:"associates",
+   sources:[["Q4 2025 results: pre-tax earnings $8,747M less $2,093M tax; about 300,000 associates","https://corporate.lowes.com/newsroom/press-releases/lowes-reports-fourth-quarter-2025-sales-and-earnings-results-02-25-26"]]},
+  {id:"target", med:27506, medYear:"fiscal 2025", medSrc:"https://www.sec.gov/Archives/edgar/data/0000027419/000162828026027508/tgt-20260426.htm", name:"Target", fy:"fiscal 2025 (ended Jan 2026)", ni:3705, emp:415000, team:"team members",
+   sources:[["Full-year 2025 results: net earnings $3,705M","https://www.sec.gov/Archives/edgar/data/27419/000002741926000012/a2025q4ex-99.htm"],
+            ["2025 Workforce Data: 415,000 team members","https://corporate.target.com/getmedia/6c664da1-ff69-4c6d-a3aa-82b57a8bb179/2025-Workforce-Data.pdf"]]},
+  {id:"autozone", med:30637, medYear:"fiscal 2024", medSrc:"https://www.sec.gov/Archives/edgar/data/866787/000155837024013963/azo-20241218xdef14a.htm", name:"AutoZone", fy:"fiscal 2026 (ended Aug 2026)", ni:2600, emp:130000, team:"AutoZoners",
+   sources:[["Fiscal 2026 results: net income $2.6 billion","https://www.earningswhispers.com/epsdetails/AZO/202608"],
+            ["2025 Annual Report: 130,000 AutoZoners","https://about.autozone.com/static-files/7579a765-007e-4003-b81f-a224fb89b4e1"]]},
+  {id:"oreilly", med:35086, medYear:"2023", medSrc:"https://www.sec.gov/Archives/edgar/data/898173/000089817324000015/orly-20231231xars.pdf", name:"O'Reilly Automotive", fy:"fiscal 2025 (ended Dec 2025)", ni:2540, emp:93000, team:"team members",
+   sources:[["Full-year 2025 results: net income $2.54 billion","https://www.quiverquant.com/news/O%27Reilly+Automotive+Reports+5.6%25+Q4+Comparable+Store+Sales+Growth+and+Record+Annual+Earnings+for+2025"],
+            ["Q4 2025 release: over 93,000 team members","https://corporate.oreillyauto.com/?p=12549"]]},
+  {id:"walmart", med:30520, medYear:"fiscal 2026", medSrc:"https://www.sec.gov/Archives/edgar/data/104169/000119312526152873/wmt-20260413.htm", name:"Walmart", fy:"fiscal 2026 (ended Jan 2026)", ni:22270, emp:2100000, team:"associates",
+   sources:[["Fiscal 2026 results: consolidated net income $22.27 billion","https://finance.yahoo.com/markets/stocks/articles/walmart-revenue-rises-4-7-094100979.html"],
+            ["2026 Annual Report: 2.1 million associates (worldwide)","https://corporate.walmart.com/news/2026/04/23/walmart-releases-2026-annual-report-and-proxy-statement"]]},
+  {id:"costco", med:49186, medYear:"fiscal 2025", medSrc:"https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm", name:"Costco", fy:"fiscal 2026 (ended Aug 2026)", ni:9226, emp:341000, team:"employees",
+   sources:[["Fiscal 2026 results: net income $9.226 billion","https://finviz.com/news/395411/costco-wholesale-corporation-reports-fourth-quarter-and-fiscal-year-2026-operating-results"],
+            ["Fiscal 2025 10-K: 341,000 employees (worldwide)","https://www.stocktitan.net/sec-filings/COST/10-k-costco-wholesale-corp-new-files-annual-report-03a0a41af443.html"]]},
+  {id:"dollar-general", med:18951, medYear:"fiscal 2024", medSrc:"https://www.sec.gov/Archives/edgar/data/29534/000110465925033066/tm255785d2_ars.pdf", name:"Dollar General", fy:"fiscal 2025 (ended Jan 2026)", ni:1500, emp:194200, team:"employees",
+   sources:[["Fiscal 2025 results: net income $1.5 billion","https://chaindrugreview.com/dollar-general-posts-strong-fourth-quarter-and-full-year-results-as-same-store-sales-and-margins-improve"],
+            ["Fiscal 2024 10-K: about 194,200 employees","https://www.sec.gov/Archives/edgar/data/29534/000155837025003413/dg-20250131x10k.htm"]]}
+];
+
+const HOURS=1500, SHARE=2/3, COST=1.08*(1-0.24);
+/* Ceiling: base raise can't exceed the median employee's hourly pay
+   (median annual pay from the proxy statement ÷ 1,500 hours).
+   Anything above the ceiling is paid as a profit-sharing bonus.     */
+function calc(ni,emp,med){
+  const hours=emp*HOURS, pool=ni*1e6*SHARE;
+  const raw=pool/(hours*COST);
+  const ceiling=med?med/HOURS:Infinity;
+  const baseRaw=Math.min(raw,ceiling), bonusRaw=Math.max(0,raw-ceiling);
+  const q=x=>Math.round(x*4)/4;
+  return {hours, raw, ceiling, base:q(baseRaw), bonus:q(bonusRaw), ask:q(raw),
+          yearFT:raw*2000, kept:ni/3, perEmp:ni*1e6/emp};
+}
+const money=n=>"$"+n.toLocaleString("en-US",{maximumFractionDigits:0});
+const big=m=>m>=1000?"$"+(m/1000).toFixed(m>=10000?1:2).replace(/\.?0+$/,"")+" billion":"$"+Math.round(m)+" million";
+const hr=n=>"$"+n.toFixed(2);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const SITE="https://gitda.info/", TOP=10;
+let ranked=[], showAll=false;
+function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})).sort((a,b)=>b.raw-a.raw); }
+
+function renderTable(filter=""){
+  const f=filter.trim().toLowerCase();
+  let rows=ranked.map((c,i)=>({c,i})).filter(({c})=>!f||c.name.toLowerCase().includes(f)||(c.ticker||"").toLowerCase()===f);
+  const total=rows.length, limited=!f&&!showAll&&total>TOP;
+  if(limited) rows=rows.slice(0,TOP);
+  document.getElementById("more").innerHTML = (!f && ranked.length>TOP)
+    ? `<p style="margin:14px 0 0"><button class="btn ghost sm" onclick="showAll=!showAll;renderTable(document.getElementById('q').value)">${showAll?"Show only the top "+TOP:"See all "+ranked.length.toLocaleString()+" companies"}</button> <span class="note">&nbsp;${showAll?"":"Showing the top "+TOP+". Search finds any company."}</span></p>` : "";
+  document.getElementById("tbody").innerHTML=rows.length?rows.map(({c,i})=>`
+  <tr class="row" onclick="location.hash='${c.id}'">
+    <td class="rank">${i+1}</td>
+    <td><strong>${esc(c.name)}</strong><br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
+    <td class="num"><span class="ask">+${hr(c.base)}/hr</span></td>
+    <td class="num hide-sm">${money(c.yearFT)}</td>
+  </tr>`).join(""):`<tr><td colspan="4" style="padding:20px 8px">No company matches "${esc(filter)}" yet. <a href="#letter">Ask us to add it.</a></td></tr>`;
+}
+document.getElementById("q").addEventListener("input",e=>renderTable(e.target.value));
+function init(list){
+  ranked=rank(list); renderTable();
+  }
+/* Full list lives in companies.json (built by the data pipeline). Falls back to the built-in list. */
+fetch("companies.json").then(r=>r.ok?r.json():null).catch(()=>null)
+  .then(d=>init(Array.isArray(d)&&d.length?d:COMPANIES));
+
+function letterHTML(c){
+  const fill=t=>`<span class="fill">${t}</span>`;
+  const contact=c.contact?`<strong>${esc(c.contact)}</strong>`:fill("[Text or call: your contact number]");
+  const committee=c.committee?esc(c.committee):fill(`[The ${esc(c.name)} Workers Organizing Committee]`);
+  const ex1=15, ex2=18;
+  const extras=(c.extra||[]).map(([b,r])=>`<li><strong>${esc(b)}</strong>${esc(r)}</li>`).join("");
+  return `
+  <article class="letter">
+    <h2>To Our Coworkers at ${esc(c.name)}</h2>
+    <h3>Dear coworker,</h3>
+    <p>We're ${esc(c.name)} ${esc(c.team)}, reaching out to coworkers at locations across the country. We believe the people who keep this company running deserve a bigger share of what it earns.</p>
+    <p>This letter is short. Please read it on your own time and decide for yourself.</p>
+    <h3>What the company's own numbers say</h3>
+    <p>These numbers come straight from ${esc(c.name)}'s own reports to its shareholders.</p>
+    <ul>
+      <li><strong>Profit in ${esc(c.fy.split(" (")[0])}: ${big(c.ni)}.</strong></li>
+      <li><strong>About ${c.emp.toLocaleString()} of us</strong> work here.</li>
+      <li><strong>That's about ${money(c.perEmp)} in profit for every employee.</strong></li>
+      ${extras}
+    </ul>
+    <p>The company is healthy. The money is there.</p>
+    <h3>What we're asking for</h3>
+    <p><strong>${hr(c.base)} more per hour, added to every eligible ${esc(c.team.replace(/s$/,""))}'s current base wage.</strong></p>
+    <p>If you make $${ex1}.00 now, you'd make ${hr(ex1+c.base)}. If you make $${ex2}.00, you'd make ${hr(ex2+c.base)}.</p>
+    ${c.bonus>0?`<p><strong>Plus about ${hr(c.bonus)} per hour more, paid as a bonus after each earnings report</strong>, rising and falling with the company's profits.</p>`:`<p><strong>Plus a share of future growth:</strong> if profits rise, the extra is paid to us as a bonus after each earnings report.</p>`}
+    <p>By our estimate, ${esc(c.name)} would still keep about <strong>${big(c.kept)} in profit every year</strong>, one-third of what it makes today.</p>
+    <p>We're not asking the company to stop being profitable. We're asking for a fairer split of what we help earn.</p>
+    <h3>Your rights</h3>
+    <p>Federal law (the National Labor Relations Act) protects your right to talk with coworkers about pay and to form or join a union. That's true even before a union exists.</p>
+    <p>It's illegal for your employer to:</p>
+    <ul>
+      <li>Fire, discipline, or threaten you for supporting a union</li>
+      <li>Question you about your union views or activity</li>
+      <li>Promise you benefits to discourage you from organizing</li>
+    </ul>
+    <p>Talk about this on breaks or off the clock, not during work time.</p>
+    <h3>Want to learn more?</h3>
+    <p>${contact} No pressure, no commitment. Just a conversation.</p>
+    <p><strong>See how we did the math: gitda.info</strong></p>
+    <p>Everything you share stays confidential. We never share names with management.</p>
+    <p>In solidarity,</p>
+    <p><strong>${committee}</strong></p>
+    <p class="note"><em>Every figure in this letter comes from ${esc(c.name)}'s own public reports to shareholders.</em></p>
+  </article>`;
+}
+
+function letterText(c){
+  const team1=c.team.replace(/s$/,"");
+  const L=[];
+  L.push(`To Our Coworkers at ${c.name}`,"",
+  "Dear coworker,","",
+  `We're ${c.name} ${c.team}, reaching out to coworkers at locations across the country. We believe the people who keep this company running deserve a bigger share of what it earns.`,"",
+  "WHAT THE COMPANY'S OWN NUMBERS SAY",
+  `- Profit in ${c.fy.split(" (")[0]}: ${big(c.ni)}`,
+  `- About ${c.emp.toLocaleString()} of us work here`,
+  `- That's about ${money(c.perEmp)} in profit for every employee`);
+  (c.extra||[]).forEach(([b,r])=>L.push("- "+(b+r).replace(/\.$/,"")));
+  L.push("","WHAT WE'RE ASKING FOR",
+  `${hr(c.base)} more per hour, added to every eligible ${team1}'s current base wage. If you make $15.00 now, you'd make ${hr(15+c.base)}.`,
+  c.bonus>0?`Plus about ${hr(c.bonus)} per hour more as a bonus after each earnings report.`:`Plus a share of future growth, paid as a bonus if profits rise.`,
+  `${c.name} would still keep about ${big(c.kept)} in profit every year.`,"",
+  "YOUR RIGHTS",
+  "Federal law protects your right to talk with coworkers about pay and to form or join a union. Your employer can't fire, punish, threaten or question you for it.","",
+  `See the math: ${SITE}#${c.id}`,"",
+  c.contact?`Want to talk? ${c.contact}`:"Want to talk? [add your contact here]","",
+  "In solidarity,", c.committee||`[The ${c.name} Workers Organizing Committee]`);
+  return L.join("\n");
+}
+function shareBar(c){
+  const url=SITE+"#"+c.id;
+  const short=`${c.name} made ${big(c.ni)} in profit last year. By its own numbers, it could afford +${hr(c.base)}/hr for every worker and still keep ${big(c.kept)}. See the math and our letter:`;
+  const e=encodeURIComponent;
+  const mail=`mailto:?subject=${e("A letter to our coworkers at "+c.name)}&body=${e(letterText(c))}`;
+  return `<div class="share" data-id="${c.id}">
+    <button class="btn sm" onclick="nativeShare('${c.id}')">Share…</button>
+    <a class="btn ghost sm" href="${mail}">Email</a>
+    <a class="btn ghost sm" href="sms:?&body=${e(short+" "+url)}">Text</a>
+    <a class="btn ghost sm" href="https://wa.me/?text=${e(short+" "+url)}" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn ghost sm" href="https://www.facebook.com/sharer/sharer.php?u=${e(url)}" target="_blank" rel="noopener">Facebook</a>
+    <a class="btn ghost sm" href="https://twitter.com/intent/tweet?text=${e(short)}&url=${e(url)}" target="_blank" rel="noopener">X</a>
+    <button class="btn ghost sm" onclick="copyText(letterText(ranked.find(x=>x.id==='${c.id}')),this,'Letter copied')">Copy letter</button>
+    <button class="btn ghost sm" onclick="copyText('${url}',this,'Link copied')">Copy link</button>
+    <button class="btn ghost sm" onclick="printLetter()">Print</button>
+  </div>
+  <p class="note">Share from your personal phone and email, not company accounts or devices.</p>`;
+}
+function nativeShare(id){
+  const c=ranked.find(x=>x.id===id), url=SITE+"#"+id;
+  const text=`${c.name} could afford +${hr(c.base)}/hr for every worker and still keep ${big(c.kept)} in profit. See the math and our letter:`;
+  if(navigator.share) navigator.share({title:"gitda.info: "+c.name,text,url}).catch(()=>{});
+  else copyText(text+" "+url,document.querySelector(".share .btn"),"Copied! Paste anywhere");
+}
+function copyText(t,btn,msg){
+  const done=()=>{const o=btn.textContent;btn.textContent=msg;setTimeout(()=>btn.textContent=o,1800);};
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(done).catch(()=>{
+    const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){}ta.remove();});
+}
+function showCompany(){
+  const id=location.hash.slice(1), box=document.getElementById("company");
+  const c=ranked.find(x=>x.id===id);
+  if(!c){box.innerHTML="";return;}
+  const rank=ranked.indexOf(c)+1;
+  const template=!c.contact;
+  
+  box.innerHTML=`
+    <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span></h2>
+    <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong>${c.bonus>0?`, plus about ${hr(c.bonus)}/hr more as quarterly bonuses`:""} for every eligible ${esc(c.team.replace(/s$/,""))}. That's about ${money(c.yearFT)} a year for a full-timer. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
+    <div class="card" style="padding:8px 16px">
+      <table>
+        <tr><td>Net income, ${esc(c.fy)}</td><td class="num">${big(c.ni)}</td></tr>
+        <tr><td>Employees</td><td class="num">${c.emp.toLocaleString()}</td></tr>
+        <tr><td>Profit per employee</td><td class="num">${money(c.perEmp)}</td></tr>
+        <tr><td>Estimated hours (employees × 1,500)</td><td class="num">${(c.hours/1e6).toFixed(1)} million</td></tr>
+        <tr><td>Two-thirds of profit toward raises</td><td class="num">${big(c.ni*SHARE)}</td></tr>
+        <tr><td>Full raise per hour: ${big(c.ni*SHARE)} ÷ (${(c.hours/1e6).toFixed(1)}M hrs × 0.82)</td><td class="num">${hr(c.raw)}</td></tr>
+        <tr><td>Ceiling: median pay ${money(c.med)} (${esc(c.medYear)}) ÷ 1,500 hrs</td><td class="num">${hr(c.ceiling)}</td></tr>
+        <tr><td><strong>Base raise</strong> (permanent)</td><td class="num"><strong>+${hr(c.base)}/hr</strong></td></tr>
+        <tr><td><strong>Bonus</strong> (after each earnings report)</td><td class="num"><strong>${c.bonus>0?"+"+hr(c.bonus)+"/hr":"Only if profits grow"}</strong></td></tr>
+        <tr><td><strong>Profit the company keeps</strong></td><td class="num"><strong>${big(c.kept)}</strong></td></tr>
+      </table>
+    </div>
+    <h3>The letter</h3>
+    <p class="note">${template
+      ? "This is a template for "+esc(c.name)+" employees. Fill in the highlighted parts with your own committee name and contact before sharing."
+      : "Ready to share."}
+      Hand it out only when you and your coworker are both off the clock, in a break room or parking lot.</p>
+    ${shareBar(c)}
+    ${letterHTML(c)}
+    <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
+    <h3>Sources</h3>
+    <ul class="sources">${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
+  box.scrollIntoView({behavior:"smooth"});
+}
+function printLetter(){document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
+window.addEventListener("afterprint",()=>document.body.classList.remove("printing-letter"));
+window.addEventListener("hashchange",showCompany);
+if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
+
+function quick(){
+  const ni=parseFloat(document.getElementById("cni").value)||0, emp=parseFloat(document.getElementById("cemp").value)||1, med=parseFloat(document.getElementById("cmed").value)||0;
+  const r=calc(ni,emp,med);
+  document.getElementById("cout").innerHTML=`<strong style="font-size:22px;display:block">+${hr(r.base)}/hr base${r.bonus>0?` + ${hr(r.bonus)}/hr bonus`:""}</strong>About ${money(r.yearFT)} a year for a full-timer · profit per employee ${money(r.perEmp)} · the company keeps ${big(r.kept)} a year`;
+}
+["cni","cemp","cmed"].forEach(id=>document.getElementById(id).addEventListener("input",quick)); quick();
+
+/* fade-in on scroll */
+(function(){
+  const els=document.querySelectorAll(".reveal");
+  if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return;}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+  els.forEach(e=>io.observe(e));
+})();
+
+/* header turns solid after the stage; parallax landscape */
+(function(){
+  const hdr=document.querySelector("header.top"), stage=document.querySelector(".stage");
+  const layers=[...document.querySelectorAll(".land g[data-depth]")];
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let mx=0,my=0,sy=0,ticking=false;
+  function paint(){
+    ticking=false;
+    hdr.classList.toggle("solid", sy > stage.offsetHeight-80);
+    if(reduce) return;
+    layers.forEach(g=>{const d=+g.dataset.depth; g.style.transform=`translate(${mx*d*60}px, ${sy*d*0.9 + my*d*30}px)`;});
+  }
+  function req(){ if(!ticking){ticking=true;requestAnimationFrame(paint);} }
+  addEventListener("scroll",()=>{sy=scrollY;req();},{passive:true});
+  addEventListener("mousemove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;req();},{passive:true});
+  paint();
+})();
+
+/* line up: ".info" starts exactly where "gitda" ends */
+(function(){
+  const split=document.querySelector(".split"), w1=document.querySelector(".w1"), w2=document.querySelector(".w2");
+  function align(){
+    const sr=split.getBoundingClientRect(), r1=w1.getBoundingClientRect();
+    w2.style.left=(r1.right-sr.left)+"px";
+  }
+  addEventListener("resize",align); (document.fonts?document.fonts.ready:Promise.resolve()).then(align); align();
+})();
+</script>
+</body>
+</html>
