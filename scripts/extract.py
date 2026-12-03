@@ -70,8 +70,9 @@ def find_employees(text: str):
     largest remaining figure, which is the total workforce. Handles
     "26,000 full-time and 26,000 part-time" splits and "2.1 million associates".
     """
-    m = re.search(r"(?i)human capital|our people\b|\bemployees\s*\n", text)
-    region = text[m.start(): m.start() + 15000] if m else text
+    # every place the filing talks about its workforce (the first hit is often the table of contents)
+    starts = [m.start() for m in re.finditer(r"(?i)human capital|our people\b|our workforce|\bemployees\s*\n|\bteam members\s*\n|\bassociates\s*\n", text)]
+    region = "\n".join(text[a: a + 6000] for a in starts[:12]) if starts else text
 
     split = re.compile(
         QUAL + NUM + r"\s+full[- ]time\s*(?:" + TEAM_WORDS + r")?\s*(?:and|,)\s*" + QUAL + NUM
@@ -129,3 +130,16 @@ def find_median_pay(text: str):
 
 def _snip(reg, mm):
     return re.sub(r"\s+", " ", reg[max(0, mm.start() - 80): mm.end() + 40]).strip()
+
+
+def debug_snippets(text, pattern, n=3, width=500):
+    """Short excerpts around a keyword, saved when extraction fails so the
+    extractors can be improved from real filing wording."""
+    out = []
+    for m in re.finditer(pattern, text, re.I):
+        sn = re.sub(r"\s+", " ", text[max(0, m.start() - 100): m.start() + width]).strip()
+        if re.search(r"\d", sn):
+            out.append(sn)
+        if len(out) >= n:
+            break
+    return out
