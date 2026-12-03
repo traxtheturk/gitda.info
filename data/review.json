@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-03",
- "count": 624,
+ "count": 585,
  "companies": [
   {
    "ticker": "UNH",
@@ -77,7 +77,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": ", and we are proud of our unique company culture. We had a global workforce of 78,865 employees as of December 31, 2025, and we have of",
+   "emp_snip": "onnected and closer, and we are proud of our unique company culture. We had a global workforce of 78,865 employees as of December 31, 2025, and",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -88,23 +88,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
-  },
-  {
-   "ticker": "ELV",
-   "name": "Elevance Health",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was calculated consistent with the Summary Compensation Table executive compensation disclosure requirements, plus the value of employer-paid health insurance contributions. For 2025: \u2022 The annual total compensation of the median employee of our Company, as described below, was $79,0",
-   "emp_debug": [
-    "licenses with the Blue Cross and Blue Shield Association; intense competition to attract and retain employees; risks associated with our international operations; and various laws and provisions in our governing documents that may prevent or discourage takeovers and business combinations. -2- PART I ITEM 1. BUSINESS. General Elevance Health and its direct and indirect subsidiaries, referred to throughout this document as \u201cwe,\u201d \u201cus,\u201d \u201cour,\u201d the \u201cCompany\u201d or \u201cElevance Health,\u201d is a leading health company bringing together the concepts of elevate and advance. We are focused on enhancing",
-    "rm 10-K. We continue to enhance interactions with our customers, care providers, brokers, agents, employees and other stakeholders through technological solutions and operational improvements, including advanced tools that support distribution, service, clinical coordination and administrative efficiency. Through our participation in various federal government programs, we generated approximately 32%, 31% and 29% of our total consolidated revenues from agencies of the U.S. government for the years ended December 31, 2025, 2024 and 2023, respectively. The majority of these revenues are incl",
-    "a and Wisconsin. \u2022 Federal Employee Program \u00ae . FEP \u00ae members consist of United States government employees and their dependents within our geographic markets. \u2022 Medicare Administrative Operations. We serve as a fiscal intermediary, carrier and Medicare administrative contractor for the federal government by providing administrative services for the Medicare program, Parts A and B, which generally provides coverage for persons who are 65 or older and for persons who are under 65 and disabled or with end-stage renal disease. Part A of the Medicare program provides coverage for services prov"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000031/elv-20260326.htm"
   },
   {
    "ticker": "CVX",
@@ -237,23 +220,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/49071/000110465926024393/tm2518709-2_def14a.htm"
   },
   {
-   "ticker": "T",
-   "name": "AT&T",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee 2 $139,026",
-   "emp_debug": [
-    "nd in print, if any stockholder or other person so requests, our \u201cCode of Ethics\u201d applicable to all employees and Directors, our \u201cCorporate Governance Guidelines,\u201d and the charters for all committees of our Board of Directors, including Audit, Human Resources and Governance and Policy committees. Any changes to our Code of Ethics or waiver of our Code of Ethics for senior financial officers, executive officers or Directors will be posted on that website. A reference to a \u201cNote\u201d refers to the Notes to Consolidated Financial Statements in Item 8. History AT&T, formerly known as SBC Communi",
-    "r customers. Research and development expenses were $843 in 2025, $955 in 2024, and $954 in 2023. HUMAN CAPITAL Number of Employees As of December 31, 2025, we employed approximately 133,030 persons. Employee Development We believe our success depends on our employees\u2019 success and that all employees must have the skills they need to thrive. We offer training and elective courses that give employees the opportunity to enhance their skills. We also intend to help cultivate the next generation of talent that will lead our company into the future by providing employees with educational oppor",
-    "development expenses were $843 in 2025, $955 in 2024, and $954 in 2023. HUMAN CAPITAL Number of Employees As of December 31, 2025, we employed approximately 133,030 persons. Employee Development We believe our success depends on our employees\u2019 success and that all employees must have the skills they need to thrive. We offer training and elective courses that give employees the opportunity to enhance their skills. We also intend to help cultivate the next generation of talent that will lead our company into the future by providing employees with educational opportunities through our inter"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm"
-  },
-  {
    "ticker": "BAC",
    "name": "Bank of America",
    "problems": [
@@ -270,23 +236,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm"
-  },
-  {
-   "ticker": "TGT",
-   "name": "Target",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median Team Member was $27,506",
-   "emp_debug": [
-    "tion, and support scalable growth. Strengthen Our Team and Communities. Developing a future-ready workforce through skills, leadership, and tools that amplify human performance. We are also dedicated to working with communities and partners to make life better everywhere we do business, including continuation of our long history of financial giving and volunteering. Through this strategy, we seek to strengthen relevance, deepen engagement, and deliver strong long-term financial performance. TARGET CORPORATION 2025 Form 10-K 2 BUSINESS Table of Contents Index to Financial Statements",
-    "ARGET CORPORATION 2025 Form 10-K 6 BUSINESS Table of Contents Index to Financial Statements Human Capital Management In support of our purpose\u2014to help all families discover the joy of everyday life\u2014we invest in our team, our most important asset, by offering a rewarding experience grounded in growth, well-being, and a culture of care. As one of the largest private employers in the United States (U.S.), our workforce reflects a wide range of goals and expectations, from team members building long-term careers to students, retirees and others seeking flexible work in a supportive envir",
-    "lusive and purpose-driven culture. To that end, we strive to foster a highly engaged team where all employees, referred to as \u201cteam members,\u201d have fair access to opportunities, feel supported by their teams and communities, and are positioned to contribute to positive experiences for our guests and to overall business results. As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members. Because of the seasonal nature of the retail business, employment levels peak in the holiday season. We also engage independent contractors, most notably in our S"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/27419/000162828026027508/tgt-20260426.htm"
   },
   {
    "ticker": "TSLA",
@@ -982,23 +931,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1403161/000130817925000635/v-20251208.htm"
   },
   {
-   "ticker": "LAD",
-   "name": "Lithia Motors",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee, we calculated annual total compensation for such employee using the same methodology we use for our CEO's compensation. As a result, for 2025 : \u2022 the annual total compensation of the employee identified at median of our compan y (other than the CEO), was $58,390",
-   "emp_debug": [
-    "business model with adjacent products. Our long-term strategy to create value for our customers, team members, and shareholders includes the following elements: Driving operational excellence, innovation, and diversification LAD builds magnetic customer loyalty across our 455 stores, our Driveway and GreenCars e-commerce platforms, and our entire omnichannel ecosystem by focusing on convenient and transparent experiences supported by proprietary data science. Our entrepreneurial model that emphasizes personal accountability for our team powers efficient operations and allows dynamic res",
-    "advertising credits were $62.5 million in 2025, $56.2 million in 2024 and $54.2 million in 2023. Human Capital Our human capital strategy is guided by our mission of Growth Powered by People, which reflects management\u2019s focus on aligning workforce capability, leadership development, and performance with the execution of our business strategy. As of December 31, 2025, our subsidiaries employed approximately 30,000 persons on a full-time equivalent basis across 455 retail locations worldwide. Our success depends on the skills, experience, engagement, and performance of our workforce. We",
-    "were $62.5 million in 2025, $56.2 million in 2024 and $54.2 million in 2023. Human Capital Our human capital strategy is guided by our mission of Growth Powered by People, which reflects management\u2019s focus on aligning workforce capability, leadership development, and performance with the execution of our business strategy. As of December 31, 2025, our subsidiaries employed approximately 30,000 persons on a full-time equivalent basis across 455 retail locations worldwide. Our success depends on the skills, experience, engagement, and performance of our workforce. We believe that a stab"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1023128/000102312826000015/lad-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1023128/000102312826000026/lad-20260311.htm"
-  },
-  {
    "ticker": "MDT",
    "name": "Medtronic",
    "problems": [
@@ -1060,16 +992,11 @@
    "ticker": "LEN",
    "name": "Lennar",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "d in the Multifamily operations, compared to November 30, 2024, when we employed 13,265 individuals of whom 10,653 were involved in the Hom",
    "med_snip": null,
-   "emp_debug": [
-    "e, collaboration and a customer-centric mindset. We understand the importance of balance, and offer associates a competitive and comprehensive benefits package, and resources for whole-self well-being (physical, social, and financial). Health and Safety We are committed to the health and safety of our associates and trade partners. We hired a full-time Chief Medical Officer in early 2020 at the beginning of the COVID-19 pandemic. Our experienced teams adapt quickly to changes in safety protocols to protect our associates, trade partners and homebuyers. We are also committed to worker safet",
-    "cal, social, and financial). Health and Safety We are committed to the health and safety of our associates and trade partners. We hired a full-time Chief Medical Officer in early 2020 at the beginning of the COVID-19 pandemic. Our experienced teams adapt quickly to changes in safety protocols to protect our associates, trade partners and homebuyers. We are also committed to worker safety and regulatory compliance, and among other things, require that office associates with oversight of construction and associates who work in the field take additional safety courses. Our Board and its Audit",
-    "OVID-19 pandemic. Our experienced teams adapt quickly to changes in safety protocols to protect our associates, trade partners and homebuyers. We are also committed to worker safety and regulatory compliance, and among other things, require that office associates with oversight of construction and associates who work in the field take additional safety courses. Our Board and its Audit Committee regularly review the results of OSHA visits and other safety-related information to ensure that we are successfully managing and improving our safety program. Employees and Labor Relations Although"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ader market benchmarking to evaluate competitiveness. Relative to peers, the Company requires above median performance to earn target payouts, which mitigates the risk of excessive compensation and reinforces the alignment between pay and performance. 18 | LENNAR CORPORATION 2026 PROXY STATEMENT Table of Contents Corporate Governance Risk Management \u2022 We continue to evaluate the magnitude of CEO compensation. Between 2021 and 2025, co-CEO compensation decreased by 22%, resulting in the Company\u2019s lowest multiple of median CEO pay relative to its peer group since fiscal year 2020. F",
     "2021 and 2025, co-CEO compensation decreased by 22%, resulting in the Company\u2019s lowest multiple of median CEO pay relative to its peer group since fiscal year 2020. Following Mr. Jaffe\u2019s retirement, CEO pay magnitude is expected to further decline, as there are no plans to replace the co-CEO role, further aligning compensation with peer practices. \u2022 A significant portion of compensation for senior management and key associates is equity-based, with a greater emphasis on performance-based equity awards that vest based on clearly defined performance goals over multi-year periods, rather tha",
@@ -1265,16 +1192,11 @@
    "ticker": "FLEX",
    "name": "Flex",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "ng our strategy, and delivering results. Employees. As of March 31, 2026, our global workforce totaled approximately 150,000 employees including our contractor work",
    "med_snip": null,
-   "emp_debug": [
-    "ld, deliver and manage products that improve the world. Through the collective strength of a global workforce across approximately 30 countries with responsible, sustainable operations, we deliver technology innovation, supply chain, and manufacturing solutions to diverse industries and end markets. The Company\u2019s full suite of specialized capabilities includes design and engineering, supply chain, manufacturing, and integrated services, plus a portfolio of power and cooling products. Over time, we have built differentiated scale and expertise across both technology-driven and regulated marke",
-    "so that our customers can operate efficiently and responsibly. We are committed to investing in our employees and communities. Customer Focus . We believe that building strong partnerships with our customers and delivering on our commitments strengthens trust and customer retention. We focus on delivering distinctive products and services in a cost-effective manner with fast time to market. We are highly collaborative and leverage our global system and processes to provide reliable and responsible solutions throughout the product lifecycle. 4 Table of Contents Markets . We focus on com",
-    "ocus on hiring and retaining the world\u2019s best talent and are committed to reskilling and upskilling employees to co-work with advanced technologies. SERVICE OFFERINGS Flex provides design and engineering, supply chain, manufacturing, value-added fulfillment and forward logistics, and aftermarket services through a network of more than 100 locations across approximately 30 countries on four continents. We have established global scale through an extensive network of manufacturing operations and services sites in the world's major products markets (Asia, the Americas, and Europe) to serve th"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "derlying the Supplemental Equity Award is capped at: \u2022 250% of target if rTSR is at or above the median, \u2022 200% of target if rTSR is below the median, and \u2022 100% of target if rTSR is below the 25th percentile. Shareholder Value Creation Since Grant Date Since the grant date of the Supplemental Equity Award on June 19, 2025, Flex has meaningfully outperformed relevant benchmarks with respect to share price performance. Flex\u2019s +221% TSR through June 1, 2026 has delivered superior returns to Flex\u2019s shareholders, compared to the S&P 500 (+29%) and Flex\u2019s compensation peer group (+92%)",
     "at: \u2022 250% of target if rTSR is at or above the median, \u2022 200% of target if rTSR is below the median, and \u2022 100% of target if rTSR is below the 25th percentile. Shareholder Value Creation Since Grant Date Since the grant date of the Supplemental Equity Award on June 19, 2025, Flex has meaningfully outperformed relevant benchmarks with respect to share price performance. Flex\u2019s +221% TSR through June 1, 2026 has delivered superior returns to Flex\u2019s shareholders, compared to the S&P 500 (+29%) and Flex\u2019s compensation peer group (+92%) over the same period. As discussed above, the",
@@ -1711,16 +1633,11 @@
    "ticker": "NEM",
    "name": "Newmont",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "roximately 17,500 people were employed by Newmont and Newmont subsidiaries, and approximately 26,600 people were working as contractors in support",
    "med_snip": null,
-   "emp_debug": [
-    "risk management, and performance and targets in key areas that include health, safety and security, workforce, the environment, supply chain, social responsibility, business integrity and compliance, value sharing, and inclusion, diversity, and equity domains. Our sustainability report is compiled in accordance with the Global Reporting Initiative (\"GRI\") Standards (GRI 1: Foundation 2021; G4 Mining and Metals Sector Disclosure), and the Sustainability Accounting Standards Board Metals & Mining Industry Standard (Version 2023-12). Select data is subject to an external limited assurance review",
-    "llars is people. The success of our business comes from the accomplishments and well-being of our employees and contractors. That is why we strive to build a workplace culture that fosters leaders where everyone belongs, thrives, and is valued. At December 31, 2025, approximately 17,500 people were employed by Newmont and Newmont subsidiaries, and approximately 26,600 people were working as contractors in support of Newmont\u2019s operations and attainment of our objectives. Additionally, at December 31, 2025, approximately 27% of our workforce were members of a union or participated in collect",
-    "ions and attainment of our objectives. Additionally, at December 31, 2025, approximately 27% of our workforce were members of a union or participated in collective bargaining. We are committed to fostering solid relationships with all members of our workforce based on trust, treating workers fairly and providing them with safe and healthy working conditions. For a discussion of related risks, refer to Item 1A, Risk Factors. Our people strategy represents a multi-year journey, and its three pillars and respective aspirations include: (i) leadership \u2013 grow and attract exceptional leaders for o"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ermination or Change of Control 88 Potential Payments on Termination 92 Pay Ratio of CEO to Median Employee 94 Pay Versus Performance Table 95 Tabular List of Financial Performance Measures 96 Key CD&A Definitions 97 REPORT OF THE LEADERSHIP DEVELOPMENT AND COMPENSATION COMMITTEE ON EXECUTIVE COMPENSATION 98 PROPOSAL THREE \u2014 RATIFICATION OF \u200b APPOINTMENT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM 99 Independent Auditors Fees 100 REPORT OF THE AUDIT COMMITTEE 101 BENEFICIAL OWNERSHIP OF COMMON STOCK 102 Directors and Executive Officers Owner",
     "e Chair compensation, including the retainers and stock award, were assessed to be aligned with the median of our Compensation Peer Group, and remain well below the median of our International Mining Peer Group. Compensation for all other Director positions also remained in alignment with the median of our Compensation Peer Group. In February 2026, the Committee again performed its annual review of the non-executive director compensation program, supported by analysis of pay levels prepared by the Company\u2019s third-party consultant, WTW. To ensure that director pay levels remain competitive an",
@@ -1729,23 +1646,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm"
-  },
-  {
-   "ticker": "EOG",
-   "name": "Eog Resources",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "Median Employee (determined as described below) was $225,792",
-   "emp_debug": [
-    "TEM 1. Business 1 General 1 Exploration and Production 1 Marketing 4 Volumes and Prices 5 Human Capital Management 6 Competition 7 Regulation 7 Other Matters 12 Information About Our Executive Officers 14 ITEM 1A. Risk Factors 15 ITEM 1B. Unresolved Staff Comments 28 ITEM 1C. Cybersecurity 28 ITEM 2. Properties 30 Oil and Gas Exploration and Production - Properties and Reserves 30 ITEM 3. Legal Proceedings 33 ITEM 4. Mine Safety Disclosures 33 PART II ITEM 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Se",
-    "al commodity and other derivative instruments (see Note 12 to Consolidated Financial Statements). Human Capital Management As of December 31, 2025, EOG employed approximately 3,400 persons, including foreign national employees. EOG's approach to human capital management includes oversight by the Board of Directors (Board) and the Compensation and Human Resources Committee of the Board and focuses on various areas, including the following: Culture; Recruiting; Retention . EOG's culture is key to its sustainable success. By providing employees with a quality work environment and maintainin",
-    "ent As of December 31, 2025, EOG employed approximately 3,400 persons, including foreign national employees. EOG's approach to human capital management includes oversight by the Board of Directors (Board) and the Compensation and Human Resources Committee of the Board and focuses on various areas, including the following: Culture; Recruiting; Retention . EOG's culture is key to its sustainable success. By providing employees with a quality work environment and maintaining a consistent college recruiting and internship program and experienced talent recruiting program, EOG is able to attrac"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm"
   },
   {
    "ticker": "M",
@@ -1870,23 +1770,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/798354/000114036126013003/ny20062579x1_def14a.htm"
   },
   {
-   "ticker": "ADP",
-   "name": "Automatic Data Processing",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median associate of $70,118",
-   "emp_debug": [
-    "focus on their business by solving their payroll challenges. In the 77 years since, we have led the Human Capital Management (\u201cHCM\u201d) industry in innovation. We were the first in HCM to deliver automation, move to the cloud, provide a mobile app, and create an online marketplace. Today, we continue that legacy with artificial intelligence (\u201cAI\u201d), building AI into the very core of how we orchestrate, govern and execute HR and pay processes for real-world outcomes. As AI adds new layers of complexity to managing the workforce infrastructure that makes business possible, our clients need a partn",
-    "HR and pay processes for real-world outcomes. As AI adds new layers of complexity to managing the workforce infrastructure that makes business possible, our clients need a partner they can trust. As the trusted, service-driven, and AI-enabled partner for HCM, we deliver services powered by deep domain expertise, workforce data, and global scale to help organizations manage their most critical workforce functions with precision, compliance and confidence. Today, we are a global leader in HR and payroll solutions, serving over 1.1 million clients and paying over 42 million workers in over 140",
-    "rvice-driven, and AI-enabled partner for HCM, we deliver services powered by deep domain expertise, workforce data, and global scale to help organizations manage their most critical workforce functions with precision, compliance and confidence. Today, we are a global leader in HR and payroll solutions, serving over 1.1 million clients and paying over 42 million workers in over 140 countries and territories. Our common stock is listed on the NASDAQ Global Select Market\u00ae under the symbol \u201cADP.\u201d 3 When we refer to \u201cwe,\u201d \u201cus,\u201d \u201cour,\u201d \u201cADP,\u201d or the \u201cCompany\u201d in this Annual Report on Form 10-K,"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/8670/000130817926000409/adp015474-def14a.htm"
-  },
-  {
    "ticker": "APTV",
    "name": "Aptiv",
    "problems": [
@@ -1960,23 +1843,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/947484/000094748426000017/acgl-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/947484/000094748426000038/acgl-20260324.htm"
-  },
-  {
-   "ticker": "PH",
-   "name": "Parker-Hannifin",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median team member for fiscal year 2026 is $68,744",
-   "emp_debug": [
-    "Compliance with these laws and regulations often requires the dedication of time and effort of our team members, as well as financial resources. Additional information about the impact of government regulations on our business is included in \u201cItem 1A. Risk Factors.\u201d Energy Matters and Sources and Availability of Raw Materials Our primary energy source for both of our business segments is electric power. While we cannot predict future costs of electric power, we manage this cost through aggregation in deregulated markets and leveraging contracts with established pricing on portions of our",
-    "es 3 and 20 to the consolidated financial statements, which are incorporated herein by reference. Human Capital Management At Parker, we align employment levels with the global needs of our business and our customers. As of June 30, 2026, we employed approximately 59,850 persons that we refer to as \u201cteam members,\u201d of whom approximately 30,830 were employed by foreign subsidiaries. Our talented and passionate team members are the foundation of Parker\u2019s enduring growth, bringing new ideas and perspectives to enhance our safety performance, improve productivity and inspire a diverse and inc",
-    "d our customers. As of June 30, 2026, we employed approximately 59,850 persons that we refer to as \u201cteam members,\u201d of whom approximately 30,830 were employed by foreign subsidiaries. Our talented and passionate team members are the foundation of Parker\u2019s enduring growth, bringing new ideas and perspectives to enhance our safety performance, improve productivity and inspire a diverse and inclusive culture. We see a clear path to a brighter future, and it begins with providing our people the resources that enable them to 5 Table of Contents find personal and professional satisfaction in"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/76334/000130817926000394/ph-20260915.htm"
   },
   {
    "ticker": "KKR",
@@ -2106,23 +1972,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/10795/000162828025057846/bdx-20251217.htm"
   },
   {
-   "ticker": "PPC",
-   "name": "Pilgrims Pride",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee\u2019s annual total compensation in 2025 was $35,073",
-   "emp_debug": [
-    "lty to Animals Assured, Soil Association, Organic Farmers and Growers and Assured Food Standards. Human Capital Resources As of December 28, 2025, we employed over 63,000 persons. Our success is largely dependent on the skills, experience and efforts of our employees. We rely on an adequate number of skilled employees to serve in critical production roles, such as processing workers and operations supervisors. In managing our business, we focus on a number of human capital measures or objectives, which are rooted in our core values and include the following items: Health and Safety. A co",
-    "over 63,000 persons. Our success is largely dependent on the skills, experience and efforts of our employees. We rely on an adequate number of skilled employees to serve in critical production roles, such as processing workers and operations supervisors. In managing our business, we focus on a number of human capital measures or objectives, which are rooted in our core values and include the following items: Health and Safety. A core tenet of our Company is the promotion of a safe and healthy working environment. Key examples of our focus and commitment include: \u2022 We engage with our team",
-    "Contents improve the skill set of our senior leadership team. We have found that recognizing our employees\u2019 efforts through training for continued advancement strengthens their performance and helps with our goals to achieve business results. Community Support . We are focused on supporting the communities in which we operate and serve. \u2022 Hometown Strong Initiative. Hometown Strong, which we launched in 2020, is an initiative to help the communities in which we operate respond to the unexpected challenges on society. We believe the Hometown Strong initiative has provided consequential i"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/802481/000080248126000011/ppc-20251228.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/802481/000080248126000016/ppc-20260401.htm"
-  },
-  {
    "ticker": "BIDU",
    "name": "Baidu",
    "problems": [
@@ -2140,16 +1989,11 @@
    "ticker": "L",
    "name": "Loews",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": ", reservin HUMAN CAPITAL Including our consolidated subsidiaries, we employed approximately 13,100 persons at December 31, 2025. CNA employed appr",
    "med_snip": null,
-   "emp_debug": [
-    "alk Pipeline Partners, LP 9 Loews Hotels Holding Corporation 17 Altium Packaging LLC 18 Human Capital 18 Information about Our Executive Officers 19 Available Information 19 1A Risk Factors 19 1B Unresolved Staff Comments 46 1C Cybersecurity 46 2 Properties 47 3 Legal Proceedings 47 4 Mine Safety Disclosures 47 PART II 5 Market for the Registrant\u2019s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 48 6 [Reserved] 49 7 Management\u2019s Discussion and Analysis of Financial Condition and Resul",
-    "any nationally recognized branded food, beverage, consumer products and pharmaceutical companies. HUMAN CAPITAL Including our consolidated subsidiaries, we employed approximately 13,100 persons at December 31, 2025. CNA employed approximately 6,600 persons. Boardwalk Pipelines employed approximately 1,300 persons, approximately 100 of whom were covered under collective bargaining agreements. Loews Hotels & Co employed approximately 5,100 persons, approximately 860 of whom were covered under collective bargaining agreements. We and our consolidated subsidiaries believe we have satisfactory",
-    "businesses\u2019 long-term strategic success. Each of us has programs in place that are designed to help employees build their knowledge, skills and experience, as well as to guide their career development. We believe that by employing individuals with different backgrounds and experiences, we can better meet the diverse needs of our stakeholders. We and our subsidiaries offer compensation and benefits packages that we believe are appropriate to each of our businesses. These packages may include 401k and other retirement plans, healthcare and insurance benefits, health savings and flexible spendi"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ank Act, we are required to disclose the ratio of pay of our Chief Executive Officer to that of our median employee, as defined under those rules, excluding our Chief Executive Officer. In order to estimate this ratio, we first determined our employee population using a determination date of December 31, 2025. A new determination date was used this year as it had been three years since the determination date of December 31, 2022 used in the prior year. Under SEC rules, our employee population as of the determination date included approximately 13,440 employees from Loews Corporation and our",
     "on and our consolidated subsidiaries \u2014 CNA, Boardwalk Pipelines and Loews Hotels. We identified the median employee from this population using a compensation measure that incorporated base salary, overtime and any bonuses paid for 2025. For employees hired during 2025, their compensation was annualized to reflect a full year of wages. International employees\u2019 pay was converted to US dollar equivalents using the average of the exchange rates from January 1, 2025 and December 31, 2025. For 2025, the annual total compensation of our Chief Executive Officer, which is equal to the total compensat",
@@ -2310,23 +2154,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/726958/000114036126029280/ny20072699x1_def14a.htm"
   },
   {
-   "ticker": "EG",
-   "name": "Everest",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was $187,057",
-   "emp_debug": [
-    "nes and with a high level of variation regarding geographic, marketing and customer segmentation. Human Capital Management. Our colleagues worldwide are essential to our success, and we strive to attract and retain the highest caliber of talent to meet our business needs as well as the needs of our clients and customers. It is our goal to build skilled, talented, collaborative, inclusive teams and foster a sense of purpose and company culture rooted in a broad range of thought and experiences. As of February 1, 2026, the Company employed 3,064 persons. Management believes that colleague en",
-    "ut a work permit issued by the Bermuda government. Currently, all of our Bermuda-based professional employees who require work permits have been granted permits by the Bermuda government that expire at various times between June 2027 and March 2030. 25 Table of Contents We rely on our processes, people and systems to maintain our operations and manage the operational risks inherent to our business. Any errors, omissions or misconduct by our employees or third-party agents in the execution of these processes could adversely affect our business, results of operations and financial conditio",
-    "rested shareholder\u201d is generally defined as a person who together with that person\u2019s affiliates and associates owns, or within the previous three years did own, 15% or more of a corporation\u2019s outstanding voting shares. Takeovers. Under Bermuda law, if an acquiror makes an offer for shares of a company and, within four months of the offer, the holders of not less than 90% of the shares that are the subject of the offer tender their shares, the acquiror may give the nontendering shareholders notice requiring them to transfer their shares on the terms of the offer. Within one month of receivi"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026024596/eg-20260406.htm"
-  },
-  {
    "ticker": "PHM",
    "name": "Pultegroup",
    "problems": [
@@ -2343,23 +2170,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/822416/000082241626000007/phm-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/822416/000082241626000016/phm-20260312.htm"
-  },
-  {
-   "ticker": "TEL",
-   "name": "TE Connectivity",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee for up to three years unless there have been significant changes in the employee population or compensation arrangements. As the previously identified median employee had been used for three consecutive years, a new median employee was selected for fiscal year 2025. \u25cf Using a measure",
-   "emp_debug": [
-    "e dependent upon or would be materially impacted by any single patent or group of related patents. Human Capital Management We have employees located throughout the world. As of fiscal year end 2026, we employed approximately 104,000 people worldwide, including 14,000 contract employees. Approximately 42,000 were in the Asia\u2013Pacific region, 36,000 were in the EMEA region, and 26,000 were in the Americas region. Of our total employees, approximately 65,000 were employed in manufacturing. Our strong employee base, along with their commitment to uncompromising values, provides the foundation o",
-    "ally impacted by any single patent or group of related patents. Human Capital Management We have employees located throughout the world. As of fiscal year end 2026, we employed approximately 104,000 people worldwide, including 14,000 contract employees. Approximately 42,000 were in the Asia\u2013Pacific region, 36,000 were in the EMEA region, and 26,000 were in the Americas region. Of our total employees, approximately 65,000 were employed in manufacturing. Our strong employee base, along with their commitment to uncompromising values, provides the foundation of our success. We are governed by",
-    "fiscal year end 2026, we employed approximately 104,000 people worldwide, including 14,000 contract employees. Approximately 42,000 were in the Asia\u2013Pacific region, 36,000 were in the EMEA region, and 26,000 were in the Americas region. Of our total employees, approximately 65,000 were employed in manufacturing. Our strong employee base, along with their commitment to uncompromising values, provides the foundation of our success. We are governed by our core values of integrity, accountability, inclusion, teamwork, and innovation. They guide our decisions and our actions, both individually an"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926124497/tel-20260925x10k.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926003934/tel-20260311xdef14a.htm"
   },
   {
    "ticker": "DKS",
@@ -2477,7 +2287,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "tates industrial services. Human Capital At December 31, 2025, we employed approximately 44,000 people, all of whom were located within the Un",
+   "emp_snip": "n skilled personnel necessary to meet our requirements. We are dependent upon a workforce of approximately 44,000 employees, including our project manage",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -2577,23 +2387,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1043277/000104327726000011/chrw-20260323.htm"
   },
   {
-   "ticker": "ACM",
-   "name": "Aecom",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "Median Employee $ 74,214",
-   "emp_debug": [
-    "e from our ability to generate revenue and collect cash from our clients through the billing of our employees\u2019 time spent on client projects and our ability to manage our costs. AECOM Capital primarily derives its income from real estate development sales and management fees. 3 Table of Contents During the first quarter of fiscal 2020, we reorganized our operating and reporting structure to better align with our ongoing professional services business. This reorganization better reflected our continuing operations after the sale of our Management Services segment, the sale of our self-per",
-    "ital platforms improving the client experience and increasing efficiency. 7 Table of Contents Human Capital Management Our principal asset is our employees and large percentages of our employees have technical and professional backgrounds and undergraduate and/or advanced degrees. At the end of our fiscal 2026, we employed approximately 52,000 persons, of whom approximately 18,000 were employed in the United States. We believe that the quality and level of service that our professionals deliver are among the highest in our industry. We are committed to enhancing our position as a lea",
-    "reasing efficiency. 7 Table of Contents Human Capital Management Our principal asset is our employees and large percentages of our employees have technical and professional backgrounds and undergraduate and/or advanced degrees. At the end of our fiscal 2026, we employed approximately 52,000 persons, of whom approximately 18,000 were employed in the United States. We believe that the quality and level of service that our professionals deliver are among the highest in our industry. We are committed to enhancing our position as a leading employer in our industry by attracting and retain"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000006/acm-20260119.htm"
-  },
-  {
    "ticker": "URI",
    "name": "United Rentals",
    "problems": [
@@ -2629,40 +2422,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000019/rjf-20260106.htm"
   },
   {
-   "ticker": "SFD",
-   "name": "Smithfield Foods",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee. The median employee\u2019s total compensation was $60,240",
-   "emp_debug": [
-    "ietary genetics of our animals and foster specific traits that improve their overall performance. Human Capital As of December 28, 2025, we employed approximately 32,000 individuals in the U.S. and approximately 2,500 in Mexico. Approximately 44% of our employees are covered by collective bargaining agreements or are members of labor unions. Our corporate culture emphasizes responsibility, operational excellence and innovation at all levels, 9 and consequently encourages input, initiative and new ideas. To attract and retain employees committed to these values, we recognize the importa",
-    "ximately 32,000 individuals in the U.S. and approximately 2,500 in Mexico. Approximately 44% of our employees are covered by collective bargaining agreements or are members of labor unions. Our corporate culture emphasizes responsibility, operational excellence and innovation at all levels, 9 and consequently encourages input, initiative and new ideas. To attract and retain employees committed to these values, we recognize the importance of training and development, competitive compensation, and an uncompromising commitment to safety. The following highlights key aspects of our human capit",
-    "ll levels, 9 and consequently encourages input, initiative and new ideas. To attract and retain employees committed to these values, we recognize the importance of training and development, competitive compensation, and an uncompromising commitment to safety. The following highlights key aspects of our human capital management approach: \u2022 We strive to provide competitive compensation packages and to reward high performers. Our annual incentive plan provides an additional payment to our exempt employees based on achievement of company metrics and individual performance. We reward innovati"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/91388/000009138826000014/smf-20251228.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/91388/000009138826000022/smf-20260420.htm"
-  },
-  {
-   "ticker": "TSCO",
-   "name": "Tractor Supply",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median team member\u2019s annual total compensation for fiscal 2025 that would be reportable in the Summary Compensation Table was $24,376",
-   "emp_debug": [
-    "th tools such as team member communication devices and mobile point-of-sale devices that enable our team members to provide an enhanced shopping experience to our customers. In addition, our buy online and pickup in-store and ship to store programs, including curbside pickup, provide convenient access for customers to pick up merchandise from our store locations. We also offer store delivery in all of our Tractor Supply stores to meet our customers\u2019 needs. We are in the midst of a multi-year project that began in 2020 to remodel our existing store base, bringing programs to life with new fix",
-    "rand-name medications, expert pharmacy advice, and automatic delivery with its auto-ship program. Human Capital We believe that our team members are the foundation of our business and that their hard work, passion, commitment, and experience drive our success. As a result of our commitment to our team members, we have been recognized by the Great Place to Work Institute as a \u201cGreat Place to Work-Certified\u201d company for six consecutive years. Additionally, we earned a spot on national lists including Computerworld\u2019s Best Places to Work in IT (2025), Newsweek\u2019s America's Most Admired Companie",
-    "cy advice, and automatic delivery with its auto-ship program. Human Capital We believe that our team members are the foundation of our business and that their hard work, passion, commitment, and experience drive our success. As a result of our commitment to our team members, we have been recognized by the Great Place to Work Institute as a \u201cGreat Place to Work-Certified\u201d company for six consecutive years. Additionally, we earned a spot on national lists including Computerworld\u2019s Best Places to Work in IT (2025), Newsweek\u2019s America's Most Admired Companies (2025), and Forbes\u2019 America's Best"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/916365/000119312526126620/d16327ddef14a.htm"
-  },
-  {
    "ticker": "WHR",
    "name": "Whirlpool",
    "problems": [
@@ -2686,7 +2445,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "are subjec Human Capital As of January 31, 2026, we had a global workforce of approximately 79,000 employees. We also hire seasonal employees, prima",
+   "emp_snip": "c transactions that are subjec Human Capital As of January 31, 2026, we had a global workforce of approximately 79,000 employees. We also hire seasonal employ",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -2845,23 +2604,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000022/expe-20260429.htm"
-  },
-  {
-   "ticker": "WRB",
-   "name": "Berkley W R",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee is an underwriter based in the southeastern United States and had annual total compensation of $135,437",
-   "emp_debug": [
-    "to our international operations; \u2022 our ability to attract and retain key personnel and qualified employees; \u2022 continued availability of capital and financing; \u2022 the success of our new ventures or acquisitions and the availability of other opportunities; \u2022 the availability of reinsurance; \u2022 our retention under the Terrorism Risk Insurance Program Reauthorization Act of 2019 (\"TRIPRA\"); \u2022 the ability or willingness of our reinsurers to pay reinsurance recoverables owed to us; \u2022 other legislative and regulatory developments, including those related to business practices in the insu",
-    "and accountability for individuals in positions of responsibility at insurers. In addition, certain employees are individually registered at Lloyd\u2019s. 24 Our insurance business throughout the EU and EEA is subject to \u201cSolvency II,\u201d an insurance regulatory regime governing, among other things, capital adequacy and risk management. Following the U.K.\u2019s withdrawal from the EU, or Brexit, our Lloyd\u2019s managing agency (and the U.K. branch of our Liechtenstein subsidiary) are now subject to a separate U.K. prudential regime, which derives from Solvency II but has begun to diverge from it. Accordin",
-    "nce and, as a consequence, those insurers may be able to price their products more competitively. Human Capital Resources As of January 15, 2026, we employed 8,804 individuals. Of this number, our subsidiaries employed 8,678 individuals and the remaining individuals were employed at the parent company. 26 We believe that our people are our greatest asset and that our corporate culture is the most important intangible driver of long-term value creation for our Company and the highest priority for pursuing long-term risk-adjusted returns and growth in stockholder value. Human Capital M"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/11544/000001154426000005/wrb-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/11544/000119312526170583/d82252ddef14a.htm"
   },
   {
    "ticker": "BX",
@@ -3400,23 +3142,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/319201/000119312526397898/d83268ddef14a.htm"
   },
   {
-   "ticker": "HLT",
-   "name": "Hilton Worldwide",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee, which was $50,461",
-   "emp_debug": [
-    "0 additional individuals employed by third-party owners working at our franchised properties. 9 Human Capital Management Our human capital management strategy focuses on attracting, developing and retaining the best talent in the industry, and our executive committee reviews talent strategy and succession plans on a quarterly basis to assess current and future talent needs. We want to build a strong employee-centered culture that creates connectivity, camaraderie and trust among all employees, which then supports our employees in delivering positive experiences to guests at our hotels. H",
-    "ed by third-party owners working at our franchised properties. 9 Human Capital Management Our human capital management strategy focuses on attracting, developing and retaining the best talent in the industry, and our executive committee reviews talent strategy and succession plans on a quarterly basis to assess current and future talent needs. We want to build a strong employee-centered culture that creates connectivity, camaraderie and trust among all employees, which then supports our employees in delivering positive experiences to guests at our hotels. Hilton's commitment to building",
-    "build a strong employee-centered culture that creates connectivity, camaraderie and trust among all employees, which then supports our employees in delivering positive experiences to guests at our hotels. Hilton's commitment to building strong culture focuses on creating a workplace that offers strong growth opportunities and is driven by purpose. This dedication has earned Hilton global recognition as the 2025 #1 World's Best Workplace by Fortune and Great Place to Work, marking the ninth consecutive year as the top hospitality company in the world. Hilton was recognized as a Great Place to W"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000023/hlt-20260401.htm"
-  },
-  {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals Inc / Ma",
    "problems": [
@@ -3585,16 +3310,11 @@
    "ticker": "SUNB",
    "name": "Sunbelt Rentals",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "ncy, utilize underused capacity, and make Employees As of April 30, 2026, our worldwide workforce consisted of 25,751 full-time and 265 part-time employees,",
    "med_snip": null,
-   "emp_debug": [
-    "nd integrated solution tailored for megaprojects and large job sites. It provides customers and our team members with a unified, real-time view and control of job site activity, including managed access control to the job site, video and IoT-based surveillance and alerts, equipment operating access control (governing who can operate which assets and when), and real-time visibility into asset location, utilization and geo-fencing. Our Vehicle Delivery Optimization System 4.0 (\u201cVDOS 4.0\u201d), is a machine learning-powered logistics platform used by dispatchers to manage deliveries and collections",
-    "ll fragmented. Our largest competitors in the U.K. market are Speedy Hire, HSS ProService and Vp. Employees As of April 30, 2026, our worldwide workforce consisted of 25,751 full-time and 265 part-time employees, of which 21,826 were located in North America and 4,190 were located in the United Kingdom. Approximately 7% of our employees in North America are members of the laborers\u2019, teamsters\u2019 or operating engineers\u2019 unions. We believe that, overall, our relations with our employees are good. Staff costs remain our largest individual cost and amounted to $2,616 million in the fiscal year e",
-    "K. market are Speedy Hire, HSS ProService and Vp. Employees As of April 30, 2026, our worldwide workforce consisted of 25,751 full-time and 265 part-time employees, of which 21,826 were located in North America and 4,190 were located in the United Kingdom. Approximately 7% of our employees in North America are members of the laborers\u2019, teamsters\u2019 or operating engineers\u2019 unions. We believe that, overall, our relations with our employees are good. Staff costs remain our largest individual cost and amounted to $2,616 million in the fiscal year ended April 30, 2026 and $2,417 million in the fi"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "he Company; and (v) competitive market practice. Base salaries are typically positioned around the median level for comparable positions in the relevant market for talent. In general, increases will normally be no higher than the typical increases for other employees in the relevant geography. Each of the Committees may, in its discretion, provide larger increases in certain circumstances, such as a change in scope and/or responsibilities or development in the role. Not applicable. Annual Cash Bonus Annual cash bonuses for fiscal 2026 were facilitated through the Ashtead Group plc 2017",
     "hese considerations, the Remuneration Committee may have decided to set compensation above or below median peer group levels. Base Salaries The Remuneration Committee\u2019s review of the CEO\u2019s 2026 base salary, and the CEO\u2019s review of the base salaries for the other named executive officers, in each case, considered the performance of Ashtead and the named executive officer, increases in salaries for the wider workforce, comparable salary practices of companies within our peer group, and the prevailing macroeconomic environment. Based on these reviews, the following increases were approved eff",
@@ -3869,23 +3589,6 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1130310/000113031026000008/cnp-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1130310/000110465926023457/tm261341-3_def14a.htm"
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee. For our last completed fiscal year, which ended July 31, 2026: \u2022 The median of the annual total compensation of all employees of our Company and our consolidated subsidiaries in fiscal 2026 was approximately $260,431",
-   "emp_debug": [
-    "of supply or fixed pricing, which increases our exposure to supply shortages or price increases. HUMAN CAPITAL We believe our ongoing success depends on our employees. As AI transforms the cybersecurity landscape, we continue to invest in our workforce to build AI fluency that enables our employees to innovate, adapt, and meet evolving customer needs while delivering on our mission of protecting our digital way of life. With a global workforce of 21,921 as of July 31, 2026, our People Strategy is a critical element of our overall company strategy and is overseen by our Chief People Offi",
-    "upply shortages or price increases. HUMAN CAPITAL We believe our ongoing success depends on our employees. As AI transforms the cybersecurity landscape, we continue to invest in our workforce to build AI fluency that enables our employees to innovate, adapt, and meet evolving customer needs while delivering on our mission of protecting our digital way of life. With a global workforce of 21,921 as of July 31, 2026, our People Strategy is a critical element of our overall company strategy and is overseen by our Chief People Officer who regularly updates our board of directors and the board",
-    "epends on our employees. As AI transforms the cybersecurity landscape, we continue to invest in our workforce to build AI fluency that enables our employees to innovate, adapt, and meet evolving customer needs while delivering on our mission of protecting our digital way of life. With a global workforce of 21,921 as of July 31, 2026, our People Strategy is a critical element of our overall company strategy and is overseen by our Chief People Officer who regularly updates our board of directors and the board\u2019s Compensation and People Committee on human capital matters. Our People Strategy i"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1327567/000130817926000432/panw-20261027.htm"
   },
   {
    "ticker": "DOLE",
@@ -4337,23 +4040,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1796209/000162828026023528/apg-20260331.htm"
   },
   {
-   "ticker": "RPM",
-   "name": "Rpm International",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee ($60,150",
-   "emp_debug": [
-    "discharge of hazardous materials into the soil, water and air; and \u2022 the health and safety of our associates. For information regarding environmental accruals, see Note P, \u201cContingencies and Accrued Losses,\u201d to the Consolidated Financial Statements. For more information concerning certain environmental matters affecting us, see \u201cItem 3 \u2014 Legal Proceedings \u2014 Environmental Proceedings\u201d in this Annual Report on Form 10-K. Human Capital We understand that our company is only as strong as the team behind it. With the consistent support and dedication of leadership at all levels, we foster a",
-    "see \u201cItem 3 \u2014 Legal Proceedings \u2014 Environmental Proceedings\u201d in this Annual Report on Form 10-K. Human Capital We understand that our company is only as strong as the team behind it. With the consistent support and dedication of leadership at all levels, we foster a workplace that supports our associates as individuals and helps them thrive in their current positions and strive to accomplish their future aspirations. Our human capital management strategy includes sustainable best practices in professional development, benefits, health and safety, and community involvement in an effort to",
-    "to share the benefits of a successful business, we must maintain a premium benefits program for our associates. For U.S. associates, we offer an attractive benefits package, including defined benefit pension plans, medical, telehealth, tuition reimbursement and an employer-matched 401(k). We also offer an Employee Assistance Program (\u201cEAP\u201d) which focuses on behavioral health and provides resources for financial and legal matters. Mental health support is key to associates, who may get support through the EAP as well as through telehealth and our health plans. Similar ancillary benefits are o"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/110621/000119312526312142/rpm-20260531.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/110621/000119312526365259/d66570ddef14a.htm"
-  },
-  {
    "ticker": "MCO",
    "name": "Moodys",
    "problems": [
@@ -4682,23 +4368,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm"
   },
   {
-   "ticker": "A",
-   "name": "Agilent Technologies",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee, the annual total compensation was then calculated according to the SEC\u2019s rules for the Summary Compensation Table. The annual total compensation of our median employee for fiscal year 2025 was $82,873",
-   "emp_debug": [
-    "al condition. To date, none has had a material impact on our operations. 15 Table of Contents Human Capital Management As of October 31, 2025, we employed approximately 18,100 persons, of whom approximately 7,100 were based in the Americas, 4,400 in Europe and 6,600 in Asia Pacific. We also leverage temporary workers to provide flexibility for our business and manufacturing needs. Mission. Our instruments, software, services, solutions and people provide trusted answers to customers\u2019 most challenging questions. Whether we are working with our customers to keep food supplies safe, imp",
-    "oyees throughout the world devote thousands of volunteer hours to community service activities. Our employees may take up to six days of paid time off each year for volunteer activities with charities and organizations. We also support a giving program, which provides employees the opportunity to support a broad range of eligible non-profit organizations in their communities in the areas of health and human services, arts and culture, education and literacy, environment and conservation, and family and civic betterment. 16 Table of Contents Information about our Executive Officers The",
-    "nteer activities with charities and organizations. We also support a giving program, which provides employees the opportunity to support a broad range of eligible non-profit organizations in their communities in the areas of health and human services, arts and culture, education and literacy, environment and conservation, and family and civic betterment. 16 Table of Contents Information about our Executive Officers The names of our current executive officers and their ages, titles and biographies appear below: Bret DiMarco , 57, has served as our Senior Vice President, Agilent and Ch"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1090872/000109087225000087/a-20251031.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1090872/000119312526040286/a-20260203.htm"
-  },
-  {
    "ticker": "NTAP",
    "name": "NetApp",
    "problems": [
@@ -4806,23 +4475,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1047127/000119312526140275/d943236ddef14a.htm"
-  },
-  {
-   "ticker": "WMG",
-   "name": "Warner Music",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee. We identified our median employee, whose total compensation, calculated in accordance with the rules applicable to the Summary Compensation Table as provided in Item 402(u)(2) of Regulation S-K, was $83,212",
-   "emp_debug": [
-    "the United States, copyright protection for works created as \u201cworks made for hire\u201d (e.g., works of employees or certain specially commissioned works) on or after January 1, 1978 generally lasts for 95 years from first publication or 120 years from creation, whichever expires first. The period of copyright protection for works created on or after January 1, 1978 that are not \u201cworks made for hire\u201d lasts for the life of the author plus 70 years. Works created and published or registered in the United States prior to January 1, 1978 generally enjoy copyright protection for 95 years, subject to co",
-    "the purchase of up to $1.65 billion of catalogs across both Recorded Music and Music Publishing. Human Capital As of September 30, 2026, we employed approximately 4,700 persons worldwide, including temporary and part-time employees as well as employees that were added through acquisitions. As of such date, none of our employees in the United States were subject to a collective bargaining agreement, although certain employees in our non-domestic companies were covered by national labor agreements. We believe that our relationship with our employees is good. 19 As a global music enterta",
-    "mber 30, 2026, we employed approximately 4,700 persons worldwide, including temporary and part-time employees as well as employees that were added through acquisitions. As of such date, none of our employees in the United States were subject to a collective bargaining agreement, although certain employees in our non-domestic companies were covered by national labor agreements. We believe that our relationship with our employees is good. 19 As a global music entertainment company, we recognize the strength that diversity brings to our teams. The work we do is powered by our diverse, talente"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1319161/000131916126000042/wmg-20260930.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1319161/000114036126001664/ny20057694x1_def14a.htm"
   },
   {
    "ticker": "VSNT",
@@ -5100,16 +4752,11 @@
    "ticker": "DAR",
    "name": "Darling Ingredients",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "fessional certification. As of January 3, 2026, the Company employed globally approximately 15,000 persons full-time. While we have no national or",
    "med_snip": null,
-   "emp_debug": [
-    "s for preparing nutritional supplements and the drying and processing of raw materials. Page 12 HUMAN CAPITAL We are committed to having an engaged and inclusive workplace that fosters learning, development and innovation, and we are committed to building a culture and working environment that is inclusive and respectful for all, and where our employees can do their best work and feel valued for their contributions. We are keenly aware that our people are fundamental to the ongoing success of our business. Accordingly, we are committed to the health, safety and wellness of our employees.",
-    "ip, performance management tactics and more. To encourage job growth and career advancement for all employees, we announce job openings internally before advertising them externally. In addition, to encourage ongoing leadership development and remove potential barriers to continuing education, we offer an educational assistance program for employees who wish to pursue a degree program or professional certification. As of January 3, 2026, the Company employed globally approximately 15,000 persons full-time. While we have no national or multi-plant union contracts, at January 3, 2026, approxim",
-    "d remove potential barriers to continuing education, we offer an educational assistance program for employees who wish to pursue a degree program or professional certification. As of January 3, 2026, the Company employed globally approximately 15,000 persons full-time. While we have no national or multi-plant union contracts, at January 3, 2026, approximately 17% of the Company\u2019s North American employees were covered by multiple collective bargaining agreements. In addition, approximately 66% of Darling Ingredients International's employees are covered by various collective bargaining agreem"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "working capital needed to operate that asset. Our return on capital targets are set to reflect the median historical performance levels for our Performance Peer Group. The following chart shows that by aligning our executive compensation with combined adjusted EBITDA and capital deployment performance, with a TSR modifier, the realizable pay levels provided by our executive compensation program to our CEO are well-aligned to our stock price performance over the long-term: INDEX YEAR 2020 2020 2021 2022 2023 2024 2025 CEO Pay Measure: Realizable Pay 1-Year $ 8,674 $ 8,022",
     "disclosure about the relationship of the annual total compensation of an employee identified as the median compensated individual to the annual total compensation of Mr. Stuewe, our Chief Executive Officer. Ratio For 2025, \u220e The median of the annual total compensation of all of our employees, other than Mr. Stuewe, was $69,082. \u220e Mr. Stuewe\u2019s annual total compensation, as reported in the Total column of the 2025 Summary Compensation Table on page 49, was $9,402,554. \u220e Based on this information, the ratio of the annual total compensation of Mr. Stuewe to the median of the annual",
@@ -5310,40 +4957,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526267599/d142920ddef14a.htm"
   },
   {
-   "ticker": "EHC",
-   "name": "Encompass Health",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee as of December 31, 2025. We annualized pay amounts for those who started employment with us during 2025. Our median employee\u2019s 2025 SCT Total Compensation was $50,647",
-   "emp_debug": [
-    "ompass Health Way, our core set of values developed through input from a broad cross section of our employees. The Encompass Health Way calls on each of our employees to set the standard, lead with empathy, do what\u2019s right, focus on the positive, and ensure we are stronger together. We believe our culture is essential to attracting and retaining talent. For further discussion of our human capital management and our award-winning culture, see the section titled \u201cHuman Capital Management\u201d below. 2 \u2022 Change Agility . We have a demonstrated ability to adapt in the face of numerous and signific",
-    "gh input from a broad cross section of our employees. The Encompass Health Way calls on each of our employees to set the standard, lead with empathy, do what\u2019s right, focus on the positive, and ensure we are stronger together. We believe our culture is essential to attracting and retaining talent. For further discussion of our human capital management and our award-winning culture, see the section titled \u201cHuman Capital Management\u201d below. 2 \u2022 Change Agility . We have a demonstrated ability to adapt in the face of numerous and significant regulatory, legislative, and operating environment ch",
-    "believe our culture is essential to attracting and retaining talent. For further discussion of our human capital management and our award-winning culture, see the section titled \u201cHuman Capital Management\u201d below. 2 \u2022 Change Agility . We have a demonstrated ability to adapt in the face of numerous and significant regulatory, legislative, and operating environment changes. We believe our consistent and disciplined operating model allows us to be nimble and responsive to change as we have shown following a number of significant changes to our Medicare payment system. \u2022 Strategic Relationshi"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/785161/000078516126000081/ehc-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/785161/000078516126000105/ehc-20260406.htm"
-  },
-  {
-   "ticker": "BRO",
-   "name": "Brown & Brown",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee.\u201d 6. Once we identified our substitute median employee, we combined all of the elements of such employee\u2019s compensation for 2025 in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, resulting in annual total compensation of $74,010",
-   "emp_debug": [
-    "segment\u2019s total commissions and fees. As of December 31, 2025, our Retail segment employed 14,531 employees. Our Retail segment has physical locations in 44 states plus Bermuda, Canada, Cayman Islands, India, the Netherlands, Republic of Ireland and the United Kingdom. In connection with selling and marketing of insurance coverages, we provide a broad range of related services to our customers, such as risk management strategies, loss control surveys and analysis, consultation in connection with placing insurance coverages and claims processing. Specialty Distribution segment The Special",
-    "k management business. As of December 31, 2025, our Specialty Distribution segment employed 7,905 employees. Our Specialty Distribution segment has physical locations in the United States, Belgium, Canada, France, Germany, Hong Kong, Italy, Malaysia, the Netherlands, Singapore, United Arab Emirates and the United Kingdom. Competition The insurance intermediary business is highly competitive, and numerous firms actively compete with us for customers and insurance markets. Competition in the insurance business is largely based upon innovation, knowledge, understanding of terms and conditio",
-    "revocation, suspension and renewal of licenses. We endeavor to monitor the licensing status of our employees, but the possibility exists that we and/or our employees could be excluded or temporarily suspended from carrying on some or all of our activities in a particular jurisdiction in addition to being subjected to fines. Human Capital As of December 31, 2025, Brown & Brown employed 22,888 individuals worldwide. We have agreements with our sales team and certain other employees to: \u2022 Safeguard our confidential information and trade secrets, \u2022 Restrict post-employment solicitation of"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/79282/000119312526046984/bro-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/79282/000119312526122172/d30704ddef14a.htm"
-  },
-  {
    "ticker": "HUBB",
    "name": "Hubbell",
    "problems": [
@@ -5438,23 +5051,6 @@
    "proxy": null
   },
   {
-   "ticker": "OPCH",
-   "name": "Option Care Health",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee is $55,342",
-   "emp_debug": [
-    "rsing services to support the above therapies, comprised of its nursing team of approximately 2,700 employees, and through its network of sub-contracted nursing agencies. 6 Table of Contents Sales and Marketing The Company\u2019s sales and marketing efforts focus on three primary objectives: (1) building new relationships and expanding existing contracts with managed care organizations; (2) establishing, maintaining and strengthening relationships with local and regional health systems, specialty prescribers, and other patient referral sources; and (3) maintaining existing and developing ne",
-    "arrangements for each day for which reporting is required to have been made under the Stark Law. Human Capital Resources The Company\u2019s mission is to transform healthcare by providing innovative services that improve outcomes, reduce costs and deliver hope for patients and their families. The values we embody support each of our team members as they deliver life-changing, extraordinary care. As of December 31, 2025, the Company employed 6,528 persons on a full-time basis and 1,738 persons on a part-time basis. The majority of its part-time employees are clinicians due to the nature and t",
-    "ce costs and deliver hope for patients and their families. The values we embody support each of our team members as they deliver life-changing, extraordinary care. As of December 31, 2025, the Company employed 6,528 persons on a full-time basis and 1,738 persons on a part-time basis. The majority of its part-time employees are clinicians due to the nature and timing of the services the Company provides. Attracting and retaining a highly skilled and diverse team to deliver extraordinary care is a top priority. The Company\u2019s strategy includes four distinct areas to empower our people so that"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1014739/000101473926000008/bios-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1014739/000114036126013825/ny20062823x1_def14a.htm"
-  },
-  {
    "ticker": "AEO",
    "name": "American Eagle Outfitters",
    "problems": [
@@ -5471,23 +5067,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/919012/000119312526132097/aeo-20260131.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/919012/000119312526227158/d70088ddef14a.htm"
-  },
-  {
-   "ticker": "DY",
-   "name": "Dycom Industries",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee of the Company (the \u201cPay Ratio Disclosure\u201d). For fiscal 2026: \u2022 The median of the annual total compensation for all of the Company\u2019s employees, other than the Chief Executive Officer (the \u201cmedian employee\u201d) was $59,800",
-   "emp_debug": [
-    "ility to keep pace with technological developments; \u2022 our ability to attract and retain qualified employees and subcontractors; 3 Table of Contents \u2022 the impact of a failure, outage or cybersecurity breach of our technology or information technology systems or those of third-party providers; \u2022 other risks outlined in our periodic filings with the SEC; and \u2022 other factors that are discussed within Item 1. Business , Item 1A. Risk Factors and Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations of this Annual Report on Form 10-K. Our forward",
-    "on. We believe that we compare favorably to our competitors when evaluated against these factors. Human Capital Resources We employed approximately 19,556 persons as of January 31, 2026. We focus significant attention on attracting and retaining talented and experienced individuals to manage and support our operations. We offer our employees a broad range of company-paid benefits, and we believe our compensation package and benefits are competitive with others in our industry. We are committed to hiring, developing and supporting a workforce that consists of well-trained and highly motivat",
-    "enefit Plans We sponsor a defined contribution plan that provides retirement benefits to eligible employees who elect to participate (the \u201cDycom Plan\u201d). Under the plan, participating employees may defer up to 75 % of their base pre-tax eligible compensation up to the IRS limits. From fiscal 2024 through December 31, 2025, we contributed 50 % of the first 6 % of base eligible compensation that a participant contributes to the plan and may make discretionary matching contributions from time to time. Effective January 1, 2026, we increased our contribution to 100 % of the first 3 % of base elig"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000008/dy-20260131.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000017/dy-20260414.htm"
   },
   {
    "ticker": "TPC",
@@ -5898,16 +5477,11 @@
    "ticker": "CSL",
    "name": "Carlisle",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Human Capital Resources As of December 31, 2025, we employed approximately 5,900 people, including approximately 4,800 employee",
    "med_snip": null,
-   "emp_debug": [
-    "t incorporated by reference and should not be considered part of this Annual Report on Form 10-K. Human Capital Resources As of December 31, 2025, we employed approximately 5,900 people, including approximately 4,800 employees in our U.S operations and excluding approximately 300 contractors. Approximately 500 of our employees, including international locations, were represented by unions under contracts that expire at varying times in the future. We believe we maintain good relations with all employees and their unions. We believe that the attraction, development, and retention of talen",
-    "es As of December 31, 2025, we employed approximately 5,900 people, including approximately 4,800 employees in our U.S operations and excluding approximately 300 contractors. Approximately 500 of our employees, including international locations, were represented by unions under contracts that expire at varying times in the future. We believe we maintain good relations with all employees and their unions. We believe that the attraction, development, and retention of talent are critical to our ability to achieve our strategy, and a trained, diverse, and inspired workforce is integral to deli",
-    "ployees in our U.S operations and excluding approximately 300 contractors. Approximately 500 of our employees, including international locations, were represented by unions under contracts that expire at varying times in the future. We believe we maintain good relations with all employees and their unions. We believe that the attraction, development, and retention of talent are critical to our ability to achieve our strategy, and a trained, diverse, and inspired workforce is integral to delivering value to our stakeholders. Our recruiting process is designed to reach a broad and diverse pool"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "rnings C. Pay Ratio Disclosure The SEC rules require the Company to disclose annually: (i) the median annual total compensation of all employees of the Company (excluding Mr. Koch, the Company\u2019s principal executive officer); (ii) the annual total compensation of Mr. Koch; and (iii) the ratio of Mr. Koch\u2019s annual total compensation to the median annual total compensation of all other employees. 49 Table of Contents Based on the methodology and material assumptions described below, the Company has estimated these amounts to be as follows: Median annual total compensation of all empl",
     "total compensation of Mr. Koch; and (iii) the ratio of Mr. Koch\u2019s annual total compensation to the median annual total compensation of all other employees. 49 Table of Contents Based on the methodology and material assumptions described below, the Company has estimated these amounts to be as follows: Median annual total compensation of all employees (excluding Mr. Koch) $123,093 Annual total compensation of Mr. Koch $11,359,438 Ratio of Mr. Koch\u2019s annual total compensation to the median annual total compensation of all other employees 92:1 To determine the median employee in",
@@ -6043,16 +5617,11 @@
    "ticker": "LOGI",
    "name": "Logitech International S.a",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "ly through contingent workforce arrangements. As of March 31, 2026, we employed approximately 7,300 persons, of which approximately 2,300 were empl",
    "med_snip": null,
-   "emp_debug": [
-    "A \"Risk Factors\" and Note 7 Income Taxes in our Notes to consolidated financial statements below. Human Capital Resources Employees Our human capital resources include persons employed directly by us or indirectly through contingent workforce arrangements. As of March 31, 2026, we employed approximately 7,300 persons, of which approximately 2,300 were employed in our Suzhou manufacturing operations. This includes people employed directly by us, or indirectly through contingent workforce arrangements. None of Logitech's U.S. direct employees are represented by a labor union or are subject",
-    "7 Income Taxes in our Notes to consolidated financial statements below. Human Capital Resources Employees Our human capital resources include persons employed directly by us or indirectly through contingent workforce arrangements. As of March 31, 2026, we employed approximately 7,300 persons, of which approximately 2,300 were employed in our Suzhou manufacturing operations. This includes people employed directly by us, or indirectly through contingent workforce arrangements. None of Logitech's U.S. direct employees are represented by a labor union or are subject to a collective bargainin",
-    "n our Notes to consolidated financial statements below. Human Capital Resources Employees Our human capital resources include persons employed directly by us or indirectly through contingent workforce arrangements. As of March 31, 2026, we employed approximately 7,300 persons, of which approximately 2,300 were employed in our Suzhou manufacturing operations. This includes people employed directly by us, or indirectly through contingent workforce arrangements. None of Logitech's U.S. direct employees are represented by a labor union or are subject to a collective bargaining agreement. Cer"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "3000 over the three-year performance period. \u2022 Reduces the vesting level if our TSR is below the median. \u2022 Enhances the vesting level if our TSR exceeds the median. Performance Period: April 1, 2025 to March 31, 2028 Relative TSR reflects (i) the aggregate change in the 30-day average closing price of Logitech shares against the companies in the Russell 3000,and (ii) the value (if any) returned to shareholders in the form of dividends or similar distributions, assumed to be reinvested in shares when paid, each at the beginning and the end of a three-year performance period. The vest",
     "vesting level if our TSR is below the median. \u2022 Enhances the vesting level if our TSR exceeds the median. Performance Period: April 1, 2025 to March 31, 2028 Relative TSR reflects (i) the aggregate change in the 30-day average closing price of Logitech shares against the companies in the Russell 3000,and (ii) the value (if any) returned to shareholders in the form of dividends or similar distributions, assumed to be reinvested in shares when paid, each at the beginning and the end of a three-year performance period. The vested percentage attributable to each metric is determined by str",
@@ -6167,16 +5736,11 @@
    "ticker": "LSTR",
    "name": "Landstar System",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "anizations. As of December 27, 2025, the Company and its subsidiaries employed 1,378 individuals, or 1,294 individuals excluding employe",
    "med_snip": null,
-   "emp_debug": [
-    "ally lower than for the quarters ending in June, September and December. 12 Table of Contents Human Capital Resources We believe our employees are among our most important resources and are critical to our continued success. Landstar has established \u201cCore Values\u201d to help guide employee behavior, decision-making and culture within our Company, and to foster alignment and engagement among our employees. Landstar\u2019s Core Values are: We focus significant attention on attracting and retaining talented and experienced individuals to manage and support our operations. To attract and retain t",
-    "n June, September and December. 12 Table of Contents Human Capital Resources We believe our employees are among our most important resources and are critical to our continued success. Landstar has established \u201cCore Values\u201d to help guide employee behavior, decision-making and culture within our Company, and to foster alignment and engagement among our employees. Landstar\u2019s Core Values are: We focus significant attention on attracting and retaining talented and experienced individuals to manage and support our operations. To attract and retain top talent in our highly competitive indus",
-    "th key business objectives and strategic goals and are intended to motivate strong performance. Our employees are eligible to participate in our medical, dental and vision programs, a 401(k) savings/retirement plan, flexible time-off, employer-provided life and disability insurance, our wellness program, our tuition reimbursement program, and an array of voluntary benefits designed to meet individual needs. We engage firms nationally recognized in the benefits area to objectively evaluate our programs and benchmark them against peers and other similarly situated organizations. As of December"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "e calculated in a manner consistent with Item 402(u) of Regulation S-K. Landstar identified its \u201cmedian employee\u201d by examining the 2025 total cash compensation for all individuals, excluding our CEO, who were employed by the Company on December 27, 2025, the last day of the Company\u2019s 2025 fiscal year. All employees, whether employed on a full-time, part-time or temporary basis, were included in this calculation. The Company (i) did not make any assumptions, adjustments or estimates with respect to total cash compensation, (ii) did not annualize the compensation for any employees that were n",
     "not widely distribute annual equity awards throughout its employee workforce. After identifying the median employee based on total cash compensation, the Company calculated annual total compensation for such employee using the same methodology used for the Named Executives as set forth in the 2025 Summary Compensation Table. As illustrated in the table below, Landstar\u2019s 2025 CEO to median employee pay ratio was 84.2:1. CEO to Median Employee Pay Ratio President & CEO Median Employee Base Salary $ 800,000 $ 50,850 Stock Awards 3,473,049 \u2014 Non-equity incentive plan compen",
@@ -6210,7 +5774,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "Resources Our Employees We invest in our highly-skilled global workforce of approximately 17,900 people in accordance with our Guiding Value: e",
+   "emp_snip": "Human Capital Resources Our Employees We invest in our highly-skilled global workforce of approximately 17,900 people in accordance with our Guiding V",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -6529,16 +6093,11 @@
    "ticker": "EQPT",
    "name": "EquipmentShare.com",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "subsidiaries ( Human Capital Employees As of December 31, 2025, we employed 8,206 individuals across our 385 operating locations. Our",
    "med_snip": null,
-   "emp_debug": [
-    "nal processes for monitoring risk related to third-party providers and technology dependencies. Human Capital Employees As of December 31, 2025, we employed 8,206 individuals across our 385 operating locations. Our headcount has grown in line with the expansion of our rental footprint and platform services. We believe our relationships with employees are positive and we have not experienced any work stoppages. A portion of our workforce is subject to collective bargaining agreements. As of December 31, 2025, 28 locations were covered by such agreements, representing approximate",
-    "r monitoring risk related to third-party providers and technology dependencies. Human Capital Employees As of December 31, 2025, we employed 8,206 individuals across our 385 operating locations. Our headcount has grown in line with the expansion of our rental footprint and platform services. We believe our relationships with employees are positive and we have not experienced any work stoppages. A portion of our workforce is subject to collective bargaining agreements. As of December 31, 2025, 28 locations were covered by such agreements, representing approximately 2.8% of our e",
-    "th the expansion of our rental footprint and platform services. We believe our relationships with employees are positive and we have not experienced any work stoppages. A portion of our workforce is subject to collective bargaining agreements. As of December 31, 2025, 28 locations were covered by such agreements, representing approximately 2.8% of our employees. We continue to invest in workforce development to support our growth and operational capabilities. Employee levels may vary based on business activity, market expansion, or seasonal factors. 9 Table of Contents Health a"
-   ],
+   "emp_debug": null,
    "med_debug": [],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1693736/000162828026019656/eqpt-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1693736/000162828026026338/eqpt-20260421.htm"
@@ -6665,16 +6224,11 @@
    "ticker": "SCI",
    "name": "Service Corp International",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Human Capital Management At December 31, 2025, we employed 17,869 full-time individuals and 7,318 part-time individuals. Of the full-time associates, 16,556 we",
    "med_snip": null,
-   "emp_debug": [
-    "rty and funeral and cemetery merchandise and services at the time of need and on a preneed basis. Human Capital Management At December 31, 2025, we employed 17,869 full-time individuals and 7,318 part-time individuals. Of the full-time associates, 16,556 were employed in the funeral and cemetery operations and 1,313 were employed in corporate areas of our business. Approximately 2.2% of our associates are represented by unions. Although labor disputes occur from time to time, relations with associates are generall y considered favorable. We reach out to our associates for feedback througho",
-    "1, 2025, we employed 17,869 full-time individuals and 7,318 part-time individuals. Of the full-time associates, 16,556 were employed in the funeral and cemetery operations and 1,313 were employed in corporate areas of our business. Approximately 2.2% of our associates are represented by unions. Although labor disputes occur from time to time, relations with associates are generall y considered favorable. We reach out to our associates for feedback throughout their employment at SCI using a variety o f voluntary employee surveys in an effort to determine if we are meeting the needs and expectat",
-    "ry operations and 1,313 were employed in corporate areas of our business. Approximately 2.2% of our associates are represented by unions. Although labor disputes occur from time to time, relations with associates are generall y considered favorable. We reach out to our associates for feedback throughout their employment at SCI using a variety o f voluntary employee surveys in an effort to determine if we are meeting the needs and expectations of our workforce. In 2025, building on our past workplace surveys, we launched our We Listen Survey, which measures engagement across areas including rec"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ies set forth in Annex B in this Proxy Statement, against which SCI is positioned near or above the median in terms of revenue, market capitalization, and enterprise value. The Peer Comparator Group does not include Carriage Services, Inc., a direct industry competitor, as it did not meet the relevant financial criteria for inclusion. 2026 Proxy Statement 47 Executive Compensation Compensation Committee Report The Compensation Committee has reviewed and discussed the Compensation Discussion and Analysis with management. The Committee reviewed the 2025 total compensation design compon",
     "402(u) of Regulation S-K, we are providing the following information about the relationship of the median of the annual total compensation of our employees (excluding the CEO) and the annual total compensation of our CEO. The pay ratio included in this information is a reasonable estimate calculated in a manner consistent with Item 402(u) of Regulation S-K. We used December 31, 2025 as our determination date and identified the median employee by examining total gross wages for all full-time, part-time, and seasonal employees who were employed at that date. After identifying the median emplo",
@@ -6899,23 +6453,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/102729/000110465926026141/tm261352-2_def14a.htm"
   },
   {
-   "ticker": "COO",
-   "name": "Cooper",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was identified, we calculated the median employee\u2019s total annual compensation in accordance with the requirements of the Summary Compensation Table. As calculated, we determined: \u2022 The annual total compensation of our median-paid employee for fiscal 2025 was $48,540",
-   "emp_debug": [
-    "clinics, and hospitals/surgery centers for surgical procedures is less during the holiday season. HUMAN CAPITAL RESOURCES As of October 31, 2025, we had a workforce of more than 15,000. Our employees are located around the world, with 52% in Americas, 42% in EMEA and 6% in Asia Pacific. Human capital management areas of focus include a people-focused culture; embedding connection and belonging; fostering an environment of health, safety, and well-being; investing in and developing our employees through training and engagement. Our employees are a key differentiator in our overall strategy.",
-    "res is less during the holiday season. HUMAN CAPITAL RESOURCES As of October 31, 2025, we had a workforce of more than 15,000. Our employees are located around the world, with 52% in Americas, 42% in EMEA and 6% in Asia Pacific. Human capital management areas of focus include a people-focused culture; embedding connection and belonging; fostering an environment of health, safety, and well-being; investing in and developing our employees through training and engagement. Our employees are a key differentiator in our overall strategy. We believe we have good relations with our workforce, and",
-    "on. HUMAN CAPITAL RESOURCES As of October 31, 2025, we had a workforce of more than 15,000. Our employees are located around the world, with 52% in Americas, 42% in EMEA and 6% in Asia Pacific. Human capital management areas of focus include a people-focused culture; embedding connection and belonging; fostering an environment of health, safety, and well-being; investing in and developing our employees through training and engagement. Our employees are a key differentiator in our overall strategy. We believe we have good relations with our workforce, and we invest in our workforce to meet"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/711404/000162828025055615/coo-20251031.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/711404/000162828026011110/coo-20260224.htm"
-  },
-  {
    "ticker": "SWKS",
    "name": "Skyworks Solutions",
    "problems": [
@@ -6956,7 +6493,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "ber 31, 2025, our businesses employed approximately 9,600 individuals, of which approximately 1,600 employees are located inside the United States. O",
+   "emp_snip": "ital Management Our People As of December 31, 2025, our businesses employed approximately 9,600 individuals, of which approximately 1,600 employees",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -7044,23 +6581,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/894405/000110465926027357/tmb-20260424xdef14a.htm"
   },
   {
-   "ticker": "LBRT",
-   "name": "Liberty Energy",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was $128,701",
-   "emp_debug": [
-    "communication across all areas of Liberty operations and direct support to organizations where our employees live and work. In 2021, we launched Love, Liberty, our corporate matching program, to double our impact and encourage our employees to get involved in their communities. Cyclical Nature of Industry We operate in a cyclical industry reflecting global oil and gas supply and demand dynamics, current and expected future oil and gas commodity prices, and the perceived stability and sustainability of those prices. Global oil and gas supply and demand can be impacted by general domestic a",
-    "ts and other confidential and/or proprietary information relating to the technologies we develop. Human Capital Management As of December 31, 2025, we had approximately 5,800 employees and no unionized labor. We believe we have good relations with our employees and that one of our key competitive advantages is our people. Our highly trained, experienced and motivated employees are critical to delivering our hydraulic fracturing services and supporting our entry into the distributed power business. Taking care of our employees is one of our top priorities, and we continually invest in hirin",
-    "logies we develop. Human Capital Management As of December 31, 2025, we had approximately 5,800 employees and no unionized labor. We believe we have good relations with our employees and that one of our key competitive advantages is our people. Our highly trained, experienced and motivated employees are critical to delivering our hydraulic fracturing services and supporting our entry into the distributed power business. Taking care of our employees is one of our top priorities, and we continually invest in hiring, training and retaining the employees we believe to be the best in our field."
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1694028/000169402826000006/lbrt-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1694028/000199937126005123/lbrt-def14a_041426.htm"
-  },
-  {
    "ticker": "VICI",
    "name": "Vici Properties",
    "problems": [
@@ -7130,23 +6650,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/940942/000114036125012045/ny20037326x1_def14a.htm"
   },
   {
-   "ticker": "MKSI",
-   "name": "Mks",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was $74,240",
-   "emp_debug": [
-    "nnel in the development of new products in order to reduce the time to market for new products. Our employees also work closely with our customers\u2019 development personnel, helping us to identify and define future technical needs on which to focus research and development efforts. We support research at academic institutions targeted at advances in materials science, semiconductor process development and photonics. Our research and development expenses were $299 million, $271 million and $288 million for 2025, 2024 and 2023, respectively. Our research and development efforts include numerous p",
-    "and Control of Chemical Substances (2024) and List of Chemicals under Priority Control in China. Human Capital In order to compete and succeed in highly competitive markets and industries that are subject to rapid technological change, we believe it is critical to attract, motivate and retain a dedicated, talented and innovative team of employees. As part of these efforts, we strive to foster an inclusive and welcoming community, invest in continuous learning and development, engage meaningfully with employees, offer a competitive compensation and benefits program and provide a safe and h",
-    "believe it is critical to attract, motivate and retain a dedicated, talented and innovative team of employees. As part of these efforts, we strive to foster an inclusive and welcoming community, invest in continuous learning and development, engage meaningfully with employees, offer a competitive compensation and benefits program and provide a safe and healthy workplace. 10 As of December 31, 2025, we had a total workforce of approximately 10,300 individuals, excluding contracted employees. We have sites in 37 countries, with 33% of our employees located in the Asia-Pacific region, 34% loc"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526133378/mksi-20260331.htm"
-  },
-  {
    "ticker": "BF-B",
    "name": "Brown Forman",
    "problems": [
@@ -7206,16 +6709,11 @@
    "ticker": "WES",
    "name": "Western Midstream Partners",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "he direction and supervision of the Board. As of December 31, 2025, WES employed 1,704 persons, all of whom reside in the United State",
    "med_snip": null,
-   "emp_debug": [
-    "and Occupational Health and Safety Regulations 28 Title to Properties and Rights-of-Way 32 Human Capital Resources 32 1A. Risk Factors 33 1B. Unresolved Staff Comments 49 1C. Cybersecurity 49 3. Legal Proceedings 49 4. Mine Safety Disclosures 49 PART II 5. Market for Registrant\u2019s Common Equity, Related Stockholder Matters, and Issuer Purchases of Equity Securities 50 Market Information 50 Other Securities Matters 50 Selected Information From Our Partnership Agreement 51 7. Management\u2019s Discussion and Analysis of Financial Condition and Results",
-    "atisfactory title to all of our material leases, easements, rights-of-way, permits, and licenses. HUMAN CAPITAL RESOURCES The officers of our general partner manage our operations and activities under the direction and supervision of the Board. As of December 31, 2025, WES employed 1,704 persons, all of whom reside in the United States. None of these employees are covered by collective bargaining agreements, and WES considers its employee relations to be good. Our 2025 voluntary attrition rate was 9%, which we believe is reasonable for our industry and market conditions during the year.",
-    "cember 31, 2025, WES employed 1,704 persons, all of whom reside in the United States. None of these employees are covered by collective bargaining agreements, and WES considers its employee relations to be good. Our 2025 voluntary attrition rate was 9%, which we believe is reasonable for our industry and market conditions during the year. Our ability to provide exceptional customer service and generate value for our stakeholders is dependent on our success in recruiting and retaining top talent. To that end, we offer our employees competitive compensation packages and incentive-based awards,"
-   ],
+   "emp_debug": null,
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1423902/000142390226000030/wes-20251231.htm",
    "proxy": null
@@ -7493,23 +6991,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000015/trmb-20260102.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000042/trmb-20260409.htm"
-  },
-  {
-   "ticker": "GTX",
-   "name": "Garrett Motion",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee to the annual total compensation of Olivier Rabiller, our CEO. We consider the pay ratio specified below to be a reasonable estimate, calculated in a manner that is intended to be consistent with the requirements of Item 402(u) of Regulation S-K. For 2025, our last completed fiscal y",
-   "emp_debug": [
-    "ted by reference into this Annual Report or in any other report or document we file with the SEC. Human Capital We place a high value on developing the right working environment and skill sets to advance our performance culture and support our growth strategy. We invest in creating an inclusive, stimulating and safe work environment where our employees can deliver their workplace best every day. As of December 31, 2025, we employed approximately 6,700 13 employees globally, with 6,300 on a permanent basis and 400 on a temporary basis. We also had approximately 2,000 workers contracted",
-    "rowth strategy. We invest in creating an inclusive, stimulating and safe work environment where our employees can deliver their workplace best every day. As of December 31, 2025, we employed approximately 6,700 13 employees globally, with 6,300 on a permanent basis and 400 on a temporary basis. We also had approximately 2,000 workers contracted through third-party agencies. Diversity and inclusion Diversity and inclusion is one of the four fundamentals for how we operate. We strive to ensure that each of our employees are involved, supported, respected and connected. Embracing diverse",
-    "ver their workplace best every day. As of December 31, 2025, we employed approximately 6,700 13 employees globally, with 6,300 on a permanent basis and 400 on a temporary basis. We also had approximately 2,000 workers contracted through third-party agencies. Diversity and inclusion Diversity and inclusion is one of the four fundamentals for how we operate. We strive to ensure that each of our employees are involved, supported, respected and connected. Embracing diverse thoughts and ideas through an inclusive work environment leads to a competitive advantage in the market, increased inn"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1735707/000173570726000009/gtx-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1735707/000114036126014250/ny20063321x1_def14a.htm"
   },
   {
    "ticker": "CRGY",
@@ -7797,36 +7278,14 @@
    "proxy": null
   },
   {
-   "ticker": "LNWO",
-   "name": "Light & Wonder",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee of the Company and its consolidated subsidiaries (the \u201cPay Ratio Disclosure\u201d). The pay ratio included in this Pay Ratio Disclosure is a reasonable estimate calculated in a manner consistent with Item 402(u) of Regulation S-K. For 2025, the estimated annual total compensation of the m",
-   "emp_debug": [
-    "that any potential disruptions from the Grover acquisition will harm relationships with customers, employees and suppliers; \u2022 the possibility that the Company may be unable to achieve expected financial, operational and strategic benefits of the Grover acquisition and may not be able to successfully integrate Grover into the Company\u2019s operations; 6 \u2022 risks relating to delisting our securities from Nasdaq and transitioning to a sole primary listing on the ASX, which could negatively affect the liquidity and trading prices of our common stock or CDIs, impacts our investors\u2019 ability to tra",
-    "Risk Factors \u201d in Part I, Item 1A of this Annual Report on Form 10-K for additional information. Human Capital Our global reach is made possible through the expertise, skill and dedicated efforts of our employees who serve customers in more than 100 countries on 6 continents. As of December 31, 2025, we employed approximately 6,800 persons worldwide, with approximately 2,800 employed domestically and 4,000 employed internationally. We aim to serve as responsible corporate stewards for our employees, customers, players, and communities by upholding the following five core values: Dare to",
-    "pital Our global reach is made possible through the expertise, skill and dedicated efforts of our employees who serve customers in more than 100 countries on 6 continents. As of December 31, 2025, we employed approximately 6,800 persons worldwide, with approximately 2,800 employed domestically and 4,000 employed internationally. We aim to serve as responsible corporate stewards for our employees, customers, players, and communities by upholding the following five core values: Dare to be Bold; Celebrate Perspectives; Never Settle; Uphold Integrity; and Win as a Team. These core principles u"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/lnw-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/750004/000110465926053082/tm261492-5_def14a.htm"
-  },
-  {
    "ticker": "NE",
    "name": "Noble",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Human Capital At December 31, 2025, we had approximately 4,500 employees, excluding approximately 1,400 persons",
    "med_snip": null,
-   "emp_debug": [
-    "cture as a holding company that is dependent upon cash flows from subsidiaries, joint ventures, and associates; and \u2022 dilutive effects on shareholders, or impairment to our ability to raise capital for operations, from future equity sales and warrant exercises. For a more complete discussion of the material risks facing our business, see Part I, Item 1A, \u201cRisk Factors\u201d below. 5 PART I Item 1. Business. Overview Noble Corporation plc, a public limited company incorporated under the laws of England and Wales (\u201cNoble\u201d), is a leading offshore drilling contractor for the oil and gas i",
-    "stomer accounted for more than 10% of our consolidated operating revenues in 2025, 2024, or 2023. Human Capital At December 31, 2025, we had approximately 4,500 employees, excluding approximately 1,400 persons we engaged through labor contractors or agencies. Approximately 77% percent of our workforce is located offshore. Certain of our employees and contractors in international markets, such as Norway and Denmark, are represented by labor unions and work under collective bargaining or similar agreements, which are subject to periodic renegotiation, and we consider our employee relations t",
-    "revenues in 2025, 2024, or 2023. Human Capital At December 31, 2025, we had approximately 4,500 employees, excluding approximately 1,400 persons we engaged through labor contractors or agencies. Approximately 77% percent of our workforce is located offshore. Certain of our employees and contractors in international markets, such as Norway and Denmark, are represented by labor unions and work under collective bargaining or similar agreements, which are subject to periodic renegotiation, and we consider our employee relations to be satisfactory. For additional information, please read Part"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "e of Contents Outstanding Equity Awards at Fiscal Year-End CEO Pay Ratio For 2025, the CEO to median employee pay ratio was 71:1. We calculated the CEO pay ratio in accordance with Section 953(b) of the Dodd-Frank Wall Street Reform and Consumer Protection Act, and Item 402(u) of Regulation S-K. To identify the median employee for the Company, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d the methodology and the material assumptions, adjustments, and estimates used were as follows: \u2022 We determined that, as of December 31, 2025, our employee populatio",
     "all Street Reform and Consumer Protection Act, and Item 402(u) of Regulation S-K. To identify the median employee for the Company, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d the methodology and the material assumptions, adjustments, and estimates used were as follows: \u2022 We determined that, as of December 31, 2025, our employee population consisted of 4,498 individuals globally, excluding our CEO. Our median employee was identified based on annualized total cash compensation of our worldwide employee population, without any exclusions. Total cash compens",
@@ -7882,7 +7341,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "ch of the areas highlighted below. We depend on a highly skilled workforce of approximately 10,000 employees of which approximately half reside in M",
+   "emp_snip": "rogress in each of the areas highlighted below. We depend on a highly skilled workforce of approximately 10,000 employees of which approximately half r",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
@@ -7951,16 +7410,11 @@
    "ticker": "AHL-PD",
    "name": "Aspen Insurance",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Employees As at December 31, 2018 , we employed 1,151 persons in the following countries: Country",
    "med_snip": null,
-   "emp_debug": [
-    "k Exchange on that date, assuming solely for the purpose of this calculation that all directors and employees of the registrant were \u201caffiliates.\u201d The determination of affiliate status is not necessarily a conclusive determination for other purposes and such status may have changed since June 30, 2018 . As of February 11, 2019 , there were 59,862,693 outstanding ordinary shares, with a par value of 0.15144558\u00a2 per ordinary share. ASPEN INSURANCE HOLDINGS LIMITED FORM 10-K TABLE OF CONTENTS Page Aspen Holdings and Subsidiaries 2 Cautionary Statement Regarding Forward-Looking Sta",
-    "brokers and customers and cause our premiums and earnings to decrease.\u201d 17 Table of Contents Employees As at December 31, 2018 , we employed 1,151 persons in the following countries: Country As at December 31, 2018 As at December 31, 2017 United Kingdom 611 686 United States 429 499 Bermuda 45 55 Switzerland 21 32 Singapore 26 33 Ireland 9 11 United Arab Emirates 7 8 France \u2014 4 Germany \u2014 3 Australia 3 3 Total 1,151 1,334 We believe that relations with our employees, none of which are subject to collective bargai",
-    "Germany \u2014 3 Australia 3 3 Total 1,151 1,334 We believe that relations with our employees, none of which are subject to collective bargaining agreements, are good. Regulatory Matters General The business of insurance and reinsurance is regulated in most countries, although the degree and type of regulation varies significantly from one jurisdiction to another. The discussion below summarizes the material laws and regulations applicable to our Operating Subsidiaries and, where relevant, Peregrine, Silverton and Aspen Capital Markets. Our Operating Subsidiaries have met"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "formance since assuming the role of Group Chief Financial Officer and to bring him in line with the median salary for his role among the Company\u2019s peers. 36 Continuing NEOs 2017 % Base Salary Increase (1) 2017 Actual Bonus Awarded 2017 Actual Bonus Awarded (% of Target) Grant Date Fair Value of 2017 Performance Shares (2017-2019) (2) Grant Date Fair Value of Restricted Share Units (2017-2019) (2) Value of 2017 Performance Shares Earned in 2017 (3) Christopher O\u2019Kane 0.0% $0 0% $2,523,550 $892,401 $0 Scott Kirk (4) 14.3% $0 0% $788,633",
     "d 1.7% per annum. The Compensation Committee seeks to target total compensation approximating the median for the Company\u2019s peer group. As summarized in the table below, Mr. Kirk was the only continuing NEO to receive an adjustment to his base salary in 2017 in order to align his pay with his performance since assuming the role of Group Chief Financial Officer and to bring him in line with the median salary for his role among the Company\u2019s peers. The Compensation Committee did not approve any base salary adjustments for the NEOs in February 2018. 37 NEOs 2016 Base Salary (1) 2017 Ba",
@@ -8043,16 +7497,11 @@
    "ticker": "MOD",
    "name": "Modexus Solutions",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Human Capital Resource Management As of March 31, 2026, we employed approximately 13,200 persons worldwide. We recognize that our conti",
    "med_snip": null,
-   "emp_debug": [
-    "lity, heat pump technology and energy-efficient HVAC solutions to ensure healthier environments for employees and customers and to lower operating costs. We expect the school market will be relatively flat in fiscal 2027. \u200b \u200b \u200b 5 Table of Contents Performance Technologies Segment The Performance Technologies segment provides products and solutions that enhance the performance of customer applications and develops solutions that provide mission-critical energy for a variety of end market applications. The segment also provides solutions that increase fuel economy, reduce harmful emi",
-    ". We have not experienced a significant number of returned products within any of our businesses. Human Capital Resource Management As of March 31, 2026, we employed approximately 13,200 persons worldwide. We recognize that our continued success is a direct result of the quality of our people. As such, we strive to be an employer of choice in every community in which we operate. We do this by fostering a fair, respectful, and safe work environment for our people in alignment with our core values. We have identified priorities that we believe are essential to attract, develop and retain h",
-    "eeks to correct at-risk behaviors while positively reinforcing safe behaviors. We educate and train employees on safe practices and promote personal accountability and responsibility for safety at all levels of our organization. We have consistently out-performed the private-industry Recordable Incident Rate (\u201cRIR\u201d as defined by the Occupational Safety and Health Administration) average for the manufacturing sector, which was 2.7 in 2024, the most recent year for which data is available. During fiscal 2026, we recorded an RIR of 1.4, well below the manufacturing sector average. 11 Table o"
-   ],
+   "emp_debug": null,
    "med_debug": [],
    "tenk": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/67347/000110465926115309/mod-20261113xdef14a.htm"
@@ -8275,16 +7724,11 @@
    "ticker": "VNT",
    "name": "Vontier",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "ment with our customer-centric approach. As of December 31, 2025, we employed approximately 7,800 persons, of whom approximately 3,300 were emplo",
    "med_snip": null,
-   "emp_debug": [
-    "ecessarily a reliable indicator of medium or long-term sales performance. 5 Table of Contents Human Capital Resources The Company\u2019s key human capital management objectives are to attract, motivate, retain and develop the highest quality talent, united by VBS and a common culture in pursuit of continuous improvement. To support these objectives, the Company\u2019s human resources programs are designed to develop talent to prepare them for critical roles and leadership positions for the future; reward and support employees through competitive pay, comprehensive benefit and perquisite programs",
-    "long-term sales performance. 5 Table of Contents Human Capital Resources The Company\u2019s key human capital management objectives are to attract, motivate, retain and develop the highest quality talent, united by VBS and a common culture in pursuit of continuous improvement. To support these objectives, the Company\u2019s human resources programs are designed to develop talent to prepare them for critical roles and leadership positions for the future; reward and support employees through competitive pay, comprehensive benefit and perquisite programs; enhance the Company\u2019s culture through effo",
-    "g and inclusive; acquire talent and facilitate internal talent mobility to create a high-performing workforce and innovative culture; and invest in technology, tools, and resources to enable employees at work. We seek to continue to attract, develop and retain world-class leaders and employees globally and to drive their engagement with our customer-centric approach. As of December 31, 2025, we employed approximately 7,800 persons, of whom approximately 3,300 were employed in the United States and approximately 4,500 were employed outside of the United States. Of our U.S. employees, approxim"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ses ranging from 3% to 4.1% each to Mr. Morelli, Mr. Aga and Ms. Rowen, based on a review of market median data and performance. See additional details in the \u201c2025 Compensation Decisions\u201d section under \u201cBase Salary.\u201d \u2022 Incentive Compensation Plan (\u201cICP\u201d): For 2025, ICP awards for the NEOs were based 100% on the Company's financial performance, as measured by three key metrics aligned with our strategic objectives. The Personal Performance Factor was eliminated to enhance consistency across the leadership team and to further emphasize accountability for results that drive stockholder value.",
     "heir pay ratios. In calculating our pay ratio, we considered the following: \u2022 We identified our median employee as of October 1, 2024, based on the annual base salary (for all Company salaried employees, other than Mr. Morelli) and the hourly rate multiplied by the scheduled annual work hours (for all Company hourly employees). \u2022 We considered only those full time, part time or seasonal based employees that were employed as of October 1, 2024 in our calculation. In addition, in reliance on the \u201cde minimis\u201d exemption that the rule provides, we identified the median employee from an employ",
@@ -8293,23 +7737,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1786842/000162828026007648/vnt-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1786842/000162828026024579/vnt-20260410.htm"
-  },
-  {
-   "ticker": "WST",
-   "name": "West Pharmaceutical Services",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median team member\u2019s 2025 pay calculated in the same manner was $64,635",
-   "emp_debug": [
-    "our operations throughout the world. The following table presents the approximate percentage of our employees by region: North America 43% Europe 42% Asia Pacific 12% South America 3% Total 100% 7 As of December 31, 2025, the following table presents the approximate percentage of our employees by function: Proprietary Products 73% Contract-Manufactured Products 17% Corporate 10% Total 100% As of December 31, 2025, approximately 37% of our full-time employees were female. Training, Compliance and Talent Development We strongly encourage our team members to engage in",
-    "100% 7 As of December 31, 2025, the following table presents the approximate percentage of our employees by function: Proprietary Products 73% Contract-Manufactured Products 17% Corporate 10% Total 100% As of December 31, 2025, approximately 37% of our full-time employees were female. Training, Compliance and Talent Development We strongly encourage our team members to engage in continuous learning and provide development opportunities to strengthen individual skills and gain new experiences with the goal to build talent from within. We offer resources such as our tuition re",
-    "ucts 17% Corporate 10% Total 100% As of December 31, 2025, approximately 37% of our full-time employees were female. Training, Compliance and Talent Development We strongly encourage our team members to engage in continuous learning and provide development opportunities to strengthen individual skills and gain new experiences with the goal to build talent from within. We offer resources such as our tuition reimbursement program and our online learning catalog, with more than 50,000 courses available. We centrally manage and organize on-the-job training, instructor-led trainings and o"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/105770/000110465926026778/wst-20260504xdef14a.htm"
   },
   {
    "ticker": "VRSK",
@@ -8674,23 +8101,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/102037/000162828026046310/uvv-20260624.htm"
   },
   {
-   "ticker": "CNXN",
-   "name": "Pc Connection",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee for this Proxy Statement based on base pay/cash compensation/W-2 wages actually paid during 2025 (annualized in the case of full- and part-time employees who joined the Company during 2025) to each of our 2,524 employees (excluding the Chief Executive Officer) as of December 31, 2025",
-   "emp_debug": [
-    "cts, services, and technical data, including requirements regarding any applicable licensing of our employees involved in such work; \u200b \u25cf Laws, regulations, and executive orders regulating the handling, use, and dissemination of personally identifiable information in the course of performing a U.S. government contract; \u200b 10 Table of Contents \u25cf Laws, regulations, and executive orders governing organizational conflicts of interest that may prevent us from bidding for or restrict our ability to compete for certain U.S. government contracts because of the work that we currently perform f",
-    "n-site audits; \u200b \u25cf conciliation agreements; \u200b \u25cf disability accessibility for applicants and employees; \u200b \u25cf equal employment opportunity compliance; \u200b \u25cf employment eligibility verification (known as \u201cE-Verify\u201d); \u200b \u25cf internet recruiting and hiring processes; \u200b \u25cf OFCCP administrative enforcement actions; \u200b \u25cf record-keeping requirements; and \u200b \u25cf Sarbanes-Oxley Act of 2002 compliance. \u200b The U.S. federal government routinely revises its procurement practices and adopts new contract statutes, rules and regulations. The U.S. federal government has a broad range of t",
-    "and restrictions on data processing. \u200b HUMAN CAPITAL \u200b Our culture is reflected through our employees, who are driven to serve our customers, our partners, our communities and all of our stakeholders. We provide our employees with support, training, and engagement opportunities to build stronger and more inclusive teams. Our culture\u2014and the employees who share that culture with our customers and communities\u2014are essential to our success and our ability to attract and retain top talent. Our Connection Cares initiative, launched in 2021, builds on the company\u2019s long history of inclusivity"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1050377/000110465926019108/cnxn-20251231x10k.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1050377/000110465926036089/cnxn-20260513xdef14a.htm"
-  },
-  {
    "ticker": "OWL",
    "name": "Blue Owl Capital",
    "problems": [
@@ -8728,16 +8138,11 @@
    "ticker": "HNI",
    "name": "Hni",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "Human Capital As of January 3, 2026, the Corporation employed approximately 19,500 persons, including approximately 1,000 temporar",
    "med_snip": null,
-   "emp_debug": [
-    "on, and results of operations could be materially and adversely affected. 9 Table of Contents Human Capital As of January 3, 2026, the Corporation employed approximately 19,500 persons, including approximately 1,000 temporary personnel. Approximately 2,500 of the Corporation's employees are covered by collective bargaining agreements, unions, or workers' councils, representing approximately 12% of the total workforce, including 30 in the United States. The Corporation\u2019s goal is for every member to always feel included and heard. The Corporation believes in: \u2022 Unique perspectives .",
-    "ersons, including approximately 1,000 temporary personnel. Approximately 2,500 of the Corporation's employees are covered by collective bargaining agreements, unions, or workers' councils, representing approximately 12% of the total workforce, including 30 in the United States. The Corporation\u2019s goal is for every member to always feel included and heard. The Corporation believes in: \u2022 Unique perspectives . Diverse backgrounds bring unique perspectives, helping to drive innovation and growth. \u2022 Fair and inclusive treatment . The Corporation seeks to treat all members with fairness and res",
-    "ve bargaining agreements, unions, or workers' councils, representing approximately 12% of the total workforce, including 30 in the United States. The Corporation\u2019s goal is for every member to always feel included and heard. The Corporation believes in: \u2022 Unique perspectives . Diverse backgrounds bring unique perspectives, helping to drive innovation and growth. \u2022 Fair and inclusive treatment . The Corporation seeks to treat all members with fairness and respect, ensuring all voices are heard, and allowing everyone to make meaningful contributions. \u2022 Transparent communication . Members"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "Base Salary For 2025, the base salary for each Named Executive Officer was based on the market median for the relevant position. Actual base salaries may be higher or lower than the market median based on the following factors, which are considered annually by the Compensation Committee when determining changes in base salary: \u2022 demonstrated growth, development, and advancement; \u2022 individual performance and competency; and \u2022 value of experience both in service to the Corporation and other organizations. The Compensation Committee conducts the CEO\u2019s annual base salary review at",
     "ensation ratio calculation, and in accordance with the SEC\u2019s disclosure rules, we utilized the same median member identified in 2024 for our 2025 compensation ratio calculation disclosures. As permitted by Regulation S-K 401(u), we omitted the newly acquired population of approximately 11,000 members from Steelcase, which we acquired on December 10, 2025. There were no other changes in our member population or compensation arrangements that would significantly impact our compensation ratio disclosure. For the annual total compensation of the \u201cmedian member,\u201d we identified and calculated the",
@@ -8880,23 +8285,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/857005/000110465925124170/tm2526581-1_def14a.htm"
   },
   {
-   "ticker": "MBC",
-   "name": "MasterBrand",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median associate, since the grant of such awards is not a recurring event. For fiscal year 2025, the annual total compensation of our median associate was $41,297",
-   "emp_debug": [
-    "we conduct business. These laws and regulations often require the dedication of time and effort of associates, as well as financial resources. During 2025, compliance with the applicable regulations did not have a material effect on our capital expenditures, earnings, or competitive position. Human Capital Resources As of December 28, 2025, we had more than 12,000 full-time and part-time associates (excluding contract workers). Approximately 81 percent of our workforce is composed of hourly production and distribution associates and the remaining population is comprised of associates in a",
-    "ns did not have a material effect on our capital expenditures, earnings, or competitive position. Human Capital Resources As of December 28, 2025, we had more than 12,000 full-time and part-time associates (excluding contract workers). Approximately 81 percent of our workforce is composed of hourly production and distribution associates and the remaining population is comprised of associates in administrative roles. As of December 28, 2025, approximately 32 percent of our associates worked under collective bargaining agreements. Below is a summary of the number of associates by role as of",
-    "Human Capital Resources As of December 28, 2025, we had more than 12,000 full-time and part-time associates (excluding contract workers). Approximately 81 percent of our workforce is composed of hourly production and distribution associates and the remaining population is comprised of associates in administrative roles. As of December 28, 2025, approximately 32 percent of our associates worked under collective bargaining agreements. Below is a summary of the number of associates by role as of December 28, 2025: Production and Distribution Office Total 10,182 2,451 12,633 We are a valu"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1941365/000194136526000006/mbc-20251228.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526170568/d927656ddef14a.htm"
-  },
-  {
    "ticker": "INVH",
    "name": "Invitation Homes",
    "problems": [
@@ -8944,23 +8332,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1282637/000128263726000005/neu-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1282637/000119312526102973/d48457ddef14a.htm"
-  },
-  {
-   "ticker": "NVST",
-   "name": "Envista",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "Median Employee, calculated in the same manner, was estimated to be $57,572",
-   "emp_debug": [
-    "nder the section entitled \u201cBusiness\u2014Competition.\u201d Our commercial organization includes over 3,000 employees with deep clinical, product and workflow expertise who interact with dental practitioners on a daily basis. Through our trusted brands, innovative product offerings and comprehensive customer service, we have established strong relationships globally with key constituencies, including DSOs, dental specialists, general dentists, and dental laboratories. We believe the continuing expansion of our global commercial organization will provide us with significant opportunities for future gro",
-    "dental professionals to enhance patient access to high-quality dental care. In these programs, our employees and/or experts in the respective clinical fields demonstrate the proper use of our products. We maintain educational and consulting relationships with key experts who assist us in developing new products, new indicated uses for our products and educational programs for health care providers and consumers. We also maintain educational and consulting relationships with dental associations around the world. 8 Research and Development Innovation is a core part of our strategy. We con",
-    "ed brands and product names throughout this document are trademarks owned by, or licensed to, us. Human Capital Resources As of December 31, 2025, we employed approximately 12,000 persons, of whom approximately 3,000 were employed in the U.S. and approximately 9,000 were employed outside of the U.S. We have collective bargaining arrangements and union contracts in certain countries, particularly in Europe where certain of our employees are represented by unions and/or works councils. For a discussion of risks related to employee relations, please refer to \u201cItem 1A. Risk Factors\u2014General Ris"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1757073/000175707326000011/nvst-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1757073/000175707326000031/nvst-20260406.htm"
   },
   {
    "ticker": "MUR",
@@ -9444,23 +8815,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1802768/000114036126014239/ny20066979x1_def14a.htm"
   },
   {
-   "ticker": "VAL",
-   "name": "Valaris",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee\" was $110,026",
-   "emp_debug": [
-    "ted by reference into this Annual Report on Form 10-K or other filings that we make with the SEC. Human Capital We believe our people are one of the most important elements of our success, and we benefit from a motivated, engaged and diverse workforce. Our approach to attracting, developing and retaining a workforce of high-performing talent is anchored in a long-term employment model that seeks to foster personal growth and engagement. Purpose and Culture At Valaris, our purpose is to provide responsible solutions that deliver energy to the world. Our values are designed to guide us i",
-    "a policy against modern slavery and human trafficking in our business and our supply chains. 11 Employees We had a global workforce of approximately 5,070 persons including contractors, and approximately 3,800 persons excluding contractors, as of December 31, 2025. Our personnel represented 78 nationalities spread across 25 locations. The majority of our personnel work on our offshore rigs and are compensated on an hourly basis. A portion of our employees and contractors working outside of the U.S. are represented under collective bargaining or similar agreements, which are subject to pe",
-    "ery and human trafficking in our business and our supply chains. 11 Employees We had a global workforce of approximately 5,070 persons including contractors, and approximately 3,800 persons excluding contractors, as of December 31, 2025. Our personnel represented 78 nationalities spread across 25 locations. The majority of our personnel work on our offshore rigs and are compensated on an hourly basis. A portion of our employees and contractors working outside of the U.S. are represented under collective bargaining or similar agreements, which are subject to periodic salary negotiation."
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/314808/000031480826000029/val-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/314808/000031480826000085/val-20260416.htm"
-  },
-  {
    "ticker": "ITRI",
    "name": "Itron",
    "problems": [
@@ -9494,23 +8848,6 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/920371/000162828026012920/ssd-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/920371/000162828026020810/ssd-20260324.htm"
-  },
-  {
-   "ticker": "SCL",
-   "name": "Stepan",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee\u2019s and the President and Chief Executive Officer\u2019s annual total compensation consistent with the disclosure requirements for the Summary Compensation Table. For the fiscal year ended December 31, 2025: \u2022 The median of the annual total compensation of all employees of the Company, exce",
-   "emp_debug": [
-    "bstances, investigation and remediation of contaminated properties and protecting the safety of our employees and others. Some of these laws and regulations include the Comprehensive Environmental Response, Compensation and Liability Act (CERCLA or Superfund), the Toxic Substances Control Act (TSCA), the Resource Conservation and Recovery Act (RCRA) and Registration, Evaluation, Authorization and Restriction of 3 Chemicals (REACH), among others. Some of our operations are required to hold environmental permits and licenses to be compliant and certain of our businesses are also impacted by",
-    "have a material effect on the Company\u2019s financial position, results of operations or cash flows. Human Capital Resources On December 31, 2025 and December 31, 2024, the Company employed 2,328 and 2,396 persons, respectively. We view our employees as essential to helping us realize our vision of delivering innovative chemical solutions for a cleaner, healthier and more energy efficient world. The Company\u2019s five Values reflect our shared commitment to this vision and serve as a guide as we operate our business: (1) People First: Empowering Everyone to Make a Difference \u2013 we listen, share an",
-    "2025 and December 31, 2024, the Company employed 2,328 and 2,396 persons, respectively. We view our employees as essential to helping us realize our vision of delivering innovative chemical solutions for a cleaner, healthier and more energy efficient world. The Company\u2019s five Values reflect our shared commitment to this vision and serve as a guide as we operate our business: (1) People First: Empowering Everyone to Make a Difference \u2013 we listen, share and recognize great work; (2) Integrity: Doing the Right Thing \u2013 we do what is right and safe, and can be counted upon to fulfill our commitment"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/94049/000119312526074976/scl-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/94049/000119312526122725/d908270ddef14a.htm"
   },
   {
    "ticker": "FDS",
@@ -9736,23 +9073,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1070412/000130817926000153/cnx014558-def14a.htm"
   },
   {
-   "ticker": "GGG",
-   "name": "Graco",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was $79,221",
-   "emp_debug": [
-    "al expenditures, earnings or competitive position during the fiscal year ended December 26, 2025. Human Capital Resources As of December 26, 2025, we employed approximately 4,400 persons. Of this total, approximately 1,900 were employees based outside of the U.S., and 1,200 were hourly factory workers in the U.S. None of our U.S. employees are covered by a collective bargaining agreement. Various national industry-wide labor agreements apply to certain employees in various countries outside of the U.S. Compliance with such agreements has no material effect on our Company or our operations.",
-    "December 26, 2025, we employed approximately 4,400 persons. Of this total, approximately 1,900 were employees based outside of the U.S., and 1,200 were hourly factory workers in the U.S. None of our U.S. employees are covered by a collective bargaining agreement. Various national industry-wide labor agreements apply to certain employees in various countries outside of the U.S. Compliance with such agreements has no material effect on our Company or our operations. 7 Table of Contents The location of the majority of our manufacturing operations within the U.S. allows us to flex employee r",
-    "oyees based outside of the U.S., and 1,200 were hourly factory workers in the U.S. None of our U.S. employees are covered by a collective bargaining agreement. Various national industry-wide labor agreements apply to certain employees in various countries outside of the U.S. Compliance with such agreements has no material effect on our Company or our operations. 7 Table of Contents The location of the majority of our manufacturing operations within the U.S. allows us to flex employee resources as needed to respond to changes in demand of our business. Our manufacturing, product developme"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/42888/000004288826000081/ggg-20251226.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/42888/000119312526101267/d93954ddef14a.htm"
-  },
-  {
    "ticker": "CFR",
    "name": "Cullen/frost Bankers",
    "problems": [
@@ -9861,23 +9181,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1086600/000155837022014952/tmb-20221012xdef14a.htm"
-  },
-  {
-   "ticker": "FRHC",
-   "name": "Freedom",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee, determined in accordance with the requirements for determining total compensation in the Summary Compensation Table was $13,975",
-   "emp_debug": [
-    "s include an SEC- and FINRA-registered broker dealer. As of March 31, 2026, we had 11,627 full-time employees, 230 offices (of which 32 offered brokerage services, 63 offered insurance services offices, 9 offered banking services and 126 offered other financial and non-financial services) and 858,000 retail brokerage customer accounts. From the beginning of calendar 2024, our Chief Executive Officer, Chief Financial Officer and President, who collectively act as our chief operating decision maker (CODM), began to manage our business, make operating decisions, and evaluate operating performan",
-    "increased by 552% to $429,423 in comparison with March 31, 2025. As of March 31, 2026, we had 3,628 employees in our Banking segment, all of which were full-time employees. In Kazakhstan, the Kazakhstan Deposit Insurance Fund (\"KDIF\") administers the deposit insurance system. The KDIF insures deposits in the case of liquidation of a bank-member of the KDIF fund. Deposits are insured up to 20 million Kazakhstan tenge (approximately $40,000 as of March 31, 2026) per customer. In our Banking segment we also conduct proprietary securities trading activities. Strategy and Competitive Position",
-    "5. As of March 31, 2026, we had 3,628 employees in our Banking segment, all of which were full-time employees. In Kazakhstan, the Kazakhstan Deposit Insurance Fund (\"KDIF\") administers the deposit insurance system. The KDIF insures deposits in the case of liquidation of a bank-member of the KDIF fund. Deposits are insured up to 20 million Kazakhstan tenge (approximately $40,000 as of March 31, 2026) per customer. In our Banking segment we also conduct proprietary securities trading activities. Strategy and Competitive Position \u2022 Digital core: All key processes - onboarding, credit decisi"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000012/frhc-20260331.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000041/fre-20260729.htm"
   },
   {
    "ticker": "TXNM",
@@ -10003,16 +9306,11 @@
    "ticker": "EXLS",
    "name": "ExlService",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "do things. This belief drives everything we do. Global Presence \u2022 We have a workforce of over 65,000 professionals as of December 31, 2025.",
    "med_snip": null,
-   "emp_debug": [
-    "aboration, excellence, integrity and respect. We are headquartered in New York and have over 65,000 employees spanning six continents. Using our deep understanding of the industry that we have developed in over 25 years of managing critical business operations, we help enterprises unlock the full value of their structured and unstructured data and embed AI into their workflows. We deliver business outcomes for our clients at speed and scale, by reinventing their business models through advanced analytics and AI powered digital operations to help them achieve superior customer experience, hig",
-    "n names to protect our brands, including our EXL brand, which is one of our most valuable assets. Human Capital Management We are a global organization comprised of passionate and talented colleagues who are solution driven. Our guiding principle is simple: there is always a better way to do things. This belief drives everything we do. Global Presence \u2022 We have a workforce of over 65,000 professionals as of December 31, 2025. \u2022 Our teams operate across six continents and from over 50 offices worldwide, with our largest talent presence in India and Philippines with approximately 43,20",
-    "ays a better way to do things. This belief drives everything we do. Global Presence \u2022 We have a workforce of over 65,000 professionals as of December 31, 2025. \u2022 Our teams operate across six continents and from over 50 offices worldwide, with our largest talent presence in India and Philippines with approximately 43,200 in India and 13,400 in Philippines, complemented by teams of about 4,100 in South Africa, 2,900 in the United States and 1,500 across other countries. 7 Ta ble of Contents Our Culture We believe in a shared purpose\u2014for our clients, colleagues, partners, and commun"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ear, 3-year and 5-year cumulative total stockholder return (\u201cTSR\u201d) as of December 31, 2025 with the median TSR for companies included in the Nasdaq Composite index, the S&P MidCap 400 index and our peer group. EXL 2026 Proxy Statement / 5 Table of Contents 2026 Proxy Statement summary Our locations Headquartered in New York, we are made up of approximately 65,000 professionals as of December 31, 2025, with more than 50 offices spanning six continents. United States Mexico Canada Colombia Ireland UK Europe South Africa India Singapore Phillipines Australia 6 / EXL 2026",
     "tion Act, presented below is an estimate of the ratio of our CEO\u2019s annual total compensation to our median employee\u2019s annual total compensation (our \u201cPay Ratio\u201d). Due to the size and complexity of our organization, which as of December 31, 2025, was made up of approximately 65,000 professionals throughout the world, with delivery centers in over 13 countries, our Pay Ratio is based on the reasonable assumptions and estimates described below. We selected the median employee used for Pay Ratio in 2025 by looking at our entire full-time and part-time employee population (excluding our CEO) as o",
@@ -10026,16 +9324,11 @@
    "ticker": "PZZA",
    "name": "Papa Johns International",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "team members are critical to our success. As of December 28, 2025, we employed approximately 9,400 persons, of whom approximately 7,000 were team",
    "med_snip": null,
-   "emp_debug": [
-    "rint, digital, mobile marketing and local social media depending on the size of the local market. Human Capital Our team members are critical to our success. As of December 28, 2025, we employed approximately 9,400 persons, of whom approximately 7,000 were team members at Company-owned restaurants, approximately 500 were management personnel at Company-owned restaurants, approximately 700 were corporate personnel and approximately 1,200 were QC Center team members. Our team members are non-unionized, and most restaurant team members work part-time and are paid on an hourly basis. Our fra",
-    "e marketing and local social media depending on the size of the local market. Human Capital Our team members are critical to our success. As of December 28, 2025, we employed approximately 9,400 persons, of whom approximately 7,000 were team members at Company-owned restaurants, approximately 500 were management personnel at Company-owned restaurants, approximately 700 were corporate personnel and approximately 1,200 were QC Center team members. Our team members are non-unionized, and most restaurant team members work part-time and are paid on an hourly basis. Our franchisees are indepen",
-    "As of December 28, 2025, we employed approximately 9,400 persons, of whom approximately 7,000 were team members at Company-owned restaurants, approximately 500 were management personnel at Company-owned restaurants, approximately 700 were corporate personnel and approximately 1,200 were QC Center team members. Our team members are non-unionized, and most restaurant team members work part-time and are paid on an hourly basis. Our franchisees are independent business owners, so their employees are not our employees and therefore are not included in our employee count. We estimate the total nu"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "ll pay elements but does not target NEO compensation with respect to a specific benchmark, such as \u201cmedian\u201d or \u201c50 th percentile.\u201d The Compensation Committee also does not solely rely on market data, but takes into account the performance of each individual NEO and his or her contribution to Company performance. The Compensation Committee reviews the peer group annually in consultation with its independent compensation consultant. For competitive comparisons used to inform 2025 compensation decisions, the peer group included the companies in the following table. Competitive Peer Group Bloo",
     "providing the following information about the relationship of the annual total compensation of our median compensated employee and the annual total compensation of Mr. Penegor, our President and Chief Executive Officer. For the fiscal year ending December 28, 2025, our last completed fiscal year: \u2022 The annualized total compensation of the median compensation of all full-time, part-time, seasonal, and temporary employees of the Company (other than our CEO) was $9,947. \u2022 The annual total compensation of our CEO, as reported in the Summary Compensation Table of this Proxy Statement, was $8",
@@ -10132,16 +9425,11 @@
    "ticker": "FICO",
    "name": "Fair Isaac",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "HUMAN CAPITAL RESOURCES Our People As of September 30, 2026, we employed 3,747 persons across 31 countries. Of these, our larg",
    "med_snip": null,
-   "emp_debug": [
-    "cans with Disabilities Act, state unfair or deceptive practices acts and various employment laws. HUMAN CAPITAL RESOURCES Our People As of September 30, 2026, we employed 3,747 persons across 31 countries. Of these, our largest representation included 1,386 (37%) based in the U.S., 1,400 (37%) based in India and 247 (7%) based in the U.K. Other than to the extent mandated by applicable law in certain foreign jurisdictions, none of our employees are covered by a collective bargaining agreement, and no work stoppages were experienced during fiscal 2026. Our Board of Directors (our \u201cBoard",
-    ". Other than to the extent mandated by applicable law in certain foreign jurisdictions, none of our employees are covered by a collective bargaining agreement, and no work stoppages were experienced during fiscal 2026. Our Board of Directors (our \u201cBoard\u201d) and executive leadership team believe that our people are vital to our success. The Leadership Development and Compensation Committee (the \u201cLDCC\u201d) of our Board oversees all human capital management policies, programs, and strategies, including but not limited to those regarding talent recruitment, development, retention, talent management,",
-    "nt targeting leadership and technical skills, as well as initiatives to promote a culture where all employees feel welcome at work. 13 Table of Contents With consistently high participation rates, engagement survey data provides an effective and dynamic measure of workforce sentiment, helping managers and senior leaders address issues and organizational improvement ideas that are most important to our people. In our most recent survey cycle, 84% of survey dimensions scored at or above their available external benchmark. Organizational Culture FICO is committed to building and reinfor"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "cal 2025 showed that peer group total direct compensation increased approximately 4% and 34% at the median and 75 th percentile, respectively, and the long-term incentive value increased 3% and 41% at the median and 75 th percentile, respectively. Coupled with continued strong company and individual performance, the LDCC determined to increase the target annual long-term incentive award values for all NEOs other than Mr. Wehmann. With respect to Mr. Lansing, the LDCC particularly considered the strength of his individual performance results and the LDCC\u2019s desire to ensure his compensation is h",
     "n and 75 th percentile, respectively, and the long-term incentive value increased 3% and 41% at the median and 75 th percentile, respectively. Coupled with continued strong company and individual performance, the LDCC determined to increase the target annual long-term incentive award values for all NEOs other than Mr. Wehmann. With respect to Mr. Lansing, the LDCC particularly considered the strength of his individual performance results and the LDCC\u2019s desire to ensure his compensation is highly competitive and reflective of his personal performance and market value in determining to increase",
@@ -10168,23 +9456,6 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1710155/000162828026014379/eye-20260103.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1710155/000114036126018642/ny20063318x1_def14a.htm"
-  },
-  {
-   "ticker": "DSGR",
-   "name": "Distribution Solutions",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee of our Company (other than our CEO) was $68,153",
-   "emp_debug": [
-    "20,000 distinct customers in several diverse end markets supported by approximately 4,300 dedicated employees and strong vendor partnerships. DSG ships from strategically located distribution and service centers to customers in North America, Europe, Asia, South America and the Middle East. DSG was originally incorporated in Illinois in 1952 and was reincorporated in Delaware in 1982. Unless the context requires otherwise, references in this Annual Report on Form 10-K to \u201cDSG\u201d, the \u201cCompany\u201d, \u201cwe\u201d, \u201cour\u201d or \u201cus\u201d refer to Distribution Solutions Group, Inc., and all entities consolidated in th",
-    "ementary to our businesses and that we believe will be financially accretive to our organization. Human Capital Resources - General Employee Information Our organization supports a culture of continuous improvement and emphasizes the importance of addressing the needs of our customers. We require our employees to act with integrity in every aspect of our business while encouraging them to be results driven, team oriented and progressive. As of December 31, 2025 , our combined workforce included approximately 4,300 individuals, comprised of approximately 1,770 in sales and marketing, appr",
-    "improvement and emphasizes the importance of addressing the needs of our customers. We require our employees to act with integrity in every aspect of our business while encouraging them to be results driven, team oriented and progressive. As of December 31, 2025 , our combined workforce included approximately 4,300 individuals, comprised of approximately 1,770 in sales and marketing, approximately 1,860 in operation and distribution and approximately 680 in management and administration. Approximately 1,740 individuals are within Lawson, 1,140 are within TestEquity, 800 are within Gexpro Se"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/703604/000070360426000008/dsgr-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/703604/000162828026022845/dsgr-20260401.htm"
   },
   {
    "ticker": "ATLC",
@@ -10704,23 +9975,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1692787/000169278726000086/apa-20260406.htm"
   },
   {
-   "ticker": "ATMU",
-   "name": "Atmus Filtration Technologies",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "median employee was $45,664",
-   "emp_debug": [
-    "and, its global footprint, strong customer relationships and the talent within its organization . Human Capital Resources As of December 31, 2025, Atmus employed approximately 4,500 persons worldwide. As of December 31, 2025, approximately 53% of Atmus\u2019 employees worldwide were represented by various unions under collective bargaining agreements. Among these collective bargaining agreements, those for the employees in Mexico, Brazil and France are renewed annually after compensation negotiations, while the collective bargaining agreement for the Cookeville, Tennessee plant typically has a",
-    "mployed approximately 4,500 persons worldwide. As of December 31, 2025, approximately 53% of Atmus\u2019 employees worldwide were represented by various unions under collective bargaining agreements. Among these collective bargaining agreements, those for the employees in Mexico, Brazil and France are renewed annually after compensation negotiations, while the collective bargaining agreement for the Cookeville, Tennessee plant typically has a four- to five-year term. Collective bargaining for Brazil Annual Profit Sharing will take place on February 19, 2026. Annual term collective bargaining for Me",
-    "under collective bargaining agreements. Among these collective bargaining agreements, those for the employees in Mexico, Brazil and France are renewed annually after compensation negotiations, while the collective bargaining agreement for the Cookeville, Tennessee plant typically has a four- to five-year term. Collective bargaining for Brazil Annual Profit Sharing will take place on February 19, 2026. Annual term collective bargaining for Mexico and France were recently successfully completed. These collective bargaining agreements have terms that will expire between December 2026 and February"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1921963/000192196326000015/atmu-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1921963/000192196326000029/atmu-20260330.htm"
-  },
-  {
    "ticker": "MBGL",
    "name": "Mobility Global",
    "problems": [
@@ -10862,36 +10116,14 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1634117/000114036126032503/ny20076104x1_def14a.htm"
   },
   {
-   "ticker": "PJT",
-   "name": "PJT Partners",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": "Median Employee $387,000",
-   "emp_debug": [
-    "employment and an increase in business failures on (1) the U.S. and the global economy and (2) our employees and our ability to provide services to our clients and respond to their needs; (e) the failure of third-party service providers to perform their functions; and (f) volatility in the political and economic environment, including but not limited to inflation, changes to global trade policies, elevated interest rates, potential government shutdowns, and geopolitical or military conflicts. Any of these factors, as well as such other factors discussed in the \u201cRisk Factors\u201d section of this",
-    "mmercial success depends on attracting, retaining and developing exceptional talent at every level. Human capital management is a strategic priority and central to everything we do, as demonstrated by the number and quality of hires we have made, our historically low levels of regretted attrition and the consistent positive feedback we receive through our employee surveys. We reinforce our culture through active engagement, transparent reward principles and evolving development initiatives aligned to business needs. As of December 31, 2025, we employed 1,224 individuals globally, including 1",
-    "mber 31, 2025, we employed 1,224 individuals globally, including 133 partners. Board Oversight of Human Capital Management The Board of Directors (the \u201cBoard\u201d) actively oversees the human capital management strategy of the Company. Key elements of the Board\u2019s engagement include: \u2022 Periodically discussing succession planning for our Chairman and CEO and other key leadership roles. These discussions include an assessment of senior bench strength, as well as the skills and experiences of potential successors in critically important roles. CEO succession planning discussions are held in exec"
-   ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1626115/000119312526076969/pjt-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1626115/000162828026028424/pjt-20260429.htm"
-  },
-  {
    "ticker": "VVV",
    "name": "Valvoline",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy"
    ],
-   "emp_snip": null,
+   "emp_snip": "r personal contribution. Workforce As of September 30, 2026 , Valvoline had approximately 13,400 employees (excluding contract employees) in the",
    "med_snip": null,
-   "emp_debug": [
-    "ersion of its Oil Changers stores to the VIOC SM brand; the ability to attract and retain qualified employees and key management; damage to the Valvoline brand, including under the brand-sharing arrangement with VGO; Valvoline\u2019s substantial indebtedness and access to capital; changes in laws and regulations, including privacy, franchise and environmental, health and safety requirements; business disruptions from severe weather or other catastrophic events ; and those discussed under the headings \u201cRisk Factors\u201d in Item 1A of Part I of this Annual Report on Form 10-K , \u201cManagement\u2019s Di",
-    "ng regulatory risks, see Item 1A of Part I, \u201cRisk Factors,\u201d of this Annual Report on Form 10-K. Human capital management \"It all starts with our people\" is one of Valvoline's core values, and the Company endeavors to create an environment that promotes safety, fosters diversity, encourages creativity, rewards performance, and emphasizes culture and purpose. To recruit and retain the most qualified team members, Valvoline focuses on treating team members well by paying competitive wages, offering an attractive benefit package, and providing robust training and career development o",
-    "rewards performance, and emphasizes culture and purpose. To recruit and retain the most qualified team members, Valvoline focuses on treating team members well by paying competitive wages, offering an attractive benefit package, and providing robust training and career development opportunities. Valvoline is committed to actively creating an environment where each team member is empowered to learn, grow, and maximize their personal contribution. Workforce As of September 30, 2026 , Valvoline had approximately 13,400 employees (excluding contract employees) in the U.S. and Canada,"
-   ],
+   "emp_debug": null,
    "med_debug": [
     "nes based on an individual\u2019s performance and his or her position relative to the competitive market median to formulate recommendations. All employees, including the Named Executive Officers, are generally subject to the same salary increase guidelines. The independent compensation consultant prepares a competitive assessment of the Named Executive Officers\u2019 compensation for the Compensation Committee on an annual basis. At its meeting in November 2024, the Compensation Committee approved annual base salary increases for each Named Executive Officer, other than Mr. Willis, as reflected in the",
     "ual total compensation of our Chief Executive Officer (CEO) to the annual total compensation of our median employee. For fiscal 2025 we utilized the same median employee that was identified in fiscal 2024. The results of our CEO Pay Ratio calculation for fiscal 2025 are as follows: \u200b \u200b \u200b \u200b Total Annual Compensation \u200b \u200b Chief Executive Officer \u200b \u200b \u200b $ 4,844,663 \u200b \u200b \u200b \u201cMedian Employee\u201d \u200b \u200b \u200b $ 41,006 \u200b \u200b \u200b CEO Pay Ratio \u200b \u200b \u200b \u200b 118 to 1 \u200b \u200b The SEC\u2019s rules for identifying the median compensated employee and calculating the pay",
@@ -10925,7 +10157,7 @@
    "problems": [
     "median pay not found in proxy"
    ],
-   "emp_snip": "ine, and hybrid learning programs. Our students are supported by a workforce of more than 33,900 employees, including 18,340 academic staff. Mor",
+   "emp_snip": "ed, fully online, and hybrid learning programs. Our students are supported by a workforce of more than 33,900 employees, including 18,340 academic st",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": [
