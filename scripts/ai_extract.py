@@ -37,7 +37,8 @@ def best_window(text, key, score_words, width):
 
 
 def ask_claude(prompt):
-    body = json.dumps({"model": MODEL, "max_tokens": 600,
+    body = json.dumps({"model": MODEL, "max_tokens": 2000,
+                       "system": "You extract figures from SEC filings. Reply with a single JSON object and nothing else.",
                        "messages": [{"role": "user", "content": prompt}]}).encode()
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
         "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
@@ -46,7 +47,12 @@ def ask_claude(prompt):
         out = json.load(r)
     text = "".join(b.get("text", "") for b in out.get("content", []))
     m = re.search(r"\{.*\}", text, re.S)
-    return (json.loads(m.group(0)) if m else {}), out.get("usage", {})
+    try:
+        parsed = json.loads(m.group(0)) if m else {}
+    except json.JSONDecodeError:
+        parsed = {}
+    usage = dict(out.get("usage", {}), stop_reason=out.get("stop_reason"), raw=text[:3000])
+    return parsed, usage
 
 
 PROMPT = """You are reading excerpts from a U.S. public company's SEC filings.
@@ -127,6 +133,8 @@ def main(ticker):
         "median_pay": med, "median_verified": med_ok, "median_quote": answer.get("median_quote"),
         "pattern_employees": pat_emp[0] if pat_emp else None, "pattern_median": pat_med[0] if pat_med else None,
         "tokens_in": tin, "tokens_out": tout, "cost_usd": round(cost, 6),
+        "stop_reason": usage.get("stop_reason"), "model_reply": usage.get("raw"),
+        "excerpt_a_start": squash(a)[:1500], "excerpt_b_start": squash(b)[:800],
         "tenk_url": doc_url(cik, tenk) if tenk else None, "proxy_url": doc_url(cik, proxy) if proxy else None,
     }
     print(json.dumps(result, indent=2))
