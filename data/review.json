@@ -245,7 +245,7 @@
   },
   {
    "ticker": "SNX",
-   "name": "Td Synnex",
+   "name": "TD Synnex",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -262,7 +262,7 @@
   },
   {
    "ticker": "PDD",
-   "name": "Pdd",
+   "name": "PDD",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy"
@@ -429,7 +429,7 @@
   },
   {
    "ticker": "CHSCL",
-   "name": "Chs",
+   "name": "CHS",
    "problems": [
     "median pay not found in proxy"
    ],
@@ -639,7 +639,7 @@
   },
   {
    "ticker": "HDB",
-   "name": "Hdfc Bank",
+   "name": "HDFC Bank",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy"
@@ -840,7 +840,7 @@
   },
   {
    "ticker": "KKR",
-   "name": "Kkr &",
+   "name": "KKR",
    "problems": [
     "median pay not found in proxy"
    ],
@@ -1587,7 +1587,7 @@
   },
   {
    "ticker": "PPL",
-   "name": "Ppl",
+   "name": "PPL",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -1726,7 +1726,7 @@
   },
   {
    "ticker": "CMS",
-   "name": "Cms Energy",
+   "name": "CMS Energy",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -1972,7 +1972,7 @@
   },
   {
    "ticker": "MKC",
-   "name": "McCormick &",
+   "name": "McCormick",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -2090,7 +2090,7 @@
   },
   {
    "ticker": "KBH",
-   "name": "Kb Home",
+   "name": "KB Home",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -2523,7 +2523,7 @@
   },
   {
    "ticker": "RBA",
-   "name": "Rb Global",
+   "name": "RB Global",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -2999,7 +2999,7 @@
   },
   {
    "ticker": "HRB",
-   "name": "H&r Block",
+   "name": "H&R Block",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -3164,7 +3164,7 @@
   },
   {
    "ticker": "BXP",
-   "name": "Bxp",
+   "name": "BXP",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -3613,7 +3613,7 @@
   },
   {
    "ticker": "PTC",
-   "name": "Ptc",
+   "name": "PTC",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -4705,7 +4705,7 @@
   },
   {
    "ticker": "PTCT",
-   "name": "Ptc Therapeutics",
+   "name": "PTC Therapeutics",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy"
@@ -4812,7 +4812,7 @@
   },
   {
    "ticker": "MTB",
-   "name": "M&t Bank",
+   "name": "M&T Bank",
    "problems": [
     "employee count not found in 10-K"
    ],
@@ -4880,7 +4880,7 @@
   },
   {
    "ticker": "SSRM",
-   "name": "Ssr Mining",
+   "name": "SSR Mining",
    "problems": [
     "employee count not found in 10-K"
    ],
