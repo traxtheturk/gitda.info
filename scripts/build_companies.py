@@ -25,7 +25,8 @@ from extract import find_employees, find_median_pay, html_to_text  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-OUT = os.path.join(ROOT, "companies.json")
+OUT = os.path.join(ROOT, os.environ.get("OUTPUT", "companies.json"))
+VER = 2  # bump when the extractors change, so cached filings are re-read
 CACHE = os.path.join(DATA, "cache.json")
 REVIEW = os.path.join(DATA, "review.json")
 OVERRIDES = os.path.join(DATA, "overrides.json")
@@ -85,7 +86,7 @@ def frames(concept, years, taxonomy="us-gaap", unit="USD"):
     return best
 
 
-SUFFIX = re.compile(r"(\s*/[A-Z]{2,3}/?|,?\s+(INC|INCORPORATED|CORP|CORPORATION|CO|COMPANY|LTD|PLC|N\.?V\.?|LLC|L\.?P\.?|HOLDINGS?|GROUP)\.?)+\s*$", re.I)
+SUFFIX = re.compile(r"(\s*/[A-Z]{2,3}/?|,?\s+(INC|INCORPORATED|CORP|CORPORATION|CO|COMPANY|COMPANIES|COM|LTD|PLC|N\.?V\.?|LLC|L\.?P\.?|HOLDINGS?|GROUP)\.?)+\s*$", re.I)
 
 
 def clean_name(title):
@@ -158,19 +159,21 @@ def main():
         tenk = latest_filing(sub, ("10-K", "10-K405", "10-KT"))
         proxy = latest_filing(sub, ("DEF 14A",))
 
-        if tenk and c.get("tenk_acc") != tenk["acc"] and fetched < MAX_FETCH:
+        if tenk and (c.get("tenk_acc") != tenk["acc"] or c.get("ver") != VER) and fetched < MAX_FETCH:
             raw = get(doc_url(cik, tenk), max_bytes=25_000_000)
             fetched += 1
             hit = find_employees(html_to_text(raw)) if raw else None
             c.update(tenk_acc=tenk["acc"], tenk_url=doc_url(cik, tenk), tenk_date=tenk["date"],
                      emp=hit[0] if hit else None, team=hit[1] if hit else None, emp_snip=hit[2] if hit else None)
-        if proxy and c.get("proxy_acc") != proxy["acc"] and fetched < MAX_FETCH:
+        if proxy and (c.get("proxy_acc") != proxy["acc"] or c.get("ver") != VER) and fetched < MAX_FETCH:
             raw = get(doc_url(cik, proxy), max_bytes=25_000_000)
             fetched += 1
             hit = find_median_pay(html_to_text(raw)) if raw else None
             c.update(proxy_acc=proxy["acc"], proxy_url=doc_url(cik, proxy), proxy_date=proxy["date"],
                      med=hit[0] if hit else None, med_snip=hit[1] if hit else None)
 
+        if c.get("tenk_acc") == (tenk or {}).get("acc") and c.get("proxy_acc") == (proxy or {}).get("acc"):
+            c["ver"] = VER
         name = ov.get("name") or clean_name(title)
         emp = ov.get("emp") or c.get("emp")
         med = ov.get("med") or c.get("med")

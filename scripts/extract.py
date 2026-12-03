@@ -41,65 +41,89 @@ def _norm_team(word: str) -> str:
     return low if low in common else w   # keep brand words like "AutoZoners"
 
 
+EXCLUDE_CTX = re.compile(
+    r"represented by|covering|contract|union|collective bargaining|termination|terminat|laid off|layoff|"
+    r"reduction|went out|strike|severance|restructur|plan involved|eliminat|holders of record|"
+    r"shareholders|stockholders|customers|members of our board|volunteer|trained|hired|hire |"
+    r"participat|enrolled|eligible|received|completed|attended|promoted|veterans|interns|"
+    r"subsidiar(y|ies) of|acquired|joined us|percent|%", re.I)
+EMPLOY_CTX = re.compile(r"employ|workforce|we had|we have|had approximately|have approximately|"
+                        r"as of|human capital|our people|headcount|total of|team of|with over|with more than|with approximately", re.I)
+
+
+def _sentence(reg, mm):
+    a = max(reg.rfind(". ", 0, mm.start()), reg.rfind("\n", 0, mm.start()), reg.rfind("; ", 0, mm.start())) + 1
+    b = len(reg)
+    for sep in (". ", "\n", "; "):
+        k = reg.find(sep, mm.end())
+        if k != -1:
+            b = min(b, k)
+    return reg[a:b]
+
+
 def find_employees(text: str):
     """Return (count, team_word, snippet) or None.
 
-    Looks first inside the Human Capital / Employees part of a 10-K, then
-    the whole document. Handles "26,000 full-time and 26,000 part-time"
-    splits by adding them together.
+    Collects every "N employees/associates/team members" statement in the
+    Human Capital part of a 10-K (or the whole document if there is none),
+    drops ones about unions, layoffs, training and so on, and returns the
+    largest remaining figure, which is the total workforce. Handles
+    "26,000 full-time and 26,000 part-time" splits and "2.1 million associates".
     """
-    regions = []
-    m = re.search(r"(?i)human capital", text)
-    if m:
-        regions.append(text[m.start(): m.start() + 12000])
-    m = re.search(r"(?im)^\s*employees\s*$", text)
-    if m:
-        regions.append(text[m.start(): m.start() + 6000])
-    regions.append(text)
+    m = re.search(r"(?i)human capital|our people\b|\bemployees\s*\n", text)
+    region = text[m.start(): m.start() + 15000] if m else text
 
     split = re.compile(
         QUAL + NUM + r"\s+full[- ]time\s*(?:" + TEAM_WORDS + r")?\s*(?:and|,)\s*" + QUAL + NUM
         + r"\s+part[- ]time\s+(" + TEAM_WORDS + r")", re.I)
     plain = re.compile(QUAL + NUM + r"\s+(?:full[- ]time and part[- ]time\s+|full- and part-time\s+|"
                        r"total\s+|global\s+|U\.S\.\s+|worldwide\s+|dedicated\s+)?(" + TEAM_WORDS + r")\b", re.I)
-    for reg in regions:
-        for mm in split.finditer(reg):
-            ft, pt, word = _to_int(mm.group(1)), _to_int(mm.group(2)), mm.group(3)
-            total = ft + pt
-            if 500 <= total <= 3_000_000:
-                return total, _norm_team(word), _snip(reg, mm)
-        for mm in plain.finditer(reg):
-            n = _to_int(mm.group(1))
-            ctx = reg[max(0, mm.start() - 160): mm.end() + 40].lower()
-            # the sentence the number sits in
-            sent_start = max(reg.rfind(". ", 0, mm.start()), reg.rfind("\n", 0, mm.start())) + 1
-            sent = reg[sent_start: mm.end()].lower()
-            # must be about employing people, not stores, customers or shares
-            if not re.search(r"employ|workforce|team|associate|headcount|we had|we have|human capital", ctx):
-                continue
-            if re.search(r"shareholders|stockholders|holders of record|customers|members of our board", sent):
-                continue
-            if 500 <= n <= 3_000_000:
-                return n, _norm_team(mm.group(2)), _snip(reg, mm)
-    return None
+    million = re.compile(QUAL + r"(\d{1,2}(?:\.\d{1,2})?)\s+million\s+(" + TEAM_WORDS + r")\b", re.I)
+
+    cands = []
+    for mm in split.finditer(region):
+        total = _to_int(mm.group(1)) + _to_int(mm.group(2))
+        sent = _sentence(region, mm)
+        if 500 <= total <= 3_000_000 and not EXCLUDE_CTX.search(sent):
+            cands.append((total, _norm_team(mm.group(3)), mm))
+    for mm in million.finditer(region):
+        n = int(round(float(mm.group(1)) * 1_000_000))
+        sent = _sentence(region, mm)
+        if n <= 3_000_000 and EMPLOY_CTX.search(sent) and not EXCLUDE_CTX.search(sent):
+            cands.append((n, _norm_team(mm.group(2)), mm))
+    for mm in plain.finditer(region):
+        n = _to_int(mm.group(1))
+        sent = _sentence(region, mm)
+        if 500 <= n <= 3_000_000 and EMPLOY_CTX.search(sent) and not EXCLUDE_CTX.search(sent):
+            cands.append((n, _norm_team(mm.group(2)), mm))
+    if not cands:
+        return None
+    n, word, mm = max(cands, key=lambda c: c[0])
+    return n, word, _snip(region, mm)
+
+
+MEDIAN = re.compile(
+    r"median(?:[- ]paid|[- ]compensated)?\s+(?:full-time\s+|part-time\s+|hourly\s+)?"
+    r"(employee|associate|team member|worker|colleague|partner|teammate|AutoZoner|crew member|member of our workforce)s?"
+    r"(?:\u2019s|'s)?"
+    r"([^$]{0,230}?)\$\s?(\d{1,3}(?:,\d{3})+|\d{5,6})(?:\.\d{2})?", re.I)
 
 
 def find_median_pay(text: str):
     """Return (dollars, snippet) for the median employee's annual total
-    compensation from a proxy statement's CEO pay ratio section, or None."""
-    for m in re.finditer(r"(?i)median", text):
-        win = text[m.start(): m.start() + 450]
-        around = text[max(0, m.start() - 250): m.start() + 450]
-        if not re.search(r"(?i)compensat|pay|paid|earn", around):
+    compensation (CEO pay ratio disclosure), or None.
+
+    Requires "median employee/associate/team member ... $N" with no other
+    dollar figure in between, so tables of peer-group medians and director
+    pay are skipped.
+    """
+    for m in MEDIAN.finditer(text):
+        between = m.group(2).lower()
+        if re.search(r"ceo|chief executive|peer|director|equity|stock unit|target", between):
             continue
-        # skip the CEO's number: look for the first dollar figure in a plausible employee range
-        for d in re.finditer(r"\$\s?(\d{1,3}(?:,\d{3})+|\d{4,6})(?:\.\d{2})?(?!\s*(?:million|billion))", win):
-            v = _to_int(d.group(1))
-            pre = win[max(0, d.start() - 120): d.start()].lower()
-            if "ceo" in pre[-60:] or "chief executive" in pre[-80:]:
-                continue
-            if 12_000 <= v <= 400_000:
-                return v, re.sub(r"\s+", " ", win[: d.end() - 0 + 40]).strip()[:300]
+        v = _to_int(m.group(3))
+        if 12_000 <= v <= 500_000:
+            return v, re.sub(r"\s+", " ", m.group(0))[:300]
     return None
 
 

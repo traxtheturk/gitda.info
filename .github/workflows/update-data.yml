@@ -34,12 +34,13 @@ jobs:
         env:
           SEC_USER_AGENT: "gitda.info data pipeline ${{ vars.SEC_CONTACT_EMAIL || 'admin@gitda.info' }}"
           TOP_N: "1000"
+          OUTPUT: "data/candidates.json"   # review before publishing to companies.json
         run: python3 scripts/build_companies.py
       - name: Commit updated data
         run: |
           git config user.name "gitda-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add companies.json data/cache.json data/review.json
+          git add -A data companies.json 2>/dev/null || git add -A data
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update company data $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
