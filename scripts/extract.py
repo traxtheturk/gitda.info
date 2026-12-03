@@ -19,6 +19,9 @@ QUAL = r"(?:approximately|about|over|more than|roughly|nearly|around|some|a tota
 def html_to_text(raw: str) -> str:
     """Strip tags and scripts from filing HTML, collapse whitespace."""
     raw = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)
+    # inline-XBRL filings carry a large hidden data header; drop it and other hidden blocks
+    raw = re.sub(r"(?is)<ix:header>.*?</ix:header>", " ", raw)
+    raw = re.sub(r"(?is)<div[^>]*display:\s*none[^>]*>.*?</div>", " ", raw)
     raw = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|h\d)>", "\n", raw)
     raw = re.sub(r"(?s)<[^>]+>", " ", raw)
     txt = html.unescape(raw).replace("\xa0", " ")
@@ -107,7 +110,7 @@ MEDIAN = re.compile(
     r"median(?:[- ]paid|[- ]compensated)?\s+(?:full-time\s+|part-time\s+|hourly\s+)?"
     r"(employee|associate|team member|worker|colleague|partner|teammate|AutoZoner|crew member|member of our workforce)s?"
     r"(?:\u2019s|'s)?"
-    r"([^$]{0,230}?)\$\s?(\d{1,3}(?:,\d{3})+|\d{5,6})(?:\.\d{2})?", re.I)
+    r"([^$]{0,420}?)\$\s?(\d{1,3}(?:,\d{3})+|\d{5,6})(?:\.\d{2})?", re.I)
 
 
 def find_median_pay(text: str):
@@ -120,7 +123,10 @@ def find_median_pay(text: str):
     """
     for m in MEDIAN.finditer(text):
         between = m.group(2).lower()
-        if re.search(r"ceo|chief executive|peer|director|equity|stock unit|target", between):
+        if re.search(r"peer|director|equity|stock unit|target|salary range|market", between):
+            continue
+        # a CEO mention is fine when it is excluded ("other than our CEO"), not when the amount is the CEO's
+        if re.search(r"ceo|chief executive", between) and not re.search(r"other than|excluding|exclusive of|except", between):
             continue
         v = _to_int(m.group(3))
         if 12_000 <= v <= 500_000:

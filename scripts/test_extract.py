@@ -24,6 +24,9 @@ MED = [
     ("The Annual Total Compensation for 2025 for our median-paid associate, excluding Mr. Ellison, was $37,371.", 37371),
     ("the Fiscal 2025 total annual compensation for our CEO was $21,830,088 . We estimate that the Fiscal 2025 total annual compensation for the median Team Member was $27,506 . The median Team Member is employed part-time.", 27506),
     ("The annual total compensation for our Interim CEO was $14,400,108. The annual total compensation of our median associate for 2025 was $34,552. As a result", 34552),
+    ("The annual total compensation of our median-paid associate, other than our CEO, was $37,881 . Our median-paid associate for Fiscal 2025 was an hourly employee", 37881),
+    ("The fiscal 2025 annual total compensation of the median compensated employee (a full-time store associate) of our temporary, part-time and full-time employee base who were employed as of the last day of our 2025 fiscal year was $18,951.", 18951),
+    ("The 2025 annual total compensation of our median compensated employee (identified from all full- and part-time permanent and temporary employees worldwide, excluding our CEO) was $40,206; Mr. Jassy's 2025 annual total compensation", 40206),
     ("Our median employee\u2019s total compensation for Fiscal 2026 was $282,050. Our CEO\u2019s Fiscal 2026 total compensation", 282050),
     ("the fiscal 2026 annual total compensation of our CEO was $29,240,930, the fiscal 2026 annual total compensation of our median associate was $30,520, and the ratio of these amounts was 958:1.", 30520),
 ]
@@ -44,4 +47,5 @@ for txt, v in MED:
     good = r and r[0] == v
     ok &= bool(good); print("MED", "PASS" if good else f"FAIL got {r}", v)
 assert html_to_text("<p>a&nbsp;b</p><script>x</script>").strip() == "a b"
+assert "Member" not in html_to_text('<div style="display:none"><ix:header>us-gaap:EmployeeStockOptionMember</ix:header></div><p>ok</p>')
 print("ALL PASS" if ok else "SOME FAILED"); raise SystemExit(0 if ok else 1)

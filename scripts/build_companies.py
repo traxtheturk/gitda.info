@@ -26,7 +26,7 @@ from extract import debug_snippets, find_employees, find_median_pay, html_to_tex
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, os.environ.get("OUTPUT", "companies.json"))
-VER = 3  # bump when the extractors change, so cached filings are re-read
+VER = 4  # bump when the extractors change, so cached filings are re-read
 CACHE = os.path.join(DATA, "cache.json")
 REVIEW = os.path.join(DATA, "review.json")
 OVERRIDES = os.path.join(DATA, "overrides.json")
