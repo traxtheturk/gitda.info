@@ -1,0 +1,46 @@
+name: Update company data
+
+on:
+  schedule:
+    - cron: "17 7 4 * *"      # monthly, on the 4th
+  workflow_dispatch: {}        # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "data/overrides.json"
+      - ".github/workflows/update-data.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the extractors
+        run: python3 scripts/test_extract.py
+        working-directory: .
+      - name: Build companies.json from SEC filings
+        env:
+          SEC_USER_AGENT: "gitda.info data pipeline ${{ vars.SEC_CONTACT_EMAIL || 'admin@gitda.info' }}"
+          TOP_N: "1000"
+        run: python3 scripts/build_companies.py
+      - name: Commit updated data
+        run: |
+          git config user.name "gitda-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add companies.json data/cache.json data/review.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update company data $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin main

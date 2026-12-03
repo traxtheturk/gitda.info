@@ -1,0 +1,222 @@
+"""Build companies.json for gitda.info from SEC EDGAR.
+
+For the largest profitable U.S. public companies (by revenue) it collects:
+  * net income        - SEC XBRL "frames" API (one call covers every company)
+  * employee count     - the company's latest 10-K (Human Capital section)
+  * median employee pay - the company's latest proxy statement (CEO pay ratio)
+
+Filings are cached in data/cache.json, so a monthly run only downloads
+documents that are new since the last run.
+
+Run:  SEC_USER_AGENT="gitda.info you@example.com" python3 scripts/build_companies.py
+Env:  TOP_N (default 1000), MAX_FETCH (cap on new document downloads per run)
+"""
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+from extract import find_employees, find_median_pay, html_to_text  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+OUT = os.path.join(ROOT, "companies.json")
+CACHE = os.path.join(DATA, "cache.json")
+REVIEW = os.path.join(DATA, "review.json")
+OVERRIDES = os.path.join(DATA, "overrides.json")
+
+UA = os.environ.get("SEC_USER_AGENT", "gitda.info data pipeline admin@gitda.info")
+TOP_N = int(os.environ.get("TOP_N", "1000"))
+MAX_FETCH = int(os.environ.get("MAX_FETCH", "4000"))
+MIN_INTERVAL = 0.13  # SEC allows 10 requests/second; stay under it
+
+_last = [0.0]
+
+
+def get(url, max_bytes=None, tries=4):
+    """GET with SEC-compliant User-Agent, rate limiting and retries."""
+    for attempt in range(tries):
+        wait = MIN_INTERVAL - (time.time() - _last[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last[0] = time.time()
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                raw = r.read(max_bytes) if max_bytes else r.read()
+                return raw.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            time.sleep(2 * (attempt + 1))
+        except Exception:  # timeouts, resets
+            time.sleep(2 * (attempt + 1))
+    return None
+
+
+def get_json(url):
+    t = get(url)
+    return json.loads(t) if t else None
+
+
+def load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def frames(concept, years, taxonomy="us-gaap", unit="USD"):
+    """{cik: {"val", "end", "accn"}} keeping each company's most recent annual value."""
+    best = {}
+    for y in years:
+        d = get_json(f"https://data.sec.gov/api/xbrl/frames/{taxonomy}/{concept}/{unit}/CY{y}.json")
+        for row in (d or {}).get("data", []):
+            cik = row["cik"]
+            if cik not in best or row["end"] > best[cik]["end"]:
+                best[cik] = {"val": row["val"], "end": row["end"], "accn": row["accn"]}
+        print(f"  frames {concept} CY{y}: {len((d or {}).get('data', []))} companies", flush=True)
+    return best
+
+
+SUFFIX = re.compile(r"(\s*/[A-Z]{2,3}/?|,?\s+(INC|INCORPORATED|CORP|CORPORATION|CO|COMPANY|LTD|PLC|N\.?V\.?|LLC|L\.?P\.?|HOLDINGS?|GROUP)\.?)+\s*$", re.I)
+
+
+def clean_name(title):
+    t = SUFFIX.sub("", title).strip(" ,.")
+    if t.isupper():
+        small = {"and", "of", "the", "for", "&"}
+        t = " ".join(w.capitalize() if w.lower() not in small else w.lower() for w in t.split())
+        t = re.sub(r"\b(Usa|Us|Ups|Ibm|At&t|Hca|Cvs|Tjx|Csx|Ge|Hp|Lkq|Nvr|Ppg|Pnc|Aes)\b", lambda m: m.group(0).upper(), t)
+        t = re.sub(r"Mc([a-z])", lambda m: "Mc" + m.group(1).upper(), t)
+    return t
+
+
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def fy_label(end):
+    d = dt.date.fromisoformat(end)
+    return f"fiscal year ended {d.strftime('%b')} {d.year}"
+
+
+def latest_filing(sub, forms):
+    r = (sub or {}).get("filings", {}).get("recent", {})
+    for form, acc, doc, date in zip(r.get("form", []), r.get("accessionNumber", []),
+                                    r.get("primaryDocument", []), r.get("filingDate", [])):
+        if form in forms:
+            return {"acc": acc, "doc": doc, "date": date}
+    return None
+
+
+def doc_url(cik, f):
+    return f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{f['acc'].replace('-', '')}/{f['doc']}"
+
+
+def main():
+    os.makedirs(DATA, exist_ok=True)
+    cache = load(CACHE, {})
+    overrides = load(OVERRIDES, {})
+    year = dt.date.today().year
+    years = [year - 2, year - 1]
+
+    print("1) Profit and revenue for every filer (SEC frames)", flush=True)
+    ni = frames("NetIncomeLoss", years)
+    rev = {}
+    for concept in ("Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"):
+        for cik, v in frames(concept, years).items():
+            if cik not in rev or v["end"] > rev[cik]["end"] or (v["end"] == rev[cik]["end"] and v["val"] > rev[cik]["val"]):
+                rev[cik] = v
+
+    tick = get_json("https://www.sec.gov/files/company_tickers.json") or {}
+    names = {}
+    for row in tick.values():
+        names.setdefault(row["cik_str"], (row["title"], row["ticker"]))  # first listed ticker = primary
+
+    pool = [c for c in rev if c in ni and c in names and ni[c]["val"] > 0
+            and ni[c]["end"] >= f"{years[0]}-06-01"]
+    pool.sort(key=lambda c: rev[c]["val"], reverse=True)
+    pool = pool[:TOP_N]
+    print(f"2) {len(pool)} largest profitable companies selected", flush=True)
+
+    fetched, out, review = 0, [], []
+    for i, cik in enumerate(pool, 1):
+        title, ticker = names[cik]
+        key = str(cik)
+        c = cache.setdefault(key, {})
+        ov = overrides.get(ticker, {})
+        if ov.get("exclude"):
+            continue
+        sub = get_json(f"https://data.sec.gov/submissions/CIK{int(cik):010d}.json")
+        tenk = latest_filing(sub, ("10-K", "10-K405", "10-KT"))
+        proxy = latest_filing(sub, ("DEF 14A",))
+
+        if tenk and c.get("tenk_acc") != tenk["acc"] and fetched < MAX_FETCH:
+            raw = get(doc_url(cik, tenk), max_bytes=25_000_000)
+            fetched += 1
+            hit = find_employees(html_to_text(raw)) if raw else None
+            c.update(tenk_acc=tenk["acc"], tenk_url=doc_url(cik, tenk), tenk_date=tenk["date"],
+                     emp=hit[0] if hit else None, team=hit[1] if hit else None, emp_snip=hit[2] if hit else None)
+        if proxy and c.get("proxy_acc") != proxy["acc"] and fetched < MAX_FETCH:
+            raw = get(doc_url(cik, proxy), max_bytes=25_000_000)
+            fetched += 1
+            hit = find_median_pay(html_to_text(raw)) if raw else None
+            c.update(proxy_acc=proxy["acc"], proxy_url=doc_url(cik, proxy), proxy_date=proxy["date"],
+                     med=hit[0] if hit else None, med_snip=hit[1] if hit else None)
+
+        name = ov.get("name") or clean_name(title)
+        emp = ov.get("emp") or c.get("emp")
+        med = ov.get("med") or c.get("med")
+        ni_m = round(ni[cik]["val"] / 1e6, 1)
+        problems = []
+        if not emp:
+            problems.append("employee count not found in 10-K")
+        if not med:
+            problems.append("median pay not found in proxy")
+        if emp and ni_m * 1e6 / emp > 3_000_000:
+            problems.append("profit per employee over $3M (check headcount)")
+        rec = {
+            "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
+            "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,
+            "team": ov.get("team") or c.get("team") or "employees",
+            "med": med, "medYear": (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
+            "medSrc": c.get("proxy_url", ""),
+            "sources": [[f"SEC financial data: net income ${ni_m:,.0f} million ({fy_label(ni[cik]['end'])})",
+                         f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={int(cik)}&type=10-K"]],
+        }
+        if c.get("tenk_url"):
+            rec["sources"].append([f"Annual report (10-K, filed {c['tenk_date']}): about {emp:,} {rec['team']}" if emp
+                                   else f"Annual report (10-K, filed {c['tenk_date']})", c["tenk_url"]])
+        for k in ("extra", "contact", "committee", "unionized"):
+            if k in ov:
+                rec[k] = ov[k]
+        if problems:
+            review.append({"ticker": ticker, "name": name, "problems": problems,
+                           "emp_snip": c.get("emp_snip"), "med_snip": c.get("med_snip"),
+                           "tenk": c.get("tenk_url"), "proxy": c.get("proxy_url")})
+        else:
+            out.append(rec)
+        if i % 50 == 0:
+            print(f"   {i}/{len(pool)} processed, {len(out)} ready, {fetched} documents downloaded", flush=True)
+            with open(CACHE, "w") as f:
+                json.dump(cache, f)
+
+    out.sort(key=lambda r: r["name"])
+    with open(OUT, "w") as f:
+        json.dump(out, f, separators=(",", ":"))
+    with open(CACHE, "w") as f:
+        json.dump(cache, f)
+    with open(REVIEW, "w") as f:
+        json.dump({"updated": dt.date.today().isoformat(), "count": len(review), "companies": review}, f, indent=1)
+    print(f"3) Wrote {len(out)} companies to companies.json; {len(review)} need review (data/review.json)")
+
+
+if __name__ == "__main__":
+    main()
