@@ -79,7 +79,10 @@ If a figure is not in the excerpt, use null. Do not guess."""
 
 
 def squash(s):
-    return re.sub(r"\s+", " ", s or "").strip()
+    s = re.sub(r"[\u200b\u200c\u200d\ufeff\xa0]", " ", s or "")
+    s = s.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    s = re.sub(r"\$\s+", "$", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def verify(quote, source, number):
@@ -114,7 +117,9 @@ def main(ticker):
 
     a_text = html_to_text(get(doc_url(cik, tenk)) or "") if tenk else ""
     b_text = html_to_text(get(doc_url(cik, proxy)) or "") if proxy else ""
-    a = best_window(a_text, r"human capital|our people|our workforce|employees", [r"employ", r"\d{1,3},\d{3}", r"full-time", r"part-time"], 7000)
+    headcount = r"\d{1,3}(?:,\d{3})+\s+(?:full|part|team|employ|associat|people|colleague|worker)|\d(?:\.\d)?\s+million\s+(?:employ|associat|people)"
+    a = best_window(a_text, r"human capital|our people|our workforce|our team|employees",
+                    [headcount, headcount, headcount, r"human capital", r"as of [A-Z][a-z]+ \d"], 7000)
     b = best_window(b_text, r"pay ratio|median", [r"median", r"\$\d", r"pay ratio", r"annual total compensation"], 5000)
 
     answer, usage = ask_claude(PROMPT.format(a=a, b=b))
