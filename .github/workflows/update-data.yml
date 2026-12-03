@@ -32,6 +32,7 @@ jobs:
         working-directory: .
       - name: Build companies.json from SEC filings
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SEC_USER_AGENT: "gitda.info data pipeline ${{ vars.SEC_CONTACT_EMAIL || 'admin@gitda.info' }}"
           TOP_N: "1000"
           OUTPUT: "data/candidates.json"   # review before publishing to companies.json

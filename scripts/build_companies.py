@@ -22,11 +22,15 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 from extract import debug_snippets, find_employees, find_median_pay, html_to_text  # noqa: E402
+from ai_extract import payratio_excerpt, read_with_ai, workforce_excerpt  # noqa: E402
+
+USE_AI = bool(os.environ.get("ANTHROPIC_API_KEY"))
+AI_VER = 1  # bump to re-ask Claude for every company
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, os.environ.get("OUTPUT", "companies.json"))
-VER = 5  # bump when the extractors change, so cached filings are re-read
+VER = 6  # bump when the extractors change, so cached filings are re-read
 CACHE = os.path.join(DATA, "cache.json")
 REVIEW = os.path.join(DATA, "review.json")
 OVERRIDES = os.path.join(DATA, "overrides.json")
@@ -147,7 +151,7 @@ def main():
     pool = pool[:TOP_N]
     print(f"2) {len(pool)} largest profitable companies selected", flush=True)
 
-    fetched, out, review = 0, [], []
+    fetched, out, review, ai_cost, ai_calls = 0, [], [], 0.0, 0
     for i, cik in enumerate(pool, 1):
         title, ticker = names[cik]
         key = str(cik)
@@ -165,6 +169,8 @@ def main():
             txt = html_to_text(raw) if raw else ""
             hit = find_employees(txt) if txt else None
             c["emp_debug"] = None if hit else debug_snippets(txt, r"human capital|employees|team members|associates|workforce")
+            c["exc_a"] = workforce_excerpt(txt)
+            c["ai_ver"] = None
             c.update(tenk_acc=tenk["acc"], tenk_url=doc_url(cik, tenk), tenk_date=tenk["date"],
                      emp=hit[0] if hit else None, team=hit[1] if hit else None, emp_snip=hit[2] if hit else None)
         if proxy and (c.get("proxy_acc") != proxy["acc"] or c.get("ver") != VER) and fetched < MAX_FETCH:
@@ -173,14 +179,28 @@ def main():
             txt = html_to_text(raw) if raw else ""
             hit = find_median_pay(txt) if txt else None
             c["med_debug"] = None if hit else debug_snippets(txt, r"median", n=4)
+            c["exc_b"] = payratio_excerpt(txt)
+            c["ai_ver"] = None
             c.update(proxy_acc=proxy["acc"], proxy_url=doc_url(cik, proxy), proxy_date=proxy["date"],
                      med=hit[0] if hit else None, med_snip=hit[1] if hit else None)
 
         if c.get("tenk_acc") == (tenk or {}).get("acc") and c.get("proxy_acc") == (proxy or {}).get("acc"):
             c["ver"] = VER
+        if USE_AI and c.get("ai_ver") != AI_VER and (c.get("exc_a") or c.get("exc_b")):
+            try:
+                r = read_with_ai(c.get("exc_a", ""), c.get("exc_b", ""))
+                ai_cost += r["cost"]
+                ai_calls += 1
+                c.update(ai_ver=AI_VER, ai_emp=r["emp"], ai_emp_ok=r["emp_ok"], ai_emp_quote=r["emp_quote"],
+                         ai_team=r["team"], ai_med=r["med"], ai_med_ok=r["med_ok"], ai_med_quote=r["med_quote"])
+            except Exception as e:  # keep going on API errors; pattern results still apply
+                print(f"   AI error for {ticker}: {e}", flush=True)
         name = ov.get("name") or clean_name(title)
-        emp = ov.get("emp") or c.get("emp")
-        med = ov.get("med") or c.get("med")
+        # verified AI reading first, then the pattern reading
+        emp = ov.get("emp") or (c.get("ai_emp") if c.get("ai_emp_ok") else None) or c.get("emp")
+        med = ov.get("med") or (c.get("ai_med") if c.get("ai_med_ok") else None) or c.get("med")
+        emp_how = "override" if ov.get("emp") else ("ai" if c.get("ai_emp_ok") else ("pattern" if c.get("emp") else None))
+        med_how = "override" if ov.get("med") else ("ai" if c.get("ai_med_ok") else ("pattern" if c.get("med") else None))
         ni_m = round(ni[cik]["val"] / 1e6, 1)
         problems = []
         if not emp:
@@ -192,7 +212,8 @@ def main():
         rec = {
             "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
             "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,
-            "team": ov.get("team") or c.get("team") or "employees",
+            "team": ov.get("team") or (c.get("ai_team") or "").lower() or c.get("team") or "employees",
+            "how": {"emp": emp_how, "med": med_how},
             "med": med, "medYear": (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
             "medSrc": c.get("proxy_url", ""),
             "sources": [[f"SEC financial data: net income ${ni_m:,.0f} million ({fy_label(ni[cik]['end'])})",
@@ -223,7 +244,9 @@ def main():
         json.dump(cache, f)
     with open(REVIEW, "w") as f:
         json.dump({"updated": dt.date.today().isoformat(), "count": len(review), "companies": review}, f, indent=1)
-    print(f"3) Wrote {len(out)} companies to companies.json; {len(review)} need review (data/review.json)")
+    print(f"3) Wrote {len(out)} companies to {os.path.relpath(OUT, ROOT)}; {len(review)} need review (data/review.json)")
+    if USE_AI:
+        print(f"   Claude read {ai_calls} companies this run for ${ai_cost:.4f}")
 
 
 if __name__ == "__main__":
