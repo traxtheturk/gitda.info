@@ -9,7 +9,7 @@ import re
 # Words companies use for their workforce.
 TEAM_WORDS = (
     r"team members|associates|employees|colleagues|partners|people|workers|"
-    r"crew members|AutoZoners|teammates|staff|personnel"
+    r"crew members|AutoZoners|teammates|staff|personnel|persons|individuals"
 )
 
 NUM = r"(\d{1,3}(?:,\d{3})+|\d{4,7})"  # 52,000 or 52000
@@ -37,7 +37,7 @@ def _to_int(s: str) -> int:
 def _norm_team(word: str) -> str:
     w = re.sub(r"\s+", " ", word.strip())
     low = w.lower()
-    if low in ("people", "personnel", "staff", "workers"):
+    if low in ("people", "personnel", "staff", "workers", "persons", "individuals"):
         return "employees"
     common = ("team members", "associates", "employees", "colleagues", "partners",
               "crew members", "teammates")
@@ -45,7 +45,7 @@ def _norm_team(word: str) -> str:
 
 
 EXCLUDE_CTX = re.compile(
-    r"represented by|covering|contract|union|collective bargaining|termination|terminat|laid off|layoff|"
+    r"represented by|covering|contracts? (?:covering|expir)|bargaining unit|labor union|unions?\b|collective bargaining|termination|terminat|laid off|layoff|"
     r"reduction|went out|strike|severance|restructur|plan involved|eliminat|holders of record|"
     r"shareholders|stockholders|customers|members of our board|volunteer|trained|hired|hire |"
     r"participat|enrolled|eligible|received|completed|attended|promoted|veterans|interns|"
@@ -82,6 +82,7 @@ def find_employees(text: str):
         + r"\s+part[- ]time\s+(" + TEAM_WORDS + r")", re.I)
     plain = re.compile(QUAL + NUM + r"\s+(?:full[- ]time and part[- ]time\s+|full- and part-time\s+|"
                        r"total\s+|global\s+|U\.S\.\s+|worldwide\s+|dedicated\s+)?(" + TEAM_WORDS + r")\b", re.I)
+    after = re.compile(r"(?:total |global |worldwide )?workforce (?:of|was|totaled|consisted of|included) " + QUAL + NUM, re.I)
     million = re.compile(QUAL + r"(\d{1,2}(?:\.\d{1,2})?)\s+million\s+(" + TEAM_WORDS + r")\b", re.I)
 
     cands = []
@@ -90,6 +91,10 @@ def find_employees(text: str):
         sent = _sentence(region, mm)
         if 500 <= total <= 3_000_000 and not EXCLUDE_CTX.search(sent):
             cands.append((total, _norm_team(mm.group(3)), mm))
+    for mm in after.finditer(region):
+        n = _to_int(mm.group(1))
+        if 500 <= n <= 3_000_000 and not EXCLUDE_CTX.search(_sentence(region, mm)):
+            cands.append((n, "employees", mm))
     for mm in million.finditer(region):
         n = int(round(float(mm.group(1)) * 1_000_000))
         sent = _sentence(region, mm)

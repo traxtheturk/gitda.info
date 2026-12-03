@@ -19,6 +19,11 @@ EMP += [
     ("Our People\nAs of January 30, 2026, Lowe's employed approximately 167,000 full-time associates and 109,000 part-time associates, primarily in the United States", 276000, "associates"),
     ("Human Capital\nWe employ approximately 2.1 million associates worldwide, with approximately 1.6 million in the U.S.", 2100000, "associates"),
 ]
+EMP += [
+    ("Human Capital\nAs of December 31, 2025, we employed approximately 140,990 persons.", 140990, "employees"),
+    ("Human Capital\nAs of December 31, 2025, our total workforce was approximately 172,000.", 172000, "employees"),
+    ("Human Capital\nAs of December 27, 2025, we employed approxima tely 26,000 full-time and 26,000 part-time team members and use contractors", 52000, "team members"),
+]
 MED = [
     ("The median Team Member's annual total compensation for fiscal 2025 that would be reportable in the Summary Compensation Table was $24,376. As a result, the fiscal 2025 CEO pay ratio is 1,324:1.", 24376),
     ("The Annual Total Compensation for 2025 for our median-paid associate, excluding Mr. Ellison, was $37,371.", 37371),

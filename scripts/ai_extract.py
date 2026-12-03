@@ -90,7 +90,8 @@ def verify(quote, source, number):
     q, src = squash(quote), squash(source)
     if not q or not number:
         return False
-    in_source = q[:120] in src or q in src
+    nospace = lambda x: re.sub(r"\s+", "", x).lower()
+    in_source = nospace(q)[:150] in nospace(src)
     digits = re.sub(r"[^\d.]", " ", q)
     forms = {f"{number:,}", str(number)}
     if number >= 1_000_000:
@@ -117,10 +118,13 @@ def main(ticker):
 
     a_text = html_to_text(get(doc_url(cik, tenk)) or "") if tenk else ""
     b_text = html_to_text(get(doc_url(cik, proxy)) or "") if proxy else ""
-    headcount = r"\d{1,3}(?:,\d{3})+\s+(?:full|part|team|employ|associat|people|colleague|worker)|\d(?:\.\d)?\s+million\s+(?:employ|associat|people)"
+    headcount = (r"\d{1,3}(?:,\d{3})+\s+(?:full|part|team|employ|associat|people|persons|colleague|worker)|"
+                 r"\d(?:\.\d)?\s+million\s+(?:employ|associat|people|persons)|"
+                 r"workforce (?:of|was|totaled|consisted of|included) (?:approximately |about )?\d")
     a = best_window(a_text, r"human capital|our people|our workforce|our team|employees",
                     [headcount, headcount, headcount, r"human capital", r"as of [A-Z][a-z]+ \d"], 7000)
-    b = best_window(b_text, r"pay ratio|median", [r"median", r"\$\d", r"pay ratio", r"annual total compensation"], 5000)
+    medpay = r"median[^$]{0,400}\$\s?\d"
+    b = best_window(b_text, r"pay ratio|median", [medpay, medpay, medpay, r"pay ratio", r"annual total compensation"], 5000)
 
     answer, usage = ask_claude(PROMPT.format(a=a, b=b))
     tin, tout = usage.get("input_tokens", 0), usage.get("output_tokens", 0)
