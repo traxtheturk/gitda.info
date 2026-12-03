@@ -1,0 +1,23 @@
+{
+  "ticker": "HD",
+  "name": "HOME DEPOT, INC.",
+  "model": "claude-haiku-5-5",
+  "employees": null,
+  "employees_verified": false,
+  "employees_quote": null,
+  "team_word": "associates",
+  "median_pay": 37881,
+  "median_verified": true,
+  "median_quote": "The annual total compensation of our median-paid associate, other than our CEO, was $37,881 .",
+  "pattern_employees": 472400,
+  "pattern_median": 37881,
+  "tokens_in": 4567,
+  "tokens_out": 511,
+  "cost_usd": 0.000712,
+  "stop_reason": "end_turn",
+  "model_reply": "{\"employees\": null, \"employees_quote\": null, \"team_word\": \"associates\", \"median_pay\": 37881, \"median_quote\": \"The annual total compensation of our median-paid associate, other than our CEO, was $37,881 .\"}",
+  "excerpt_a_start": "employees. These awards provide for the issuance of shares of our common stock at the end of a five-year performance period. A portion of these awards are subject to the achievement of SRS earnings before interest, taxes, depreciation and amortization (\u201cEBITDA\u201d) and sales targets, and a portion of these awards are subject to market conditions based on our stock price performance. The fair value of the portion of the awards subject to the achievement of EBITDA and sales targets were valued based on the closing stock price on the grant date. The portion of the awards subject to market conditions were valued using a Monte Carlo simulation on the date of grant. Fiscal 2025 Form 10-K 67 Table of Contents The following table presents the per share weighted average fair value and the assumptions used in the Monte Carlo simulation for the market-based awards: Fiscal Fiscal 2025 2024 Per share weighted average fair value $ 120.50 $ 125.92 Risk-free interest rate 3.8 % 4.1 % Expected volatility 24.2 % 25.4 % Dividend yield 2.5 % 2.5 % Award term 4 years 5 years The risk-free interest rate is based on the U.S. Treasury (constant maturity) risk-free rate in effect at the date of grant for periods corresponding with the term of the award. Expected volatility is based on a combination of historical and implied volatility of our stock. The award term is based on the vesting period of the award. The following table presents a summary of performance share activity during fiscal 2025: shares i",
+  "excerpt_b_start": "PAY RATIO Compensation at all levels of the Company is aligned with our philosophy of taking care of our associates and motivating them to deliver a superior customer experience. Non-management associates (full- and part-time) participate in our Success Sharing bonus program, which provides semi-annual cash awards for performance against our business plan, including sales plan and productivity goals. In addition, non-management associates are eligible to earn awards for superior performance and customer service at the individual, store, facility, and district levels. Due to the performance of our non-management associates in Fiscal 2025, 100% of our eligible stores received Success Sharing in each of the first and second halves of Fiscal 2025. This resulted in Success Sharing bonus payment",
+  "tenk_url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+  "proxy_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm"
+}

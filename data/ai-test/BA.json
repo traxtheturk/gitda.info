@@ -1,0 +1,23 @@
+{
+  "ticker": "BA",
+  "name": "BOEING CO",
+  "model": "claude-haiku-5-5",
+  "employees": null,
+  "employees_verified": false,
+  "employees_quote": null,
+  "team_word": "employees",
+  "median_pay": 141933,
+  "median_verified": true,
+  "median_quote": "For 2025, the annual total compensation of our median employee was $141,933.",
+  "pattern_employees": null,
+  "pattern_median": 141933,
+  "tokens_in": 5454,
+  "tokens_out": 286,
+  "cost_usd": 0.000688,
+  "stop_reason": "end_turn",
+  "model_reply": "{\n  \"employees\": null,\n  \"employees_quote\": null,\n  \"team_word\": \"employees\",\n  \"median_pay\": 141933,\n  \"median_quote\": \"For 2025, the annual total compensation of our median employee was $141,933.\"\n}",
+  "excerpt_a_start": "employees, financial and capital resources) for each segment predominantly in the annual planning process. Segment operating (loss)/earnings is used to monitor segment results compared to prior period, forecasted results, and the annual plan. 115 Table of Co ntents The following table reconciles segment Revenues to Segment operating (loss)/earnings: BCA BDS BGS For the year ended December 31, 2023 Revenues $ 33,901 $ 24,933 $ 19,127 Less: Research and development expense, net 2,036 919 107 Other segment items (1) 33,500 25,778 15,691 Segment operating (loss)/earnings ($ 1,635 ) ($ 1,764 ) $ 3,329 For the year ended December 31, 2024 Revenues $ 22,861 $ 23,918 $ 19,954 Less: Research and development expense, net 2,386 917 132 Other segment items (1) 28,444 28,414 16,204 Segment operating (loss)/earnings ($ 7,969 ) ($ 5,413 ) $ 3,618 For the year ended December 31, 2025 Revenues $ 41,494 $ 27,234 $ 20,923 Less: Research and development expense, net 2,202 877 125 Gain on Digital Aviation Solutions Divestiture (2) ( 9,566 ) Other segment items (1) 46,371 26,485 16,890 Segment operating (loss)/earnings ($ 7,079 ) ($ 128 ) $ 13,474 (1) Primarily includes costs of products and services and general and administrative expenses. (2) See Note 3 for additional discussion. While our principal operations are in the United States, Canada and Australia, some key suppliers and subcontractors are located in Europe and Japan. Revenues, including foreign military sales, are reported by customer ",
+  "excerpt_b_start": "Pay Ratio As required by Section 953(b) of the Dodd-Frank Wall Street Reform and Consumer Protection Act and Item 402(u) of Regulation S-K, we are providing the following information about the relationship of the median of the annual total compensation of our employees and the annualized total compensation of our CEO. For 2025, the annual total compensation of our median employee was $141,933. The annualized total compensation of Mr. Ortberg was $23,581,389. Based on this information, we estimated that our CEO\u2019s 2025 total compensation was approximately 166 times that of our median employee. The median employee\u2019s 2025 total compensation was calculated in the same manner as would be required by Item 402(c)(2)(x) of Regulation S-K if the employee was a NEO for 2025. We have elected to identi",
+  "tenk_url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+  "proxy_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm"
+}
