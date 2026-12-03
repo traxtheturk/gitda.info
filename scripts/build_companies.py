@@ -90,17 +90,40 @@ def frames(concept, years, taxonomy="us-gaap", unit="USD"):
     return best
 
 
-SUFFIX = re.compile(r"(\s*/[A-Z]{2,3}/?|,?\s+(INC|INCORPORATED|CORP|CORPORATION|CO|COMPANY|COMPANIES|COM|LTD|PLC|N\.?V\.?|LLC|L\.?P\.?|HOLDINGS?|GROUP)\.?)+\s*$", re.I)
+SUFFIX = re.compile(r"(\s*/[A-Z]{2,3}/?|\s*\([A-Z]{2}\)|\s*/|\s*&|,?\s+(INC|INCORPORATED|CORP|CORPORATION|CO|COMPANY|COMPANIES|COM|LTD|LIMITED|PLC|PUBLIC|SE|N\.?V\.?|LLC|L\.?P\.?|HOLDINGS?|GROUP)\.?)+\s*$", re.I)
+
+# Short names SEC lists in capitals that are really initials.
+ACRONYMS = {"USA", "US", "UPS", "IBM", "AT&T", "HCA", "CVS", "TJX", "CSX", "GE", "HP", "LKQ", "NVR", "PPG", "PNC",
+            "AES", "ABM", "ACI", "ADT", "CBRE", "CNA", "EOG", "ESAB", "ICU", "IQVIA", "ITT", "MDU", "PACS", "RLI",
+            "SBA", "SLB", "CME", "CDW", "RTX", "TPG", "UDR", "UGI", "UWM", "XPO", "AGCO", "AECOM", "GP", "XM", "PC", "RPM", "PVH", "TTM"}
+# Brand spellings that capitalising each word gets wrong.
+BRANDS = {"Conocophillips": "ConocoPhillips", "Renaissancere": "RenaissanceRe", "Pepsico": "PepsiCo", "Ebay": "eBay",
+          "Fedex": "FedEx", "Firstenergy": "FirstEnergy", "Metlife": "MetLife", "Resmed": "ResMed",
+          "Pricesmart": "PriceSmart", "Scansource": "ScanSource", "Oneok": "ONEOK", "Eplus": "ePlus",
+          "Costar": "CoStar", "Lowes": "Lowe's", "Kohls": "Kohl's", "Carters": "Carter's", "Taboola.com": "Taboola",
+          "Nvidia": "NVIDIA", "Sirius XM": "SiriusXM", "Freeport-McMoran": "Freeport-McMoRan",
+          "Mettler Toledo International": "Mettler-Toledo", "M/i Homes": "M/I Homes", "Southern": "Southern Company",
+          "News": "News Corp", "Post": "Post Holdings", "Booking": "Booking Holdings", "Cooper": "Cooper Companies",
+          "Alamo": "Alamo Group", "Freedom": "Freedom Holding", "Yum Brands": "Yum! Brands",
+          "Amazon Com": "Amazon", "Jpmorgan Chase": "JPMorgan Chase", "Snap-On": "Snap-on",
+          "Rush Enterprises Inc TX": "Rush Enterprises", "Keurig DR Pepper": "Keurig Dr Pepper", "Southern Copper": "Southern Copper"}
 
 
 def clean_name(title):
-    t = SUFFIX.sub("", title).strip(" ,.")
-    if t.isupper():
-        small = {"and", "of", "the", "for", "&"}
-        t = " ".join(w.capitalize() if w.lower() not in small else w.lower() for w in t.split())
-        t = re.sub(r"\b(Usa|Us|Ups|Ibm|At&t|Hca|Cvs|Tjx|Csx|Ge|Hp|Lkq|Nvr|Ppg|Pnc|Aes)\b", lambda m: m.group(0).upper(), t)
+    t = SUFFIX.sub("", title).strip(" ,.&")
+    letters = re.sub(r"[^A-Za-z]", "", t)
+    if letters.isupper():
+        small = {"and", "of", "the", "for", "&", "de"}
+        def word(w):
+            if w.upper() in ACRONYMS or (len(w) <= 4 and not re.search(r"[AEIOUY]", w.upper())):
+                return w.upper()
+            if w.lower() in small:
+                return w.lower()
+            return "-".join(p.capitalize() for p in w.split("-"))
+        t = " ".join(word(w) for w in t.split())
         t = re.sub(r"Mc([a-z])", lambda m: "Mc" + m.group(1).upper(), t)
-    return t
+    t = SUFFIX.sub("", t).strip(" ,.&")
+    return BRANDS.get(t, t)
 
 
 def slug(name):
