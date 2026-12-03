@@ -35,5 +35,5 @@ jobs:
           git add data/ai-test
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "AI reading test: ${{ github.event.inputs.tickers || 'TSCO,HD,TGT,T,BA,ORLY' }}"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main || (git rebase --abort; git fetch origin main; git reset --soft origin/main; git commit -m "AI reading test")
           git push origin main

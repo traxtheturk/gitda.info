@@ -41,8 +41,14 @@ jobs:
         run: |
           git config user.name "gitda-data-bot"
           git config user.email "actions@users.noreply.github.com"
+          # Other commits may have landed while this ran; put our files on top of the newest main
+          mkdir -p /tmp/out && cp data/cache.json data/candidates.json data/review.json /tmp/out/ 2>/dev/null || true
+          [ -f companies.json ] && cp companies.json /tmp/out/ || true
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/out/cache.json /tmp/out/candidates.json /tmp/out/review.json data/ 2>/dev/null || true
+          [ -f /tmp/out/companies.json ] && cp /tmp/out/companies.json . || true
           git add -A data companies.json 2>/dev/null || git add -A data
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update company data $(date -u +%Y-%m-%d)"
-          git pull --rebase origin main
           git push origin main
