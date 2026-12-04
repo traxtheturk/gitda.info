@@ -279,6 +279,9 @@ def main():
             problems.append("revenue per employee over $5M (check headcount)")
         if emp and emp < 500:
             problems.append("fewer than 500 employees (check headcount)")
+        vchk = verified.get(ticker)
+        if vchk and vchk.get("emp") == emp:  # headcount confirmed by hand: unusual ratios are real
+            problems = [p for p in problems if "(check headcount)" not in p]
         rec = {
             "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
             "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,

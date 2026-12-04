@@ -5398,5 +5398,13 @@
   "med": 103539,
   "emp_quote": "As of December 31, 2025, we employed 1,056 people",
   "med_quote": "resulting in total annual compensation of $103,539."
+ },
+ "NVDA": {
+  "date": "2026-12-04",
+  "ni": 120067.0,
+  "emp": 42000,
+  "med": 282050,
+  "emp_quote": "As of the end of fiscal year 2026, we had approximately 42,000 employees in 38 countries",
+  "med_quote": "Our median employee’s total compensation for Fiscal 2026 was $282,050."
  }
 }
