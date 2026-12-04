@@ -278,7 +278,7 @@
       </table>
     </div>
     <div id="more"></div>
-    <p class="note">Tap a company to see its numbers and its letter. <span class="vb ok">✓ verified</span> means we checked every number by hand against the company's filings. We're hand-checking the rest now.</p>
+    <p class="note">Tap a company to see its numbers and its letter. A <span class="vb ok">green</span> ticker means we checked every number by hand against the company's filings. Gray tickers are still being checked.</p>
     <div id="company" aria-live="polite"></div>
   </section>
 
@@ -423,9 +423,10 @@ document.querySelectorAll("th.sort").forEach(th=>th.addEventListener("click",()=
 }));
 
 function vbadge(c){
+  const t=esc(c.ticker||"");
   return c.verified
-    ? `<span class="vb ok" title="Every number checked by hand against the filings on ${esc(c.verified)}">✓ verified</span>`
-    : `<span class="vb" title="Read automatically from the filings; hand check in progress">not yet verified</span>`;
+    ? `<span class="vb ok" title="Every number checked by hand against the filings on ${esc(c.verified)}">${t}</span>`
+    : `<span class="vb" title="Read automatically from the filings; hand check in progress">${t}</span>`;
 }
 function renderTable(filter=""){
   const f=filter.trim().toLowerCase();
