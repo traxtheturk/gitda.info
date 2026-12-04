@@ -275,7 +275,7 @@
       </table>
     </div>
     <div id="more"></div>
-    <p class="note">Tap a company to see its numbers and its letter. A <span class="vb ok">green</span> ticker means we checked every number by hand against the company's filings. Gray tickers are still being checked.</p>
+    <p class="note">Tap a company to see its numbers and its letter.</p>
     <div id="company" aria-live="polite"></div>
   </section>
 
@@ -422,8 +422,8 @@ document.querySelectorAll("th.sort").forEach(th=>th.addEventListener("click",()=
 function vbadge(c){
   const t=esc(c.ticker||"");
   return c.verified
-    ? `<span class="vb ok" title="Every number checked by hand against the filings on ${esc(c.verified)}">${t}</span>`
-    : `<span class="vb" title="Read automatically from the filings; hand check in progress">${t}</span>`;
+    ? `<span class="vb ok">${t}</span>`
+    : `<span class="vb">${t}</span>`;
 }
 function renderTable(filter=""){
   const f=filter.trim().toLowerCase();
@@ -553,9 +553,6 @@ function showCompany(){
   
   box.innerHTML=`
     <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span>${vbadge(c)}</h2>
-    <p class="note">${c.verified
-      ? "✓ Every number below was checked by hand against "+esc(c.name)+"'s own filings ("+esc(c.verified)+"). The sources are at the bottom."
-      : "These numbers were read automatically from "+esc(c.name)+"'s filings and haven't been hand-checked yet. Check the sources at the bottom before sharing."}</p>
     <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong>${c.bonus>0?`, plus about ${hr(c.bonus)}/hr more as quarterly bonuses`:""} for every eligible ${esc(c.team.replace(/s$/,""))}. That's about ${money(c.yearFT)} a year for a full-timer. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
     <div class="card" style="padding:8px 16px">
       <table>
