@@ -395,7 +395,7 @@ const big=m=>m>=1000?"$"+(m/1000).toFixed(m>=10000?1:2).replace(/\.?0+$/,"")+" b
 const hr=n=>"$"+n.toFixed(2);
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-const SITE="https://gitda.info/", TOP=10;
+const SITE="https://gitda.info/", TOP=100;
 let ranked=[], showAll=false, sortKey="yearFT", sortDir="desc";
 function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})); }
 function sorted(){
