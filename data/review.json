@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-04",
- "count": 310,
+ "count": 313,
  "companies": [
   {
    "ticker": "MCK",
@@ -605,6 +605,19 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1858681/000119312526177321/d948913ddef14a.htm"
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "h new talent through acquisitions. As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on",
+   "med_snip": "median associate, other than our CEO, was $32,046",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/ferg-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000016/ferg-20260315.htm"
   },
   {
    "ticker": "JBL",
@@ -2283,7 +2296,8 @@
    "ticker": "CLX",
    "name": "Clorox",
    "problems": [
-    "employee count not found in 10-K"
+    "employee count not found in 10-K",
+    "net income is older than the latest 10-K"
    ],
    "emp_snip": null,
    "med_snip": "median compensated employee. We calculated annual total compensation for that employee using the same methodology we use for our NEOs as set forth in the Summary Compensation Table in this proxy statement. \u2022 Total compensation for our median compensated employee was $83,267",
@@ -4225,6 +4239,19 @@
    "proxy": null
   },
   {
+   "ticker": "SR",
+   "name": "Spire",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "Human Capital Resources As of September 30, 2026 , Spire had 3,784 employees, including 2,033 for Spire Missouri and",
+   "med_snip": "median employee of the Company. For fiscal year 2025, the annual total compensation of the median employee of the Company and its subsidiaries (other than the president and chief executive officer) was $107,562",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526465248/sr-20260930.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1126956/000130817925000657/sr014590-def14a.htm"
+  },
+  {
    "ticker": "NOG",
    "name": "Northern Oil & Gas",
    "problems": [
@@ -5011,6 +5038,19 @@
    "med_debug": [],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1002590/000119312525311490/sgu-20250930.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1002590/000119312517285783/d421777ddef14a.htm"
+  },
+  {
+   "ticker": "AMRC",
+   "name": "Ameresco",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "l communities through education and training. As of December 31, 2025, we had a total of 1,601 employees based in 45 U.S. states, including the",
+   "med_snip": "median employee was $111,589",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026013574/amrc_20251231x10-k.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026026695/a2026noticeanddefinitivepr.htm"
   },
   {
    "ticker": "ECPG",
