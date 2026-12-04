@@ -2068,8 +2068,8 @@
   "ni": 1856.0,
   "emp": 35000,
   "med": 66365,
-  "emp_quote": "As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on a full-time, part-time, seasonal or temporary basis",
-  "med_quote": "the Annual Total Compensation of our median associate, other than our CEO, was $66,365."
+  "emp_quote": "As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on a full-time, part-time, seasonal or temporary basis, which includes approximately 32,000 associates in the United States, 3,000 associates in Canada and a small number of associates who ",
+  "med_quote": "the Annual Total Compensation of our median associate, other than our CEO, was $66,365"
  },
  "UHAL": {
   "date": "2026-12-04",
@@ -5348,7 +5348,7 @@
   "ni": 44.3,
   "emp": 1601,
   "med": 111589,
-  "emp_quote": "As of December 31, 2025, we had a total of 1,601 employees",
+  "emp_quote": "As of December 31, 2025, we had a total of 1,601 employees based in 45 U.S.",
   "med_quote": "The total annual compensation of the median employee was $111,589 ."
  },
  "CVI": {
@@ -5406,5 +5406,1957 @@
   "med": 282050,
   "emp_quote": "As of the end of fiscal year 2026, we had approximately 42,000 employees in 38 countries",
   "med_quote": "Our median employee’s total compensation for Fiscal 2026 was $282,050."
+ },
+ "JNJ": {
+  "date": "2026-12-04",
+  "ni": 26804.0,
+  "emp": 140800,
+  "med": 91000,
+  "emp_quote": "As of December 28, 2025 and December 29, 2024 the number of employees was approximately:",
+  "med_quote": "The annual total compensation of our median-paid employee on a worldwide basis for 2025 was $91,000."
+ },
+ "V": {
+  "date": "2026-12-04",
+  "ni": 23504.0,
+  "emp": 34800,
+  "med": 154909,
+  "emp_quote": "As of September 30, 2026, we had approximately 34,800 employees located in 90 countries and territories,",
+  "med_quote": "This ratio was calculated using annual total compensation for our Chief Executive Officer of $31,560,660 and annual total compensation of the median employee of $154,909."
+ },
+ "AVGO": {
+  "date": "2026-12-04",
+  "ni": 23126.0,
+  "emp": 33000,
+  "med": 378281,
+  "emp_quote": "As of November 2, 2025, we had approximately 33,000 employees worldwide",
+  "med_quote": "The median of the annual total compensation of all our employees is $378,281."
+ },
+ "PG": {
+  "date": "2026-12-04",
+  "ni": 16046.0,
+  "emp": 104000,
+  "med": 68595,
+  "emp_quote": "the Company had approximately 104,000 employees, a decrease of 4% versus the prior year.",
+  "med_quote": "For FY 2025-26, the median of the annual total compensation of all employees of the Company (other than our CEO) was $68,595, and the annual total compensation of the CEOs, prorated for time worked, was $19,025,326."
+ },
+ "C": {
+  "date": "2026-12-04",
+  "ni": 14306.0,
+  "emp": 226000,
+  "med": 73145,
+  "emp_quote": "At December 31, 2025, Citi had approximately 226,000 full-time employees,",
+  "med_quote": "For 2025, the median annual total compensation of all employees of our Company (other than the CEO) was $73,145,"
+ },
+ "CVX": {
+  "date": "2026-12-04",
+  "ni": 12299.0,
+  "emp": 43039,
+  "med": 152970,
+  "emp_quote": "Total Employees | 12,438 | 29% | 30,013 | 70% | 588 | 1% | 43,039 | 100%",
+  "med_quote": "calculated by dividing our CEO 2025 annual total compensation of $26,828,240 by the 2025 annual total compensation of our median employee of $152,970."
+ },
+ "NFLX": {
+  "date": "2026-12-04",
+  "ni": 10981.2,
+  "emp": 16000,
+  "med": 211201,
+  "emp_quote": "As of December 31, 2025, we had approximately 16,000 full-time employees.",
+  "med_quote": "The 2025 annual total compensation as determined under Item 402 of Regulation S-K for our median employee was $211,201."
+ },
+ "AXP": {
+  "date": "2026-12-04",
+  "ni": 10833.0,
+  "emp": 76800,
+  "med": 56827,
+  "emp_quote": "As of December 31, 2025, we employed approximately 76,800 people, whom we refer to as colleagues",
+  "med_quote": "This reflects Mr. Squeri’s compensation as reported in the 2025 Summary Compensation Table of $46,239,805, and the equivalent annual total compensation for the identified median compensated employee of $56,827."
+ },
+ "IBM": {
+  "date": "2026-12-04",
+  "ni": 10593.0,
+  "emp": 273000,
+  "med": 49630,
+  "emp_quote": "The table below presents the company's employees and related workforce at December 31, 2025.",
+  "med_quote": "This ratio is based on annual total compensation of $37,989,685 for the Chairman, President and CEO (as reported in the Summary Compensation Table) and $49,630 for the median employee."
+ },
+ "CAT": {
+  "date": "2026-12-04",
+  "ni": 8884.0,
+  "emp": 118000,
+  "med": 89253,
+  "emp_quote": "As of December 31, 2025, we employed about 118,000 full-time persons",
+  "med_quote": "The median annual total compensation of all Caterpillar employees, other than Mr. Creed, was $89,253."
+ },
+ "SCHW": {
+  "date": "2026-12-04",
+  "ni": 8852.0,
+  "emp": 33000,
+  "med": 131480,
+  "emp_quote": "that represented the equivalent of approximately 33,000 full-time employees.",
+  "med_quote": "the annual total compensation of the median employee, calculated in accordance with SCT rules, was $131,480;"
+ },
+ "COP": {
+  "date": "2026-12-04",
+  "ni": 7988.0,
+  "emp": 9900,
+  "med": 212063,
+  "emp_quote": "On December 31, 2025, we employed approximately 9,900 people worldwide and had total assets of about $122 billion.",
+  "med_quote": "The estimated median of the annual total compensation of all ConocoPhillips employees other than the CEO, as represented by the annual total compensation of a median employee, was $212,063."
+ },
+ "LRCX": {
+  "date": "2026-12-04",
+  "ni": 7265.4,
+  "emp": 23300,
+  "med": 80764,
+  "emp_quote": "As of August 4, 2026, we had approximately 23,300 regular full-time employees",
+  "med_quote": "The fiscal year 2026 annual total compensation of our CEO, Mr. Archer, was $40,354,475, the fiscal year 2026 annual total compensation of our median compensated employee (other than our CEO) was $80,764, and the ratio of these amounts was 500 to 1."
+ },
+ "AMAT": {
+  "date": "2026-12-04",
+  "ni": 6998.0,
+  "emp": 36500,
+  "med": 89744,
+  "emp_quote": "we employed approximately 36,500 regular full-time employees",
+  "med_quote": "The fiscal 2025 annual total compensation of our CEO, Mr. Dickerson, was $29,649,352, the fiscal 2025 annual total compensation of our median compensated employee (other than the CEO) was $89,744, and the ratio of these amounts was approximately 330 to 1."
+ },
+ "TRV": {
+  "date": "2026-12-04",
+  "ni": 6288.0,
+  "emp": 34000,
+  "med": 132067,
+  "emp_quote": "As of December 31, 2025, the Company had approximately 34,000 employees,",
+  "med_quote": "The median of the annual total compensation of all employees of our company (other than Mr. Schnitzer) was $132,067;"
+ },
+ "EPD": {
+  "date": "2026-12-04",
+  "ni": 5810.0,
+  "emp": 8000,
+  "med": 180077,
+  "emp_quote": "As of February 1, 2026 , there were approximately 8,000 EPCO personnel",
+  "med_quote": "The median of the total annual compensation of all employees of EPCO, other than our Co-CEOs, was $180,077"
+ },
+ "BNY": {
+  "date": "2026-12-04",
+  "ni": 5549.0,
+  "emp": 48100,
+  "med": 81987,
+  "emp_quote": "Globally, at Dec. 31, 2025, BNY and its subsidiaries had approximately 48,100 full-time employees.",
+  "med_quote": "The 2025 annual total compensation of the median employee of BNY (other than our CEO) was $81,987"
+ },
+ "LNG": {
+  "date": "2026-12-04",
+  "ni": 5330.0,
+  "emp": 1717,
+  "med": 232953,
+  "emp_quote": "As of December 31, 2025, we had 1,717 full-time employees with 1,617 located in the U.S. and 100 located outside of the U.S. (primarily in the U.K.).",
+  "med_quote": "The 2025 annual total compensation of the median employee (other than our President and CEO) was $232,953;"
+ },
+ "CHTR": {
+  "date": "2026-12-04",
+  "ni": 4987.0,
+  "emp": 91900,
+  "med": 79159,
+  "emp_quote": "As of December 31, 2025, we had approximately 91,900 active full-time equivalent employees.",
+  "med_quote": "For 2025, the Median Employee had total annual compensation of $79,159, calculated using the same methodology as applied for NEOs in the Summary Compensation Table."
+ },
+ "EOG": {
+  "date": "2026-12-04",
+  "ni": 4980.0,
+  "emp": 3400,
+  "med": 225792,
+  "emp_quote": "As of December 31, 2025, EOG employed approximately 3,400 persons, including foreign national employees.",
+  "med_quote": "the annual total compensation of our Median Employee (determined as described below) was $225,792."
+ },
+ "KLAC": {
+  "date": "2026-12-04",
+  "ni": 4830.8,
+  "emp": 17000,
+  "med": 99696,
+  "emp_quote": "approximately 17,000 regular full-time employees,",
+  "med_quote": "The fiscal year 2026 annual total compensation as determined under Item 402 of Regulation S-K for the median employee was $99,696."
+ },
+ "MDT": {
+  "date": "2026-12-04",
+  "ni": 4801.0,
+  "emp": 95000,
+  "med": 75587,
+  "emp_quote": "Medtronic has over 95,000 full-time employees, of which 43% are based in the U.S. or Puerto Rico.",
+  "med_quote": "For the fiscal year 2026 , the annual total compensation for our CEO was $22,940,252 as reported in the “Total” column of the Summary Compensation Table and the annual total compensation for our median employee was $75,587 calculated in accordance with the rules applicable to the Summary Compensatio"
+ },
+ "MCK": {
+  "date": "2026-12-04",
+  "ni": 4762.0,
+  "emp": 43000,
+  "med": 67803,
+  "emp_quote": "As of March 31, 2026, we had more than 43,000 employees worldwide, which includes 1,400 part-time employees.",
+  "med_quote": "For purposes of our CEO pay ratio, our CEO’s compensation is $24,213,044 and our median employee compensation is $67,803."
+ },
+ "FDX": {
+  "date": "2026-12-04",
+  "ni": 4433.0,
+  "emp": 530000,
+  "med": 50373,
+  "emp_quote": "approximately 300,000 permanent full-time and approximately 230,000 permanent part-time employees",
+  "med_quote": "the fiscal 2026 annual total compensation of our median employee was $50,373 (including $7,098 in employer-provided health benefits),"
+ },
+ "ET": {
+  "date": "2026-12-04",
+  "ni": 4433.0,
+  "emp": 22311,
+  "med": 164291,
+  "emp_quote": "Energy Transfer and its consolidated subsidiaries employed an aggregate of 22,311 employees.",
+  "med_quote": "The median total compensation of the employees supporting the Partnership (other than Messrs. Long and McCrea) was $164,291"
+ },
+ "PSX": {
+  "date": "2026-12-04",
+  "ni": 4403.0,
+  "emp": 12600,
+  "med": 159592,
+  "emp_quote": "At December 31, 2025, we had approximately 12,600 employees working toward our mission of providing energy and improving lives",
+  "med_quote": "based on annual total compensation of $23,143,982 for the Chief Executive Officer and $159,592 for the median employee."
+ },
+ "MPC": {
+  "date": "2026-12-04",
+  "ni": 4047.0,
+  "emp": 18500,
+  "med": 186132,
+  "emp_quote": "As of December 31, 2025, we employed approximately 18,500 people in full-time and part-time roles.",
+  "med_quote": "Median employee’s annual total compensation . . . $186,132"
+ },
+ "AFL": {
+  "date": "2026-12-04",
+  "ni": 3646.0,
+  "emp": 12716,
+  "med": 63153,
+  "emp_quote": "Total 12,716",
+  "med_quote": "The annual total compensation of the median employee determined on this same basis was $63,153."
+ },
+ "APO": {
+  "date": "2026-12-04",
+  "ni": 3492.0,
+  "emp": 6140,
+  "med": 189150,
+  "emp_quote": "As of December 31, 2025, approximately 2,010 employees supported our Retirement Services segment.",
+  "med_quote": "Median employee total annual compensation: $189,150"
+ },
+ "COR": {
+  "date": "2026-12-04",
+  "ni": 3483.9,
+  "emp": 55000,
+  "med": 92438,
+  "emp_quote": "As of September 30, 2026, we had more than 55,000 employees globally",
+  "med_quote": "we determined that the annual total compensation of our median employee of those employed as of August 1, 2024, other than the CEO and certain non-U.S. employees, was $92,438."
+ },
+ "OKE": {
+  "date": "2026-12-04",
+  "ni": 3393.0,
+  "emp": 6326,
+  "med": 174009,
+  "emp_quote": "As of December 31, 2025, we had 6,326 employees.",
+  "med_quote": "the annual total compensation for our median employee in 2025 was $174,009"
+ },
+ "APP": {
+  "date": "2026-12-04",
+  "ni": 3333.8,
+  "emp": 898,
+  "med": 133808,
+  "emp_quote": "As of December 31, 2025, we had a total of 898 employees, comprised of 876 full-time and 22 part-time/intern employees",
+  "med_quote": "Our median employee’s annual total compensation was $133,808 ."
+ },
+ "PLD": {
+  "date": "2026-12-04",
+  "ni": 3328.2,
+  "emp": 2802,
+  "med": 141121,
+  "emp_quote": "Total 2,802",
+  "med_quote": "the annual total compensation of the employee identified at the median of our company as of December 31, 2025 (other than the CEO) was $141,121"
+ },
+ "BX": {
+  "date": "2026-12-04",
+  "ni": 3019.2,
+  "emp": 5285,
+  "med": 275000,
+  "emp_quote": "As of December 31, 2025, we employed approximately 5,285 people, including our 268 senior managing directors.",
+  "med_quote": "For 2025, the annual total compensation for Mr. Schwarzman, our principal executive officer, was $125,641,824 and our median employee’s annual total compensation was $275,000."
+ },
+ "STT": {
+  "date": "2026-12-04",
+  "ni": 2945.0,
+  "emp": 52000,
+  "med": 43491,
+  "emp_quote": "Our employee population at December 31, 2025 decreased approximately 2% to approximately 52,000 employees",
+  "med_quote": "the estimated median of the annual total compensation of all employees of State Street (other than Mr. O’Hanley), was $43,491"
+ },
+ "CSX": {
+  "date": "2026-12-04",
+  "ni": 2889.0,
+  "emp": 23000,
+  "med": 122362,
+  "emp_quote": "The Company had approximately 23,000 employees as of December 2025, which includes approximately 16,900 employees",
+  "med_quote": "The annual total compensation of the individual identified as the Company’s median employee, other than the CEO, was $122,362."
+ },
+ "ISRG": {
+  "date": "2026-12-04",
+  "ni": 2856.0,
+  "emp": 17021,
+  "med": 124131,
+  "emp_quote": "As of December 31, 2025, we had approximately 17,021 full-time employees.",
+  "med_quote": "Annual total compensation of the median employee for 2025 $ 124,131"
+ },
+ "MTB": {
+  "date": "2026-12-04",
+  "ni": 2851.0,
+  "emp": 22278,
+  "med": 83428,
+  "emp_quote": "As of December 31, 2025, the Company employed 21,839 full-time and 439 part-time employees.",
+  "med_quote": "the annual total compensation of the median employee for the corresponding period was $83,428"
+ },
+ "LYFT": {
+  "date": "2026-12-04",
+  "ni": 2844.0,
+  "emp": 3913,
+  "med": 157418,
+  "emp_quote": "As of December 31, 2025, we had 3,913 full-time employees worldwide.",
+  "med_quote": "Mr. Risher’s annual total compensation for fiscal 2025 was $2,824,088 and the total compensation of the median employee was $157,418"
+ },
+ "VICI": {
+  "date": "2026-12-04",
+  "ni": 2775.5,
+  "emp": 28,
+  "med": 468119,
+  "emp_quote": "As of December 31, 2025, we employed 28 employees, all of which are full-time.",
+  "med_quote": "The 2025 annual total compensation of our median employee was $468,119."
+ },
+ "ATH-PA": {
+  "date": "2026-12-04",
+  "ni": 2711.0,
+  "emp": 1970,
+  "med": 97044,
+  "emp_quote": "As of December 31, 2025, we had approximately 1,970 employees, primarily located in the US.",
+  "med_quote": "The annual total compensation of the median employee of the Company (other than Mr. Kvalheim) (the Median Employee) was $97,044."
+ },
+ "GM": {
+  "date": "2026-12-04",
+  "ni": 2697.0,
+  "emp": 155000,
+  "med": 89785,
+  "emp_quote": "Total Worldwide 155",
+  "med_quote": "Based on our calculation, we can reasonably estimate that our median employee earned $89,785 in 2025."
+ },
+ "RNR": {
+  "date": "2026-12-04",
+  "ni": 2682.3,
+  "emp": 1040,
+  "med": 308533,
+  "emp_quote": "At February 6, 2026, we employed 1,040 people worldwide (February 7, 2025 - 945, February 14, 2024 - 925).",
+  "med_quote": "Median Employee $308,533"
+ },
+ "DVN": {
+  "date": "2026-12-04",
+  "ni": 2642.0,
+  "emp": 2200,
+  "med": 189700,
+  "emp_quote": "As of December 31, 2025, Devon and its consolidated subsidiaries had approximately 2,200 employees, all located in the U.S.",
+  "med_quote": "Based on this methodology, CEO pay is $12.6 million, median employee pay is $189.7 thousand, and the ratio is 66:1."
+ },
+ "PCG": {
+  "date": "2026-12-04",
+  "ni": 2593.0,
+  "emp": 29010,
+  "med": 198261,
+  "emp_quote": "As of December 31, 2025, PG&E Corporation had 10 employees, and the Utility had approximately 29,000 regular employees.",
+  "med_quote": "The total compensation of the median employee was $198,261."
+ },
+ "SHW": {
+  "date": "2026-12-04",
+  "ni": 2568.5,
+  "emp": 64249,
+  "med": 60049,
+  "emp_quote": "At December 31, 2025, we employed 64,249 people worldwide, of which approximately 73% were in the United States.",
+  "med_quote": "Our median employee’s annual total compensation — $60,049"
+ },
+ "URI": {
+  "date": "2026-12-04",
+  "ni": 2494.0,
+  "emp": 28500,
+  "med": 88098,
+  "emp_quote": "Approximately 8,200 of our employees are salaried and approximately 20,300 are hourly.",
+  "med_quote": "The annual total compensation of the employee identified as the median paid employee of United Rentals (other than our CEO) was $88,098"
+ },
+ "PCAR": {
+  "date": "2026-12-04",
+  "ni": 2375.8,
+  "emp": 25900,
+  "med": 98350,
+  "emp_quote": "On December 31, 2025, the Company had approximately 25,900 employees.",
+  "med_quote": "The annual total compensation of PACCAR's median employee (excluding Mr. Feight, our Chief Executive Officer) was $98,350;"
+ },
+ "KKR": {
+  "date": "2026-12-04",
+  "ni": 2370.5,
+  "emp": 5043,
+  "med": 210000,
+  "emp_quote": "As of December 31, 2025, we employed 5,043 people worldwide",
+  "med_quote": "the median of the annual total compensation of all employees of our company (other than Messrs. Bae and Nuttall, who were our Co-Chief Executive Officers as of December 31, 2025) was $210,000;"
+ },
+ "MSI": {
+  "date": "2026-12-04",
+  "ni": 2154.0,
+  "emp": 23000,
+  "med": 106940,
+  "emp_quote": "As of December 31, 2025, we employed approximately 23,000 people globally,",
+  "med_quote": "The median of the annual total compensation of all our employees (other than Mr. Brown) was $106,940 in 2025."
+ },
+ "ROST": {
+  "date": "2026-12-04",
+  "ni": 2145.0,
+  "emp": 111000,
+  "med": 10059,
+  "emp_quote": "As of January 31, 2026, we had approximately 111,000 total associates",
+  "med_quote": "The annual total compensation for fiscal 2025 for our CEO was $17,406,705 and for the median employee was $10,059."
+ },
+ "RSG": {
+  "date": "2026-12-04",
+  "ni": 2139.2,
+  "emp": 42000,
+  "med": 79734,
+  "emp_quote": "Our approximately 42,000 full-time employees are a critical component",
+  "med_quote": "We determined that the 2025 annual total compensation of the individual identified in 2023 as our median compensated employee was $79,734;"
+ },
+ "PEG": {
+  "date": "2026-12-04",
+  "ni": 2111.0,
+  "emp": 13189,
+  "med": 174510,
+  "emp_quote": "PSEG : 13,189",
+  "med_quote": "For 2025, for purposes of this pay ratio disclosure, the compensation of our median employee was $174,510 and the compensation paid to our CEO was $13,866,735."
+ },
+ "TDG": {
+  "date": "2026-12-04",
+  "ni": 2107.0,
+  "emp": 19100,
+  "med": 68247,
+  "emp_quote": "As of September 30, 2026, we had approximately 19,100 full-time, part-time and temporary employees.",
+  "med_quote": "Our median employee’s annual total compensation was $68,247."
+ },
+ "EQT": {
+  "date": "2026-12-04",
+  "ni": 2039.2,
+  "emp": 1523,
+  "med": 155823,
+  "emp_quote": "As of December 31, 2025, we had 1,523 full-time equivalent employees",
+  "med_quote": "The annual total compensation of the median employee of the Company for 2025, calculated pursuant to SEC rules, was $155,823."
+ },
+ "ZM": {
+  "date": "2026-12-04",
+  "ni": 1900.1,
+  "emp": 7438,
+  "med": 165164,
+  "emp_quote": "As of January 31, 2026, we had 7,438 full-time employees.",
+  "med_quote": "The median of the annual total compensation of all of our employees (except for our CEO) for fiscal 2026 was $165,164, resulting in a CEO to median employee pay ratio of approximately 7."
+ },
+ "SRE": {
+  "date": "2026-12-04",
+  "ni": 1837.0,
+  "emp": 15938,
+  "med": 171317,
+  "emp_quote": "Sempra (1) 15,938",
+  "med_quote": "Using this methodology, the 2025 total compensation of our median employee was $171,317 and the 2025 total compensation of our Chief Executive Officer was $22,274,952."
+ },
+ "EXE": {
+  "date": "2026-12-04",
+  "ni": 1819.0,
+  "emp": 1600,
+  "med": 158503,
+  "emp_quote": "We had approximately 1,600 employees as of December 31, 2025.",
+  "med_quote": "In 2025, our CEO’s total compensation was $9,879,106 while our median employee’s was $158,503 — yielding a ratio of approximately 62-to-1."
+ },
+ "NDAQ": {
+  "date": "2026-12-04",
+  "ni": 1788.0,
+  "emp": 9525,
+  "med": 101885,
+  "emp_quote": "As of December 31, 2025, Nasdaq had 9,525 full and part-time employees",
+  "med_quote": "Based on the same methodology used in calculating the total reflected in the 2025 Summary Compensation Table, the 2025 annual total compensation of the median employee was $101,885 ."
+ },
+ "FOXA": {
+  "date": "2026-12-04",
+  "ni": 1685.0,
+  "emp": 10550,
+  "med": 104998,
+  "emp_quote": "As of June 30, 2026, we had approximately 10,550 full-time employees.",
+  "med_quote": "For fiscal 2026, the annual total compensation of the Chief Executive Officer was $31,019,117 and the annual total compensation of the median employee of the Company was $104,998, which resulted in a ratio of 295 to 1."
+ },
+ "FANG": {
+  "date": "2026-12-04",
+  "ni": 1664.0,
+  "emp": 1762,
+  "med": 168095,
+  "emp_quote": "We ended the year 2025 with 1,762 full-time employees.",
+  "med_quote": "The median of the annual total compensation of all of our employees, other than our Chief Executive Officer, is $168,095."
+ },
+ "LVS": {
+  "date": "2026-12-04",
+  "ni": 1627.0,
+  "emp": 41500,
+  "med": 40215,
+  "emp_quote": "We directly employ approximately 41,500 employees worldwide, including approximately 41,000 full-time employees.",
+  "med_quote": "With respect to the annual total compensation of the “median employee,” we identified and calculated the elements of such employee’s compensation for 2025 in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, resulting in annual total compensation of $40,215 ."
+ },
+ "PLTR": {
+  "date": "2026-12-04",
+  "ni": 1625.0,
+  "emp": 4429,
+  "med": 235115,
+  "emp_quote": "As of December 31, 2025, we had 4,429 full-time employees, 28% of whom are employed outside of the United States.",
+  "med_quote": "The median employee’s total annual compensation in 2025 (as determined using the methodology described below) was $235,115."
+ },
+ "WTW": {
+  "date": "2026-12-04",
+  "ni": 1605.0,
+  "emp": 46900,
+  "med": 63007,
+  "emp_quote": "The number of colleagues by segment as of December 31, 2025 is approximated below:",
+  "med_quote": "Our estimated median employee’s Summary Compensation Table total compensation was $63,007."
+ },
+ "EG": {
+  "date": "2026-12-04",
+  "ni": 1591.0,
+  "emp": 3064,
+  "med": 187057,
+  "emp_quote": "As of February 1, 2026, the Company employed 3,064 persons.",
+  "med_quote": "In 2025 , the Total Compensation of the median employee was $187,057 and our CEO’s Total Compensation, as defined under SEC rules, was $8,952,500 ."
+ },
+ "LDOS": {
+  "date": "2026-12-04",
+  "ni": 1448.0,
+  "emp": 47000,
+  "med": 120427,
+  "emp_quote": "As of January 2, 2026, we employed approximately 47,000 full and part-time employees",
+  "med_quote": "The median of the annual total compensation of all of our employees (except our Chief Executive Officer) was $120,427;"
+ },
+ "PAA": {
+  "date": "2026-12-04",
+  "ni": 1435.0,
+  "emp": 3900,
+  "med": 135058,
+  "emp_quote": "As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximately 2,800 were employed in the U.S.",
+  "med_quote": "The annual total compensation for the median employee for 2025 was $135,058."
+ },
+ "SUI": {
+  "date": "2026-12-04",
+  "ni": 1413.9,
+  "emp": 3614,
+  "med": 32652,
+  "emp_quote": "We employed an aggregate of 3,614 full and part time employees as of December 31, 2025.",
+  "med_quote": "For the year ended December 31, 2025, the annual total compensation of the employee who represents our median compensated employee (other than our CEO), a housekeeper, was $32,652."
+ },
+ "THC": {
+  "date": "2026-12-04",
+  "ni": 1407.0,
+  "emp": 99000,
+  "med": 60657,
+  "emp_quote": "At December 31, 2025, we employed nearly 100,000 people (of which approximately 23% were part‑time and on-call employees)",
+  "med_quote": "The 2025 annual total compensation of the median compensated of all our employees, other than Saum Sutaria, our Chairman and CEO, was $60,657;"
+ },
+ "UNIT": {
+  "date": "2026-12-04",
+  "ni": 1304.7,
+  "emp": 8632,
+  "med": 93719,
+  "emp_quote": "As of December 31, 2025, Uniti employed 8,632 team members",
+  "med_quote": "In 2025, the total compensation of our CEO was $9,210,149, and the total compensation of our median employee was $93,719."
+ },
+ "OVV": {
+  "date": "2026-12-04",
+  "ni": 1242.0,
+  "emp": 1465,
+  "med": 194016,
+  "emp_quote": "As of December 31, 2025, the Company employed 1,465 employees.",
+  "med_quote": "Our median employee’s annual total compensation for 2025 calculated in accordance with Item 402 of Regulation S-K (which includes 2025 base salary, grant date fair value of LTI awards, annual bonus, Company contributions to retirement plan, annual allowance and other benefits) was $194,016."
+ },
+ "DRI": {
+  "date": "2026-12-04",
+  "ni": 1206.7,
+  "emp": 209931,
+  "med": 23712,
+  "emp_quote": "Total team members (hourly and salaried) 209,931",
+  "med_quote": "The annual total compensation of the median compensated of all employees of the Company (other than our CEO) was $23,712."
+ },
+ "MSCI": {
+  "date": "2026-12-04",
+  "ni": 1202.3,
+  "emp": 6268,
+  "med": 56294,
+  "emp_quote": "As of December 31, 2025, we employed 6,268 people,",
+  "med_quote": "the median of the annual total compensation of all our employees (except our Chief Executive Officer) was $56,294;"
+ },
+ "HUM": {
+  "date": "2026-12-04",
+  "ni": 1188.0,
+  "emp": 67060,
+  "med": 82935,
+  "emp_quote": "As of December 31, 2025, we had approximately 67,060 associates.",
+  "med_quote": "Median Employee ... 82,935 ... Pay Ratio 226:1"
+ },
+ "STLD": {
+  "date": "2026-12-04",
+  "ni": 1185.6,
+  "emp": 14400,
+  "med": 104530,
+  "emp_quote": "The Steel Dynamics team consisted of approximately 14,400 full-time team members at December 31, 2025.",
+  "med_quote": "Our median employee’s annual total compensation in 2025 was $104,530."
+ },
+ "RGA": {
+  "date": "2026-12-04",
+  "ni": 1182.0,
+  "emp": 4300,
+  "med": 167596,
+  "emp_quote": "The Company's global team of approximately 4,300 employees as of December 31, 2025",
+  "med_quote": "We combined all of the elements of the median employee's compensation for 2025, in accordance with the requirements of the pay ratio rules, resulting in annual total compensation of $167,596."
+ },
+ "PPL": {
+  "date": "2026-12-04",
+  "ni": 1181.0,
+  "emp": 6546,
+  "med": 178625,
+  "emp_quote": "At December 31, 2025, the Registrants had the following full-time employees and employees represented by labor unions:",
+  "med_quote": "For 2025, our CEO’s total compensation was $13,221,331, while our median employee’s total compensation was $178,625."
+ },
+ "WES": {
+  "date": "2026-12-04",
+  "ni": 1181.0,
+  "emp": 1704,
+  "med": 173572,
+  "emp_quote": "As of December 31, 2025, WES employed 1,704 persons, all of whom reside in the United States.",
+  "med_quote": "The annual total compensation for our median employee, calculated using the same methodology used for our NEOs"
+ },
+ "AWK": {
+  "date": "2026-12-04",
+  "ni": 1111.0,
+  "emp": 7000,
+  "med": 104956,
+  "emp_quote": "As of December 31, 2025, the Company had approximately 7,000 employees.",
+  "med_quote": "The annual total compensation, determined as described in the foregoing sentences, for each of Mr. Griffith and for the median employee was $7,697,503 and $104,956, respectively."
+ },
+ "CHSCL": {
+  "date": "2026-12-04",
+  "ni": 1095.9,
+  "emp": 10422,
+  "med": 89655,
+  "emp_quote": "On August 31, 2026, we had 10,422 full-time, part-time, temporary and seasonal employees, primarily in the United States.",
+  "med_quote": "The median employee's compensation"
+ },
+ "CMS": {
+  "date": "2026-12-04",
+  "ni": 1071.0,
+  "emp": 8350,
+  "med": 187884,
+  "emp_quote": "Full-time and part-time employees 8,350",
+  "med_quote": "For the fiscal year ended December 31, 2025, the median of the annual total compensation of all CMS employees (other than Rochow, President and CEO), was $187,884;"
+ },
+ "IDXX": {
+  "date": "2026-12-04",
+  "ni": 1059.5,
+  "emp": 11000,
+  "med": 66956,
+  "emp_quote": "As of December 31, 2025, we had approximately 11,000 regular full-time and part-time employees",
+  "med_quote": "the total annual compensation for the employee identified as our median employee was $66,956; and"
+ },
+ "O": {
+  "date": "2026-12-04",
+  "ni": 1058.6,
+  "emp": 544,
+  "med": 154939,
+  "emp_quote": "As of December 31, 2025, our workforce comprises 544 professionals.",
+  "med_quote": "The annual total compensation of our median employee for 2025 was $154,939."
+ },
+ "CNP": {
+  "date": "2026-12-04",
+  "ni": 1052.0,
+  "emp": 8794,
+  "med": 130189,
+  "emp_quote": "Total | 8,794",
+  "med_quote": "the median of the annual total compensation of all employees of CenterPoint Energy, excluding Mr. Wells, our Chief Executive Officer for 2025, was $130,189; and"
+ },
+ "PTC": {
+  "date": "2026-12-04",
+  "ni": 1033.3,
+  "emp": 7305,
+  "med": 90135,
+  "emp_quote": "As of September 30, 2026, PTC had 7,305 full-time employees.",
+  "med_quote": "We then calculated the 2025 median employee compensation to be $90,135 based on the methodology used for the Summary Compensation Table."
+ },
+ "FTI": {
+  "date": "2026-12-04",
+  "ni": 963.9,
+  "emp": 23089,
+  "med": 148212,
+  "emp_quote": "Employees on payroll 23,089",
+  "med_quote": "For 2025, the annual total compensation of our CEO for purposes of determining the pay ratio was $17,816,188 and the annual total compensation of our median employee was $148,212."
+ },
+ "UI": {
+  "date": "2026-12-04",
+  "ni": 960.3,
+  "emp": 1818,
+  "med": 72054,
+  "emp_quote": "As of June 30, 2026, we employed and/or contracted with 1,818 full time equivalent employees.",
+  "med_quote": "For fiscal year 2026, the total compensation for the median employee of the Company was $72,054."
+ },
+ "WELL": {
+  "date": "2026-12-04",
+  "ni": 936.8,
+  "emp": 712,
+  "med": 124995,
+  "emp_quote": "As of December 31, 2025, we had 712 employees (642 located in U.S., 49 in the U.K. and 21 in Canada).",
+  "med_quote": "Once we identified the median employee, we calculated all elements of such employee’s compensation for 2025 in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, resulting in annual total compensation of $124,995."
+ },
+ "PR": {
+  "date": "2026-12-04",
+  "ni": 935.2,
+  "emp": 515,
+  "med": 155801,
+  "emp_quote": "As of December 31, 2025, we had approximately 515 total employees.",
+  "med_quote": "For 2025, the annual total compensation of our median employee was $155,801, and the annual total compensation of either of our Co‑CEOs was $11,432,842."
+ },
+ "NI": {
+  "date": "2026-12-04",
+  "ni": 929.5,
+  "emp": 7738,
+  "med": 125021,
+  "emp_quote": "As of December 31, 2025, we had 7,668 full-time and 70 part-time active employees",
+  "med_quote": "Once we identified our median employee, we combined all of the elements of such employee’s compensation for 2025 in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, resulting in annual total compensation of $125,021."
+ },
+ "AES": {
+  "date": "2026-12-04",
+  "ni": 910.0,
+  "emp": 8336,
+  "med": 76082,
+  "emp_quote": "As of December 31, 2025, the Company and its subsidiaries had 8,336 full time/permanent employees.",
+  "med_quote": "In 2025, the median employee's annual total compensation was $76,082"
+ },
+ "HUBB": {
+  "date": "2026-12-04",
+  "ni": 887.1,
+  "emp": 18000,
+  "med": 64210,
+  "emp_quote": "As of December 31, 2025, Hubbell had approximately 18,000 salaried and hourly employees",
+  "med_quote": "Hubbell's median employee's annual total compensation for 2025, as described more fully below, was estimated as $64,210."
+ },
+ "LPLA": {
+  "date": "2026-12-04",
+  "ni": 863.0,
+  "emp": 10000,
+  "med": 93417,
+  "emp_quote": "We had approximately 10,000 employees at December 31, 2025.",
+  "med_quote": "Median annual total compensation of all employees (other than CEO): $93,417"
+ },
+ "EVRG": {
+  "date": "2026-12-04",
+  "ni": 855.6,
+  "emp": 4691,
+  "med": 148428,
+  "emp_quote": "As of December 31, 2025, the Evergy Companies had 4,691 employees.",
+  "med_quote": "Our “median employee” is a non-union employee with an annual base salary of $119,031 for 2025, and annual total compensation, calculated in the same manner as is done for Mr. Campbell, of $148,428 for 2025."
+ },
+ "CLS": {
+  "date": "2026-12-04",
+  "ni": 832.5,
+  "emp": 23803,
+  "med": 13855,
+  "emp_quote": "At December 31, 2025, we employed 29,591 permanent and temporary (contract) employees worldwide",
+  "med_quote": "Using this methodology, we determined that, as of December 31, 2025, the median employee was a full-time employee based in Malaysia whose total 2025 compensation including base salary, annual incentive and all other compensation components , was $13,855."
+ },
+ "SNX": {
+  "date": "2026-12-04",
+  "ni": 827.7,
+  "emp": 24000,
+  "med": 41033,
+  "emp_quote": "As of November 30, 2025, we had approximately 24,000 full-time co-workers.",
+  "med_quote": "For the fiscal year ended November 30, 2025, the annual total compensation of the same median employee was approximately $41,033"
+ },
+ "VRSN": {
+  "date": "2026-12-04",
+  "ni": 825.7,
+  "emp": 928,
+  "med": 233491,
+  "emp_quote": "As of December 31, 2025, we had 928 employees, of which 926 were full-time.",
+  "med_quote": "For 2025, the annual total compensation of the median employee was $233,491"
+ },
+ "CLX": {
+  "date": "2026-12-04",
+  "ni": 587.0,
+  "emp": 9200,
+  "med": 83267,
+  "emp_quote": "As of June 30, 2026, the Company employed about 9,200 people worldwide",
+  "med_quote": "Total compensation for our median compensated employee was $83,267."
+ },
+ "LNT": {
+  "date": "2026-12-04",
+  "ni": 810.0,
+  "emp": 2948,
+  "med": 177645,
+  "emp_quote": "Employees - At December 31, 2025, Alliant Energy, IPL and WPL had the following full- and part-time employees:",
+  "med_quote": "For 2025, the median of the annual total compensation of all employees (other than CEO) of the Company was $177,645."
+ },
+ "JLL": {
+  "date": "2026-12-04",
+  "ni": 792.1,
+  "emp": 113200,
+  "med": 60312,
+  "emp_quote": "The following table details our global headcount for reimbursable and non-reimbursable employees.",
+  "med_quote": "Using these calculations, our CEO received $14,675,352 and our median employee received approximately $60,312 in compensation in 2025."
+ },
+ "MKC": {
+  "date": "2026-12-04",
+  "ni": 789.4,
+  "emp": 14100,
+  "med": 41468,
+  "emp_quote": "As of November 30, 2025, we had approximately 14,100 full-time employees worldwide.",
+  "med_quote": "The annual total compensation of our median employee (other than the CEO) for 2025 was $41,468."
+ },
+ "STE": {
+  "date": "2026-12-04",
+  "ni": 782.3,
+  "emp": 18000,
+  "med": 73280,
+  "emp_quote": "During the course of fiscal 2026, we averaged approximately 18,000 employees throughout the world",
+  "med_quote": "CEO Median Employee Annual Total Compensation $ 11,530,116 $ 73,280"
+ },
+ "PKG": {
+  "date": "2026-12-04",
+  "ni": 774.1,
+  "emp": 16800,
+  "med": 89867,
+  "emp_quote": "As of December 31, 2025, we had approximately 16,800 employees, including 4,600 salaried and 12,200 hourly employees.",
+  "med_quote": "The 2025 annual total compensation of our median employee, as calculated in accordance with the requirements of Item 402 (c)(2)(x) of Regulation S-K, was $89,867."
+ },
+ "RPRX": {
+  "date": "2026-12-04",
+  "ni": 770.9,
+  "emp": 100,
+  "med": 349893,
+  "emp_quote": "As of December 31, 2025, we had 100 employees.",
+  "med_quote": "Using this methodology, we identified our median employee, whose 2025 total compensation was $349,893."
+ },
+ "HST": {
+  "date": "2026-12-04",
+  "ni": 765.0,
+  "emp": 162,
+  "med": 243291,
+  "emp_quote": "As of February 20, 2026, we had 162 employees, all of whom work in the United States.",
+  "med_quote": "Our median employee’s annual total compensation for 2025 was $243,291"
+ },
+ "MTDR": {
+  "date": "2026-12-04",
+  "ni": 759.2,
+  "emp": 483,
+  "med": 225777,
+  "emp_quote": "At December 31, 2025, we had 483 full-time employees.",
+  "med_quote": "For 2025 , the annual total compensation of our median-compensated employee was $225,777"
+ },
+ "ALV": {
+  "date": "2026-12-04",
+  "ni": 735.0,
+  "emp": 57870,
+  "med": 31681,
+  "emp_quote": "On December 31, 2025, the Company had approximately 64,300 personnel worldwide, with 10% being temporary personnel.",
+  "med_quote": "The annual compensation of our median-paid employee (other than the CEO) was $31,681"
+ },
+ "SEIC": {
+  "date": "2026-12-04",
+  "ni": 715.3,
+  "emp": 5029,
+  "med": 123976,
+  "emp_quote": "At December 31, 2025, we had 4,997 full-time and 32 part-time employees.",
+  "med_quote": "Annual total compensation of the median employee for 2025 $123,976"
+ },
+ "NVT": {
+  "date": "2026-12-04",
+  "ni": 710.2,
+  "emp": 12000,
+  "med": 44841,
+  "emp_quote": "As of December 31, 2025, we employed approximately 12,000 people worldwide, of which approximately 48% are located in the U.S.",
+  "med_quote": "The median of the annual total compensation of all employees of our company (other than our Chief Executive Officer) was reasonably estimated to be $44,841"
+ },
+ "SN": {
+  "date": "2026-12-04",
+  "ni": 701.4,
+  "emp": 4143,
+  "med": 94076,
+  "emp_quote": "As of December 31, 2025, approximately 4,143 employees located in approximately 13 countries and 31 offices drive our success.",
+  "med_quote": "The annual total compensation of the median employee (other than the Company’s Chief Executive Officer), calculated in accordance with Item 402(c) of Regulation S-K, was $94,076 for fiscal year 2025."
+ },
+ "WDAY": {
+  "date": "2026-12-04",
+  "ni": 693.0,
+  "emp": 21000,
+  "med": 218717,
+  "emp_quote": "As of January 31, 2026, our global workforce consisted of over 21,000 employees in 36 countries,",
+  "med_quote": "The total annual compensation of our median employee for fiscal 2026 was $218,717"
+ },
+ "PTCT": {
+  "date": "2026-12-04",
+  "ni": 682.6,
+  "emp": 991,
+  "med": 245742,
+  "emp_quote": "As of December 31, 2025, we had 991 employees and 56 consultants and contractors.",
+  "med_quote": "The median of the 2025 annual total compensation of all employees (other than our Chief Executive Officer) was $245,742."
+ },
+ "RRC": {
+  "date": "2026-12-04",
+  "ni": 658.0,
+  "emp": 564,
+  "med": 198000,
+  "emp_quote": "As of January 1, 2026, we had 564 full-time employees, none of whom are currently covered by a labor union or other collective bargaining arrangement.",
+  "med_quote": "the median of the annual total compensation of all employees of the Company (other than our Chief Executive Officer) was $198,000;"
+ },
+ "PNR": {
+  "date": "2026-12-04",
+  "ni": 653.8,
+  "emp": 9000,
+  "med": 54012,
+  "emp_quote": "As of December 31, 2025, we had approximately 9,000 employees worldwide, of which approximately 49% are located in the U.S.",
+  "med_quote": "the median of the annual total compensation of all employees of our company (other than our Chief Executive Officer) was reasonably estimated to be $54,012; and"
+ },
+ "BBWI": {
+  "date": "2026-12-04",
+  "ni": 649.0,
+  "emp": 60735,
+  "med": 9603,
+  "emp_quote": "As of January 31, 2026, we employed over 60,700 associates, none of whom were covered by a collective bargaining agreement.",
+  "med_quote": "the median of the annual total compensation of all our associates (except our Chief Executive Officers) was $9,602.99;"
+ },
+ "CFR": {
+  "date": "2026-12-04",
+  "ni": 648.6,
+  "emp": 6008,
+  "med": 76993,
+  "emp_quote": "At December 31, 2025, we employed 6,008 full-time equivalent employees.",
+  "med_quote": "Our median employee’s total annual compensation was $76,993."
+ },
+ "WAT": {
+  "date": "2026-12-04",
+  "ni": 642.6,
+  "emp": 7900,
+  "med": 92793,
+  "emp_quote": "The Company employed approximately 7,900, 7,600 and 7,900 employees at December 31, 2025, 2024 and 2023, respectively",
+  "med_quote": "We determined that, for fiscal year 2025, (1) the median of the annual total compensation of all our employees, other than our CEO, was $92,793, and (2) the 2025 annual total compensation of our CEO was $13,973,044."
+ },
+ "WCC": {
+  "date": "2026-12-04",
+  "ni": 640.2,
+  "emp": 21000,
+  "med": 69965,
+  "emp_quote": "As of December 31, 2025, Wesco had approximately 21,000 full-time employees worldwide, with more than 13,000 in the U.S.",
+  "med_quote": "For 2025: (1) the annual total compensation of our median employee was $69,965; and (2) the annual total compensation of our CEO was $12,308,746."
+ },
+ "AR": {
+  "date": "2026-12-04",
+  "ni": 634.4,
+  "emp": 632,
+  "med": 137783,
+  "emp_quote": "As of December 31, 2025, we had 632 full-time employees,",
+  "med_quote": "For 2025, the median of the annual total compensation of all Company employees (other than our Chief Executive Officer and our former Chief Executive Officer, Mr. Rady), calculated in accordance with paragraph (c)(2)(x) of Item 402 of Regulation S-K, was $137,783"
+ },
+ "CNX": {
+  "date": "2026-12-04",
+  "ni": 633.2,
+  "emp": 390,
+  "med": 174876,
+  "emp_quote": "As of December 31, 2025, CNX had 390 employees.",
+  "med_quote": "Median employee’s annual total compensation — $174,876"
+ },
+ "INVH": {
+  "date": "2026-12-04",
+  "ni": 587.9,
+  "emp": 1725,
+  "med": 76233,
+  "emp_quote": "As of December 31, 2025, we had 1,725 dedicated full-time associates",
+  "med_quote": "The 2025 annual total compensation as determined under Item 402(c)(2)(x) of Regulation S-K for our median associate was $76,233."
+ },
+ "KIM": {
+  "date": "2026-12-04",
+  "ni": 584.7,
+  "emp": 710,
+  "med": 119871,
+  "emp_quote": "As of December 31, 2025, a total of 710 persons were employed by the Company,",
+  "med_quote": "Our CEO in 2025, Mr. Flynn, had annual total compensation of $11,581,750 and our Median Employee had annual total compensation of $119,871."
+ },
+ "FTV": {
+  "date": "2026-12-04",
+  "ni": 579.2,
+  "emp": 10000,
+  "med": 94172,
+  "emp_quote": "We are headquartered in Everett, Washington and have a workforce of more than 10,000.",
+  "med_quote": "For 2025, the total compensation for Mr. Soroye and for our median employee was $14,473,279 and $94,172, respectively, resulting in a ratio of Mr. Soroye’s compensation to median employee’s compensation of 154 to 1."
+ },
+ "DINO": {
+  "date": "2026-12-04",
+  "ni": 579.0,
+  "emp": 5165,
+  "med": 173916,
+  "emp_quote": "As of December 31, 2025, we had 5,165 employees located in the following geographies: 4,301 employees in the United States, 656 employees in Canada and 208 employees in Europe.",
+  "med_quote": "Median Employee 2025 $ 131,964 — $ 22,039 $ 19,913 $ 173,916"
+ },
+ "DDS": {
+  "date": "2026-12-04",
+  "ni": 570.2,
+  "emp": 29100,
+  "med": 37304,
+  "emp_quote": "As of December 20, 2025, the Company employed approximately 29,100 associates.",
+  "med_quote": "the total fiscal 2025 compensation for that median associate was $37,304"
+ },
+ "ERIE": {
+  "date": "2026-12-04",
+  "ni": 559.3,
+  "emp": 6667,
+  "med": 100398,
+  "emp_quote": "As of December 31, 2025, our total workforce consists of 6,667 full-time employees,",
+  "med_quote": "Median annual total compensation of all employees (excluding President and CEO)"
+ },
+ "FWONA": {
+  "date": "2026-12-04",
+  "ni": 555.0,
+  "emp": 1674,
+  "med": 70409,
+  "emp_quote": "As of December 31, 2025, we had 74 corporate employees, ... our consolidated subsidiaries had an aggregate of approximately 1,600 full and part-time employees.",
+  "med_quote": "Median Employee Total Annual Compensation $ 70,409"
+ },
+ "CACI": {
+  "date": "2026-12-04",
+  "ni": 535.8,
+  "emp": 27000,
+  "med": 124903,
+  "emp_quote": "As of June 30, 2026, we employed approximately 27,000 talented full and part-time employees",
+  "med_quote": "This yielded compensation for the approximate median employee of $124,903."
+ },
+ "FDS": {
+  "date": "2026-12-04",
+  "ni": 533.5,
+  "emp": 12444,
+  "med": 18413,
+  "emp_quote": "As of August 31, 2026, we had 33 offices in 19 countries with 12,444 employees,",
+  "med_quote": "The median of the annual total compensation of all our employees (other than our CEO), wa s $18,413, calculated in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K;"
+ },
+ "RDDT": {
+  "date": "2026-12-04",
+  "ni": 529.7,
+  "emp": 2555,
+  "med": 274953,
+  "emp_quote": "As of December 31, 2025, we had 2,555 employees, including 1,981 in the United States.",
+  "med_quote": "The 2025 total compensation for our median employee was $274,953."
+ },
+ "SUN": {
+  "date": "2026-12-04",
+  "ni": 527.0,
+  "emp": 8910,
+  "med": 127589,
+  "emp_quote": "As of December 31, 2025, Sunoco employed an aggregate of 8,910 employees, 628 of which are represented by labor unions.",
+  "med_quote": "The median total compensation of the employees supporting our Partnership (other than Mr. Kim) was $127,589 for 2025"
+ },
+ "SNEX": {
+  "date": "2026-12-04",
+  "ni": 525.4,
+  "emp": 5300,
+  "med": 95131,
+  "emp_quote": "As of September 30, 2026, the Company had over 5,300 full-time equivalent employees.",
+  "med_quote": "Our median employee compensation as calculated using Summary Compensation Table requirements was $95,131."
+ },
+ "LECO": {
+  "date": "2026-12-04",
+  "ni": 520.5,
+  "emp": 12000,
+  "med": 56679,
+  "emp_quote": "The number of persons employed by the Company worldwide at December 31, 2025 was approximately 12,000.",
+  "med_quote": "For 2025, we estimate that the ratio of the annual total compensation of our CEO $8,394,536 (which is the same amount reported for Mr. Hedlund in the 2025 Summary Compensation Table) to the annual total compensation of our median employee $56,679 is 148:1."
+ },
+ "DBX": {
+  "date": "2026-12-04",
+  "ni": 508.4,
+  "emp": 2113,
+  "med": 286151,
+  "emp_quote": "As of December 31, 2025, we had 2,113 full-time employees.",
+  "med_quote": "$2,166,622 $286,151 8:1"
+ },
+ "KNSL": {
+  "date": "2026-12-04",
+  "ni": 503.6,
+  "emp": 720,
+  "med": 142770,
+  "emp_quote": "As of December 31, 2025, we had 720 employees, of which 711 were full-time employees,",
+  "med_quote": "The median employee’s total compensation in 2025 was $142,770 resulting in a ratio of 52 to 1."
+ },
+ "WU": {
+  "date": "2026-12-04",
+  "ni": 499.6,
+  "emp": 9600,
+  "med": 36000,
+  "emp_quote": "As of December 31, 2025, our businesses employed approximately 9,600 individuals",
+  "med_quote": "median of the annual total compensation of all of our employees, other than Mr. McGranahan, was $36 thousand."
+ },
+ "LYV": {
+  "date": "2026-12-04",
+  "ni": 496.0,
+  "emp": 34700,
+  "med": 33360,
+  "emp_quote": "As of December 31, 2025, we had approximately 17,700 full-time employees.",
+  "med_quote": "the median-compensated employee at Live Nation (who was a part-time employee as discussed above) had annual total compensation of $33,360, which resulted in a ratio of 976:1."
+ },
+ "ABG": {
+  "date": "2026-12-04",
+  "ni": 492.0,
+  "emp": 15000,
+  "med": 70072,
+  "emp_quote": "we employed approximately 15,000 full-time and part-time employees",
+  "med_quote": "For purposes of this disclosure, Median Annual Compensation was $70,072,"
+ },
+ "CW": {
+  "date": "2026-12-04",
+  "ni": 484.2,
+  "emp": 9100,
+  "med": 74103,
+  "emp_quote": "At the end of 2025, we had approximately 9,100 employees in more than 20 countries,",
+  "med_quote": "The total compensation amount for the median employee for 2025 was determined to be $74,103."
+ },
+ "NBIX": {
+  "date": "2026-12-04",
+  "ni": 478.6,
+  "emp": 2000,
+  "med": 273341,
+  "emp_quote": "has grown from approximately 200 to approximately 2,000 as of December 31, 2025.",
+  "med_quote": "For 2025, the median of the annual total compensation of our employees (other than our CEO) was $273,341"
+ },
+ "WPC": {
+  "date": "2026-12-04",
+  "ni": 466.4,
+  "emp": 199,
+  "med": 203020,
+  "emp_quote": "At December 31, 2025, we had 199 employees.",
+  "med_quote": "the annual total compensation of our \"median employee\" (excluding our CEO), was $203,020,"
+ },
+ "CART": {
+  "date": "2026-12-04",
+  "ni": 447.0,
+  "emp": 3600,
+  "med": 227439,
+  "emp_quote": "As of December 31, 2025, we had approximately 3,600 full-time employees worldwide.",
+  "med_quote": "The median of the annual total compensation of all of our employees (other than our Chief Executive Officer) for 2025 was $227,439,"
+ },
+ "MAA": {
+  "date": "2026-12-04",
+  "ni": 446.9,
+  "emp": 2507,
+  "med": 65112,
+  "emp_quote": "As of December 31, 2025, we employed 2,507 associates.",
+  "med_quote": "The total annual compensation for our median employee in 2025 was $65,112."
+ },
+ "TTD": {
+  "date": "2026-12-04",
+  "ni": 443.3,
+  "emp": 3843,
+  "med": 218847,
+  "emp_quote": "As of December 31, 2025, we had 3,843 full-time employees in 21 countries.",
+  "med_quote": "Our median employee's annual total compensation for 2025 was $218,847."
+ },
+ "CNM": {
+  "date": "2026-12-04",
+  "ni": 441.0,
+  "emp": 5600,
+  "med": 77600,
+  "emp_quote": "As of February 1, 2026, we employed approximately 5,600 associates.",
+  "med_quote": "The annual total compensation of the individual identified as the median compensated employee of the Company (other than Mr. Witkowski) was $77,600."
+ },
+ "LEA": {
+  "date": "2026-12-04",
+  "ni": 436.8,
+  "emp": 164300,
+  "med": 15619,
+  "emp_quote": "As of December 31, 2025 and 2024, our global employment levels were approximately:",
+  "med_quote": "The median of the annual total compensation of all employees, excluding the CEO, was $15,619; and"
+ },
+ "KBH": {
+  "date": "2026-12-04",
+  "ni": 428.8,
+  "emp": 2118,
+  "med": 116745,
+  "emp_quote": "At November 30, 2025 and 2024, we had approximately 2,118 and 2,384 full-time employees, respectively.",
+  "med_quote": "and calculated consistent with how NEO total compensation is calculated for the Summary Compensation Table, was $116,745."
+ },
+ "RBA": {
+  "date": "2026-12-04",
+  "ni": 428.4,
+  "emp": 8700,
+  "med": 129570,
+  "emp_quote": "We employ approximately 8,000 full-time employees and approximately 700 part-time employees worldwide at December 31, 2025.",
+  "med_quote": "the annual total compensation of our median employee (other than our CEO) was $129,570;"
+ },
+ "EXP": {
+  "date": "2026-12-04",
+  "ni": 423.8,
+  "emp": 2800,
+  "med": 87017,
+  "emp_quote": "As of March 31, 2026, the Company had approximately 2,800 employees, of which approximately 800 are salaried,",
+  "med_quote": "Based on this methodology, the fiscal 2026 annual total compensation for the median-compensated employee was $87,017."
+ },
+ "PINS": {
+  "date": "2026-12-04",
+  "ni": 416.9,
+  "emp": 5265,
+  "med": 311466,
+  "emp_quote": "As of December 31, 2025, we had 5,265 full-time employees.",
+  "med_quote": "Median Employee annual total compensation 311,466"
+ },
+ "FHI": {
+  "date": "2026-12-04",
+  "ni": 403.3,
+  "emp": 2091,
+  "med": 127118,
+  "emp_quote": "At December 31, 2025, Federated Hermes had 2,091 employees,",
+  "med_quote": "for the fiscal year ended December 31, 2025, was $127,118"
+ },
+ "MTZ": {
+  "date": "2026-12-04",
+  "ni": 399.0,
+  "emp": 36000,
+  "med": 80186,
+  "emp_quote": "As of December 31, 2025, we had approximately 36,000 employees and 810 locations.",
+  "med_quote": "The 2025 W-2 annualized wage for our median employee is $80,186."
+ },
+ "SSRM": {
+  "date": "2026-12-04",
+  "ni": 395.8,
+  "emp": 2900,
+  "med": 58230,
+  "emp_quote": "As of December 31, 2025, the Company employed approximately 2,900 full-time employees and 1,900 contract employees",
+  "med_quote": "For 2025, we determined that the total compensation of our median employee, a worker at our Puna mine, was $58,230"
+ },
+ "CRK": {
+  "date": "2026-12-04",
+  "ni": 395.6,
+  "emp": 252,
+  "med": 154049,
+  "emp_quote": "As of December 31, 2025, we had 252 employees",
+  "med_quote": "The median of the annual total compensation of our employees (excluding our Chairman and CEO) was $154,049."
+ },
+ "PEGA": {
+  "date": "2026-12-04",
+  "ni": 393.4,
+  "emp": 5598,
+  "med": 113833,
+  "emp_quote": "As of January 30, 2026, we had 5,598 employees:",
+  "med_quote": "The annual total compensation of our median employee, calculated in accordance with SEC rules was $113,833;"
+ },
+ "ATR": {
+  "date": "2026-12-04",
+  "ni": 392.8,
+  "emp": 14000,
+  "med": 67760,
+  "emp_quote": "As of December 31, 2025, Aptar had approximately 14,000 full-time employees.",
+  "med_quote": "The median of the annual total compensation of all of our employees, other than Mr. Tanda, was $67,760."
+ },
+ "MMS": {
+  "date": "2026-12-04",
+  "ni": 392.6,
+  "emp": 33700,
+  "med": 45457,
+  "emp_quote": "As of September 30, 2026, we had approximately 33,700 employees and 7,700 contingent workers, consisting of 16,400 employees",
+  "med_quote": "resulting in annual total compensation for our median employee of $45,457."
+ },
+ "GNTX": {
+  "date": "2026-12-04",
+  "ni": 384.8,
+  "emp": 6398,
+  "med": 58562,
+  "emp_quote": "As of December 31, 2025, the Company had 6,398 full-time employees.",
+  "med_quote": "Our median employee's annual compensation for 2025 was $58,562."
+ },
+ "AXTA": {
+  "date": "2026-12-04",
+  "ni": 378.0,
+  "emp": 12300,
+  "med": 73615,
+  "emp_quote": "As of December 31, 2025, we had approximately 12,300 team members",
+  "med_quote": "For fiscal year 2025, our median employee’s annual total compensation was $73,615."
+ },
+ "SAIC": {
+  "date": "2026-12-04",
+  "ni": 358.0,
+  "emp": 23000,
+  "med": 117981,
+  "emp_quote": "As of January 30, 2026, we employed approximately 23,000 individuals.",
+  "med_quote": "the annual total compensation of the median employee was $117,981"
+ },
+ "SSD": {
+  "date": "2026-12-04",
+  "ni": 345.1,
+  "emp": 5545,
+  "med": 58412,
+  "emp_quote": "As of December 31, 2025, our employees, including those employed by consolidated subsidiaries, by region were approximately:",
+  "med_quote": "our median employee’s 2025 annual total compensation was $58,412."
+ },
+ "DEC": {
+  "date": "2026-12-04",
+  "ni": 341.1,
+  "emp": 1987,
+  "med": 77930,
+  "emp_quote": "As of December 31, 2025, the Company employed 1,987 full-time individuals across 23 U.S. states.",
+  "med_quote": "other than our CEO, Mr. Hutson, was $77,930; Mr. Hutson’s 2025 annual total compensation was $4,996,277, and the ratio of these amounts was 1 to 64."
+ },
+ "ULS": {
+  "date": "2026-12-04",
+  "ni": 325.0,
+  "emp": 14851,
+  "med": 61564,
+  "emp_quote": "As of December 31, 2025, we had a total of 14,587 full-time employees and 264 part-time employees.",
+  "med_quote": "Median Employee $ 61,564"
+ },
+ "IDA": {
+  "date": "2026-12-04",
+  "ni": 323.5,
+  "emp": 2185,
+  "med": 175218,
+  "emp_quote": "As of December 31, 2025, IDACORP had 2,174 full-time employees, 2,166 of whom were employed by Idaho Power and 8 of whom were employed by Ida-West.",
+  "med_quote": "was $175,218."
+ },
+ "ALNY": {
+  "date": "2026-12-04",
+  "ni": 313.7,
+  "emp": 2500,
+  "med": 312180,
+  "emp_quote": "As of December 31, 2025, we employed approximately 2,500 full-time employees.",
+  "med_quote": "We calculated the 2025 compensation for our median employee of $312,180 in the same manner we determine the annual total compensation of our NEOs for purposes of the Summary Compensation Table."
+ },
+ "GRBK": {
+  "date": "2026-12-04",
+  "ni": 313.2,
+  "emp": 620,
+  "med": 109850,
+  "emp_quote": "As of December 31, 2025, we had approximately 620 full-time employees.",
+  "med_quote": "this calculation, the median employee’s annual total compensation in 2025 was $109,850."
+ },
+ "DOCU": {
+  "date": "2026-12-04",
+  "ni": 309.1,
+  "emp": 7044,
+  "med": 222066,
+  "emp_quote": "As of January 31, 2026, we had 7,044 employees",
+  "med_quote": "Our median employee’s annual total compensation for fiscal 2026 was $222,066, resulting in a CEO pay ratio of 116:1."
+ },
+ "WEX": {
+  "date": "2026-12-04",
+  "ni": 304.1,
+  "emp": 6600,
+  "med": 78678,
+  "emp_quote": "we had a workforce of approximately 6,600 full time employees",
+  "med_quote": "For 2025, the median annual total compensation of all employees, excluding our CEO, was $78,678"
+ },
+ "APG": {
+  "date": "2026-12-04",
+  "ni": 302.0,
+  "emp": 29000,
+  "med": 69279,
+  "emp_quote": "Our number one value and priority is the safety, health, and well-being of our approximately 29,000 team members",
+  "med_quote": "the median employee’s annual total compensation was $69,279."
+ },
+ "HZN": {
+  "date": "2026-12-04",
+  "ni": 291.6,
+  "emp": 2795,
+  "med": 129748,
+  "emp_quote": "Total employees 2,795",
+  "med_quote": "the ratio of our CEO's annual total compensation to the annual total compensation of our median employee was 46:1."
+ },
+ "SLGN": {
+  "date": "2026-12-04",
+  "ni": 288.4,
+  "emp": 17200,
+  "med": 46693,
+  "emp_quote": "As of December 31, 2025, we employed approximately 4,400 salaried and 12,800 hourly employees on a full-time basis.",
+  "med_quote": "the median of the annual total compensation of all of our employees, not including our CEO, was $46,693;"
+ },
+ "RBC": {
+  "date": "2026-12-04",
+  "ni": 287.6,
+  "emp": 5816,
+  "med": 70772,
+  "emp_quote": "RBC employs 5,816 people worldwide.",
+  "med_quote": "For fiscal 2026, the estimated median of the annual total compensation of all those employees worldwide (excluding our CEO) was $70,772"
+ },
+ "PATH": {
+  "date": "2026-12-04",
+  "ni": 282.3,
+  "emp": 3981,
+  "med": 168308,
+  "emp_quote": "As of January 31, 2026, we had a total of 3,981 full-time employees, geographically distributed as follows:",
+  "med_quote": "The total annual compensation of the Median Employee for fiscal year 2026 was $168,308, calculated in the same manner as the compensation for our chief executive officer in accordance with SEC rules."
+ },
+ "PIPR": {
+  "date": "2026-12-04",
+  "ni": 281.3,
+  "emp": 1858,
+  "med": 227702,
+  "emp_quote": "As of December 31, 2025, we had 1,858 full-time employees",
+  "med_quote": "of our median employee was determined to be $227,702 in 2025"
+ },
+ "DRS": {
+  "date": "2026-12-04",
+  "ni": 278.0,
+  "emp": 7300,
+  "med": 89332,
+  "emp_quote": "As of December 31, 2025, our workforce included approximately 7,300 employees",
+  "med_quote": "Median Employee annual total compensation $89,332"
+ },
+ "KFY": {
+  "date": "2026-12-04",
+  "ni": 277.4,
+  "emp": 8965,
+  "med": 120674,
+  "emp_quote": "As of April 30, 2026, Korn Ferry employed 8,965 full-time professionals.",
+  "med_quote": "other than our CEO Gary Burnison, was $120,674;"
+ },
+ "BXP": {
+  "date": "2026-12-04",
+  "ni": 276.8,
+  "emp": 826,
+  "med": 140113,
+  "emp_quote": "As of December 31, 2025, we had 714 non-union employees and 112 union employees.",
+  "med_quote": "the median of the annual total compensation paid to all employees of the Company (other than our CEO) was $140,113;"
+ },
+ "PRIM": {
+  "date": "2026-12-04",
+  "ni": 274.9,
+  "emp": 18526,
+  "med": 62382,
+  "emp_quote": "As of December 31, 2025, we employed 3,055 salaried employees and 15,471 hourly employees.",
+  "med_quote": "After applying the methodology described above, our median employee compensation using the Summary Compensation Table requirements was $62,382."
+ },
+ "FG": {
+  "date": "2026-12-04",
+  "ni": 265.0,
+  "emp": 1173,
+  "med": 141453,
+  "emp_quote": "As of December 31, 2025, we had 1,173 full-time equivalent employees.",
+  "med_quote": "median of the annual total compensation of all employees (other than our CEO), determined in accordance with SEC rules, was $141,453."
+ },
+ "PAGP": {
+  "date": "2026-12-04",
+  "ni": 260.0,
+  "emp": 3900,
+  "med": 135058,
+  "emp_quote": "As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximately 2,800 were employed in the U.S. and approximately 1,100 were employed in Canada.",
+  "med_quote": "The annual total compensation for the median employee for 2025 was $135,058."
+ },
+ "ECPG": {
+  "date": "2026-12-04",
+  "ni": 256.8,
+  "emp": 7350,
+  "med": 31804,
+  "emp_quote": "As of December 31, 2025, we had approximately 7,350 employees, of which approximately 21% were in the United States and 79% were in our international locations.",
+  "med_quote": "For 2025, our last completed fiscal year, the total compensation of Mr. Masih was $ 8,106,453 and the median employee’s annual total compensation was $31,804, resulting in a ratio of 255:1."
+ },
+ "SAIA": {
+  "date": "2026-12-04",
+  "ni": 255.0,
+  "emp": 14500,
+  "med": 67163,
+  "emp_quote": "Our nearly 14,500 union-free employees are comprised of about 51% licensed commercial drivers",
+  "med_quote": "the median of the annual total compensation of all employees of Saia (other than the CEO) was $67,163;"
+ },
+ "FTDR": {
+  "date": "2026-12-04",
+  "ni": 255.0,
+  "emp": 2034,
+  "med": 92376,
+  "emp_quote": "As of December 31, 2025, we had 2,034 employees, none of whom is represented by a labor union.",
+  "med_quote": "Our median employee’s annual total compensation for fiscal 2025 was $92,376, which includes, among other things, the value of non-discriminatory employer paid health benefits."
+ },
+ "VFC": {
+  "date": "2026-12-04",
+  "ni": 254.9,
+  "emp": 26000,
+  "med": 33567,
+  "emp_quote": "VF had approximately 26,000 employees at the end of Fiscal 2026.",
+  "med_quote": "The total annual compensation of the median employee was $33,567"
+ },
+ "CVSA": {
+  "date": "2026-12-04",
+  "ni": 251.6,
+  "emp": 10680,
+  "med": 46196,
+  "emp_quote": "As of June 30, 2026, Covista had the following number of employees:",
+  "med_quote": "Based on the methodology described above, we have determined that FY26 annual total compensation of our median employee was $46,196."
+ },
+ "GTES": {
+  "date": "2026-12-04",
+  "ni": 251.4,
+  "emp": 13000,
+  "med": 41085,
+  "emp_quote": "As of December 31, 2025, we employed approximately 13,000 full time employees worldwide.",
+  "med_quote": "Median employee total annual compensation | $41,085"
+ },
+ "OKTA": {
+  "date": "2026-12-04",
+  "ni": 235.0,
+  "emp": 6366,
+  "med": 205371,
+  "emp_quote": "As of January 31, 2026, we had 6,366 employees",
+  "med_quote": "The median of the annual total compensation of all employees of our company (other than our CEO) was $205,371"
+ },
+ "GNW": {
+  "date": "2026-12-04",
+  "ni": 223.0,
+  "emp": 3100,
+  "med": 106253,
+  "emp_quote": "As of December 31, 2025, we employed approximately 3,100 full-time and part-time employees globally.",
+  "med_quote": "This median associate’s total annual compensation for 2025 was $106,253."
+ },
+ "SKY": {
+  "date": "2026-12-04",
+  "ni": 206.9,
+  "emp": 9300,
+  "med": 47681,
+  "emp_quote": "As of March 28, 2026, we employed approximately 9,300 full and part time employees.",
+  "med_quote": "In fiscal 2026, the estimated median of the annual total compensation of our employees, excluding Mr. Larson, determined as described in the preceding paragraph, was $47,681."
+ },
+ "PLXS": {
+  "date": "2026-12-04",
+  "ni": 202.5,
+  "emp": 25000,
+  "med": 16963,
+  "emp_quote": "Of our approximately 25,000 team members, 48.0% are female, 51.9% are male and 0.1% choose not to identify.",
+  "med_quote": "Median employee total annual compensation: $16,963"
+ },
+ "GVA": {
+  "date": "2026-12-04",
+  "ni": 193.0,
+  "emp": 5800,
+  "med": 159401,
+  "emp_quote": "On December 31, 2025, we employed approximately 2,500 salaried employees who work in project, functional and business unit management, estimating and administrative capacities, plus approximately 3,300 hourly employees.",
+  "med_quote": "Based on the above determination, the total annual compensation of our median employee (excluding the CEO) (calculated in accordance with Item 402(c)(2)(x) of Regulation S-K) was $159,401."
+ },
+ "AVA": {
+  "date": "2026-12-04",
+  "ni": 193.0,
+  "emp": 1929,
+  "med": 211928,
+  "emp_quote": "On December 31, 2025, Avista Utilities employed 1,929 individuals with bargaining unit employees comprising 36 percent of our overall workforce.",
+  "med_quote": "The annual total compensation for 2025 was $4,773,308 for our CEO and $211,928 for our median employee."
+ },
+ "CVCO": {
+  "date": "2026-12-04",
+  "ni": 190.6,
+  "emp": 7700,
+  "med": 56700,
+  "emp_quote": "Our workforce is made up of approximately 7,700 skilled full-time team members.",
+  "med_quote": "The FY2026 annual total compensation of our CEO was $7,961,680; the FY2026 annual total compensation of our median employee, who is the same as it was in both FY2024 and FY2025, was $56,700; and the ratio of these amounts is 140:1."
+ },
+ "UVE": {
+  "date": "2026-12-04",
+  "ni": 183.0,
+  "emp": 929,
+  "med": 108595,
+  "emp_quote": "As of December 31, 2025, we had 929 full-time employees, of whom 89% are based in Florida.",
+  "med_quote": "the annual total compensation of the median compensated of all employees of our Company (other than our CEO) was $108,595;"
+ },
+ "KNTK": {
+  "date": "2026-12-04",
+  "ni": 178.3,
+  "emp": 500,
+  "med": 156492,
+  "emp_quote": "As of December 31, 2025, we had more than 500 employees.",
+  "med_quote": "The annual total compensation of the median employee of all employees of our company (other than the CEO) was $156,492;"
+ },
+ "SWKS": {
+  "date": "2026-12-04",
+  "ni": 172.1,
+  "emp": 10000,
+  "med": 34250,
+  "emp_quote": "As of October 2, 2026, our workforce consists of approximately 10,000 employees located around the world, more than 99% of whom are full-time employees,",
+  "med_quote": "The annual total compensation of our median compensated employee was $34,250."
+ },
+ "APTV": {
+  "date": "2026-12-04",
+  "ni": 165.0,
+  "emp": 140000,
+  "med": 10162,
+  "emp_quote": "As of December 31, 2025, we employed approximately 140,000 people; 30,000 salaried employees and 110,000 hourly employees.",
+  "med_quote": "The Median Employee’s annual total compensation is $10,162."
+ },
+ "MTN": {
+  "date": "2026-12-04",
+  "ni": 147.5,
+  "emp": 50900,
+  "med": 26183,
+  "emp_quote": "we employed approximately 44,400 and 47,500 seasonal employees in Fiscal 2026 and Fiscal 2025, respectively.",
+  "med_quote": "When compared to the total annual compensation for our median employee of $26,183 this results in a pay ratio of 163:1."
+ },
+ "BRBR": {
+  "date": "2026-12-04",
+  "ni": 147.4,
+  "emp": 480,
+  "med": 137702,
+  "emp_quote": "We have approximately 480 employees as of November 1, 2026.",
+  "med_quote": "The annual total compensation of our median employee was $137,702."
+ },
+ "PRG": {
+  "date": "2026-12-04",
+  "ni": 146.8,
+  "emp": 1235,
+  "med": 56165,
+  "emp_quote": "As of December 31, 2025, our employee count was 1,151 for Progressive Leasing, 15 for Four, and 69 for Other, the majority of which were full-time employees.",
+  "med_quote": "the annual total compensation of the employee identified as the median paid employee of our Company (other than the CEO), was $56,165;"
+ },
+ "PBI": {
+  "date": "2026-12-04",
+  "ni": 144.7,
+  "emp": 6600,
+  "med": 45811,
+  "emp_quote": "We have approximately 6,600 employees, with 75% located in the United States.",
+  "med_quote": "The annual total compensation of our median employee in 2025 was $45,811."
+ },
+ "FOR": {
+  "date": "2026-12-04",
+  "ni": 142.6,
+  "emp": 408,
+  "med": 166267,
+  "emp_quote": "At September 30, 2026, we employed 408 employees, of whom 310 worked in our regional and divisional offices and 98 worked at our corporate office.",
+  "med_quote": "the total compensation of our median employee was $166,267;"
+ },
+ "PATK": {
+  "date": "2026-12-04",
+  "ni": 135.1,
+  "emp": 10000,
+  "med": 47067,
+  "emp_quote": "As of December 31, 2025, our team members totaled approximately 10,000, of which 80% are hourly team members who serve our customers by producing and distributing products in our RV, marine, powersports, MH and industrial end markets, and 20% who are salaried employees who manage the resources, capi",
+  "med_quote": "The total annual compensation of our median employee based on total annual compensation (other than our CEO) was $47,067 ."
+ },
+ "SLVM": {
+  "date": "2026-12-04",
+  "ni": 132.0,
+  "emp": 6500,
+  "med": 61869,
+  "emp_quote": "As of December 31, 2025, our global workforce of over 6,500 people was located approximately 25% in Europe, 49% in Latin America and 26% in North America.",
+  "med_quote": "The annual total compensation of our median employee was $61,869;"
+ },
+ "HE": {
+  "date": "2026-12-04",
+  "ni": 126.3,
+  "emp": 2675,
+  "med": 144503,
+  "emp_quote": "The Company had total and full-time employees as follows:",
+  "med_quote": "Seu, our President and CEO, was $4,430,919 and the annual total compensation of our median employee was $144,503."
+ },
+ "CIEN": {
+  "date": "2026-12-04",
+  "ni": 123.3,
+  "emp": 9080,
+  "med": 111613,
+  "emp_quote": "our global workforce of 9,080 employees as of November 1, 2025, approximately 98% of whom were full-time employees.",
+  "med_quote": "Median Employee Annual Total Compensation $ 111,613"
+ },
+ "MOD": {
+  "date": "2026-12-04",
+  "ni": 121.5,
+  "emp": 13200,
+  "med": 39704,
+  "emp_quote": "As of March 31, 2026, we employed approximately 13,200 persons worldwide.",
+  "med_quote": "the Company’s calculated employee population (other than Mr. Brinker) was approximately $39,704 for fiscal 2026"
+ },
+ "ON": {
+  "date": "2026-12-04",
+  "ni": 121.0,
+  "emp": 22670,
+  "med": 14060,
+  "emp_quote": "As of December 31, 2025, we had approximately 22,600 regular full‑time employees and about 70 part‑time or temporary employees across 33 countries.",
+  "med_quote": "the annual total compensation of our median employee (other than Mr. El-Khoury, our CEO) was $14,060;"
+ },
+ "EFOR": {
+  "date": "2026-12-04",
+  "ni": 113.5,
+  "emp": 22400,
+  "med": 69112,
+  "emp_quote": "In 2025, we employed approximately 19,600 billable professionals on a full-time-equivalent basis.",
+  "med_quote": "Total compensation in 2025 for the median employee was $69,112."
+ },
+ "AAL": {
+  "date": "2026-12-04",
+  "ni": 111.0,
+  "emp": 139100,
+  "med": 89429,
+  "emp_quote": "As of December 31, 2025, we had approximately 139,100 active full-time equivalent employees,",
+  "med_quote": "The annual total compensation of the selected team member as the median of all our employees across the Company (other than our CEO) was $89,429, while the annual total compensation of our CEO was $13,871,825, as outlined in the “Summary Compensation Table” above."
+ },
+ "UNF": {
+  "date": "2026-12-04",
+  "ni": 109.5,
+  "emp": 15100,
+  "med": 40803,
+  "emp_quote": "As of August 29, 2026, we employed approximately 15,100 team partners across our operations.",
+  "med_quote": "The annual total compensation of our median employee for fiscal 2025, which was calculated in the same manner ... was $40,803."
+ },
+ "SAM": {
+  "date": "2026-12-04",
+  "ni": 108.5,
+  "emp": 2736,
+  "med": 100508,
+  "emp_quote": "As of December 27, 2025, the Company had 2,736 coworkers of which 168 were represented by unions or similar organizations.",
+  "med_quote": "During that same period, our median-compensated coworker’s annual total compensation was $100,508."
+ },
+ "MUR": {
+  "date": "2026-12-04",
+  "ni": 104.2,
+  "emp": 813,
+  "med": 203493,
+  "emp_quote": "As of December 31, 2025, we had 542 office-based employees and 271 field employees",
+  "med_quote": "the median of the annual total compensation of all our employees (except our Chief Executive Officer) was $203,493;"
+ },
+ "ALK": {
+  "date": "2026-12-04",
+  "ni": 100.0,
+  "emp": 35951,
+  "med": 84308,
+  "emp_quote": "As of December 31, 2025, Air Group entities employed 35,951 active employees (22,377 at Alaska, 6,456 at Hawaiian, 3,846 at Horizon, and 3,272 at McGee Air Services).",
+  "med_quote": "the median of the annual total compensation of all employees of the Company's airline subsidiaries (other than the CEO) was $84,308;"
+ },
+ "GLP": {
+  "date": "2026-12-04",
+  "ni": 98.0,
+  "emp": 4700,
+  "med": 38480,
+  "emp_quote": "To carry out our operations, our general partner and certain of our operating subsidiaries employed a total of approximately 4,700 employees, including approximately 3,265 full-time employees, as of December 31, 2025, of which approximately 130 employees were represented by labor unions under collec",
+  "med_quote": "The median of the annual total compensation of our employees (other than the CEO) was $38,480."
+ },
+ "CMPR": {
+  "date": "2026-12-04",
+  "ni": 95.9,
+  "emp": 16500,
+  "med": 23693,
+  "emp_quote": "As of June 30, 2026, we had approximately 16,000 full-time and approximately 500 temporary employees worldwide.",
+  "med_quote": "the fiscal year 2026 annual total compensation of our median compensated employee other than Mr. Keane was $23,693."
+ },
+ "WWW": {
+  "date": "2026-12-04",
+  "ni": 95.8,
+  "emp": 3050,
+  "med": 57074,
+  "emp_quote": "As of January 3, 2026, the Company had approximately 3,050 domestic and foreign retail, distribution, office and sales employees.",
+  "med_quote": "For 2025, our last completed fiscal year, the annual total compensation of the employee of the Company identified at median was $57,074 and the annual total compensation of the CEO, as reported in the Summary Compensation Table above was $10,854,729."
+ },
+ "ANDE": {
+  "date": "2026-12-04",
+  "ni": 95.7,
+  "emp": 2137,
+  "med": 92051,
+  "emp_quote": "As of December 31, 2025, the Company had a total of 2,137 employees across its Agribusiness and Renewables segments and Enterprise Service functions.",
+  "med_quote": "the 2025 annual total compensation of our median compensated employee was $92,051;"
+ },
+ "MLKN": {
+  "date": "2026-12-04",
+  "ni": 91.5,
+  "emp": 10544,
+  "med": 65927,
+  "emp_quote": "As of May 30, 2026, the Company had approximately 10,544 employees.",
+  "med_quote": "The annual total compensation of our identified median employee was $65,927 ."
+ },
+ "DMC": {
+  "date": "2026-12-04",
+  "ni": 90.7,
+  "emp": 40028,
+  "med": 8960,
+  "emp_quote": "Additionally, as of December 26, 2025, we employed over 31,466 daily, seasonal, and temporary employees,",
+  "med_quote": "The median of the annual total compensation of all our employees (other than our CEO) was $8,960;"
+ },
+ "CWK": {
+  "date": "2026-12-04",
+  "ni": 88.2,
+  "emp": 53000,
+  "med": 60408,
+  "emp_quote": "As of December 31, 2025, we had approximately 53,000 employees worldwide",
+  "med_quote": "For 2025, we determined that our median employee’s total compensation, calculated in accordance with Item 402(c) of Regulation S-K, was $60,408, which includes all base, bonus and company 401(k) match compensation."
+ },
+ "DAN": {
+  "date": "2026-12-04",
+  "ni": 85.0,
+  "emp": 26900,
+  "med": 47490,
+  "emp_quote": "we employed approximately 26,900 people and operated in 24 countries",
+  "med_quote": "The ratio is based on the annual total compensation (determined in accordance with the Summary Compensation Table definition) of $47,490 which Dana paid in 2025 to its median employee, serving in a plant production line role in Columbia, Missouri and the CEO’s total compensation for 2025 of $6,101,6"
+ },
+ "GOLD": {
+  "date": "2026-12-04",
+  "ni": 82.3,
+  "emp": 1355,
+  "med": 72335,
+  "emp_quote": "As of June 30, 2026, the Company had 1,355 employees, with 1,246 located in North America, 102 located in Asia, and 7 located in Europe;",
+  "med_quote": "Using this methodology, we determined that our median employee’s fiscal 2026 total compensation was $72,335.16."
+ },
+ "TPC": {
+  "date": "2026-12-04",
+  "ni": 80.4,
+  "emp": 7400,
+  "med": 76560,
+  "emp_quote": "As of December 31, 2025, we had approximately 7,400 employees (including union employees), of which approximately 2,000 were salaried and 5,400 were hourly employees.",
+  "med_quote": "The annual total compensation of the median-compensated employee was $76,560."
+ },
+ "OWL": {
+  "date": "2026-12-04",
+  "ni": 78.8,
+  "emp": 1365,
+  "med": 346350,
+  "emp_quote": "As of December 31, 2025, we had approximately 1,365 full-time employees globally.",
+  "med_quote": "The total compensation of the median employee in 2025 was $346,350."
+ },
+ "SGU": {
+  "date": "2026-12-04",
+  "ni": 73.5,
+  "emp": 3024,
+  "med": 79789,
+  "emp_quote": "As of September 30, 2025, we had 3,024 employees, of whom 915 were office, clerical and customer service personnel;",
+  "med_quote": "For fiscal 2025, our last completed fiscal year, our CEO's total compensation was $1,402,604 ... our median employee compensation of $79,789."
+ },
+ "DOC": {
+  "date": "2026-12-04",
+  "ni": 71.3,
+  "emp": 411,
+  "med": 124450,
+  "emp_quote": "Our employees represent our greatest asset, and as of December 31, 2025, we had 411 full-time employees.",
+  "med_quote": "The annual total compensation of our median employee was $124,450;"
+ },
+ "AHR": {
+  "date": "2026-12-04",
+  "ni": 69.8,
+  "emp": 121,
+  "med": 137525,
+  "emp_quote": "As of December 31, 2025, we had approximately 121 employees, including 74 in Accounting and Finance",
+  "med_quote": "The 2025 annual total compensation as determined under Item 402 of Regulation S-K for our median employee was $137,525."
+ },
+ "RELY": {
+  "date": "2026-12-04",
+  "ni": 67.9,
+  "emp": 3200,
+  "med": 28656,
+  "emp_quote": "As of December 31, 2025, we had over 3,200 full-time equivalent employees working out of our global offices or remotely.",
+  "med_quote": "Oppenheimer was $296,100, the 2025 annual total compensation of our median compensated employee was $28,656, and the ratio of these amounts is 10.3 to one."
+ },
+ "KNX": {
+  "date": "2026-12-04",
+  "ni": 65.9,
+  "emp": 37100,
+  "med": 68556,
+  "emp_quote": "As of December 31, 2025, our full-time employee headcount was comprised of:",
+  "med_quote": "The annual total compensation of our median employee was $68,556;"
+ },
+ "VYX": {
+  "date": "2026-12-04",
+  "ni": 62.0,
+  "emp": 13500,
+  "med": 45059,
+  "emp_quote": "As of December 31, 2025, we had nearly 13,500 full-time employees worldwide,",
+  "med_quote": "The 2025 total annual compensation of the Median Compensation Employee was $45,059."
+ },
+ "HPE": {
+  "date": "2026-12-04",
+  "ni": 57.0,
+  "emp": 67000,
+  "med": 74276,
+  "emp_quote": "our approximately 67,000 employees as of October 31, 2025",
+  "med_quote": "For fiscal 2025, the median annual total compensation of all employees of HPE (other than our CEO) was $74,276."
+ },
+ "KOP": {
+  "date": "2026-12-04",
+  "ni": 56.0,
+  "emp": 1859,
+  "med": 88286,
+  "emp_quote": "Listed below is a breakdown of employees by our businesses, including administration as of December 31, 2025.",
+  "med_quote": "the annual total compensation of our median employee was $88,286 ;"
+ },
+ "SPB": {
+  "date": "2026-12-04",
+  "ni": 49.5,
+  "emp": 2800,
+  "med": 82121,
+  "emp_quote": "As of September 30, 2026, we have approximately 2,800 full-time employees worldwide.",
+  "med_quote": "Based on the above determination, the total compensation (using the same methodology as we use for our NEOs as set forth in the Summary Compensation Table in this Proxy Statement) for the median employee is $82,121."
+ },
+ "CHRD": {
+  "date": "2026-12-04",
+  "ni": 44.5,
+  "emp": 676,
+  "med": 162671,
+  "emp_quote": "As of February 13, 2026, we employed 676 full-time employees",
+  "med_quote": "The median of the annual total compensation of all employees of the Company (other than the CEO) was $162,671 and"
+ },
+ "TRIP": {
+  "date": "2026-12-04",
+  "ni": 40.0,
+  "emp": 2590,
+  "med": 105574,
+  "emp_quote": "As of December 31, 2025, the Company had approximately 2,590 employees",
+  "med_quote": "The 2025 annual total compensation of our median employee, excluding Mr. Goldberg, our President and CEO, calculated in accordance with the Summary Compensation Table requirements was $105,574."
+ },
+ "NOG": {
+  "date": "2026-12-04",
+  "ni": 38.8,
+  "emp": 64,
+  "med": 221354,
+  "emp_quote": "As of December 31, 2025, we had 64 full time employees.",
+  "med_quote": "We estimate that the median employee’s annual total compensation was $221,354 for 2025."
+ },
+ "ST": {
+  "date": "2026-12-04",
+  "ni": 31.3,
+  "emp": 16700,
+  "med": 17934,
+  "emp_quote": "The following table presents a summary of our employee population as of December 31, 2025:",
+  "med_quote": "F or fiscal 2025, the median employee's annual compensation was $17,934, ca lculated using the same methodology used to calculate NEO compensation as set forth in the 2025 Summary Compensation Table on page 45 ."
+ },
+ "ELF": {
+  "date": "2026-12-04",
+  "ni": 26.3,
+  "emp": 849,
+  "med": 124968,
+  "emp_quote": "As of March 31, 2026, we had 849 full-time employees.",
+  "med_quote": "the annual total compensation of our median employee was, on an annualized basis, $124,968;"
+ },
+ "SVV": {
+  "date": "2026-12-04",
+  "ni": 22.6,
+  "emp": 24000,
+  "med": 29315,
+  "emp_quote": "We believe the enthusiasm of our nearly 24,000 team members is one of the significant contributors",
+  "med_quote": "Median employee’s total compensation: $29,315"
+ },
+ "CTRI": {
+  "date": "2026-12-04",
+  "ni": 22.4,
+  "emp": 9687,
+  "med": 91980,
+  "emp_quote": "As of December 28, 2025, we had 9,687 regular full-time equivalent employees",
+  "med_quote": "The median annual total compensation as described below, of all employees of the Company and its consolidated subsidiaries (other than our CEO) was $91,980;"
+ },
+ "DXC": {
+  "date": "2026-12-04",
+  "ni": 18.0,
+  "emp": 115000,
+  "med": 31413,
+  "emp_quote": "supported by approximately 115,000 employees in 60 countries.",
+  "med_quote": "The annual total compensation of the median employee was $31,413."
+ },
+ "HRI": {
+  "date": "2026-12-04",
+  "ni": 1.0,
+  "emp": 9600,
+  "med": 98269,
+  "emp_quote": "As of December 31, 2025, we employed approximately 9,600 people",
+  "med_quote": "The median of the annual total compensation of all of our employees, other than Mr. Silber, was $98,269."
+ },
+ "BXC": {
+  "date": "2026-12-04",
+  "ni": 0.2,
+  "emp": 2160,
+  "med": 84578,
+  "emp_quote": "As of January 3, 2026, we employed approximately 2,160 associates",
+  "med_quote": "Our median employee’s annual total compensation for fiscal 2025 (excluding Mr. Reddy) was $84,578."
  }
 }

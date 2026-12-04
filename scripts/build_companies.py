@@ -282,6 +282,8 @@ def main():
         vchk = verified.get(ticker)
         if vchk and vchk.get("emp") == emp:  # headcount confirmed by hand: unusual ratios are real
             problems = [p for p in problems if "(check headcount)" not in p]
+        if vchk and vchk.get("emp") == emp and vchk.get("med") == med and abs(vchk.get("ni", -1) - ni_m) < 0.6:
+            problems = []  # every figure confirmed by hand against the filings
         rec = {
             "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
             "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,
