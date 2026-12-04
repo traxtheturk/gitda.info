@@ -96,6 +96,16 @@
   .part h2{margin:14px 0 14px}
   .big{font-size:19px;color:var(--muted);max-width:720px}
   #q{width:100%;font:18px system-ui,sans-serif;padding:15px 16px;border-radius:12px;margin:22px 0 4px}
+  .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:22px 0 4px}
+  .tools #q{flex:1 1 260px;margin:0}
+  .tools label{font:600 13px system-ui,sans-serif;color:var(--muted);display:flex;align-items:center;gap:8px}
+  #sort{font:16px system-ui,sans-serif;padding:14px 12px;border-radius:12px;background:rgba(255,255,255,.05);color:var(--ink);border:1px solid var(--line);outline:none;cursor:pointer}
+  #sort option{color:#222}
+  th.sort{cursor:pointer;user-select:none;white-space:nowrap}
+  th.sort:hover{color:var(--ink)}
+  th.sort .arr{opacity:.35;margin-left:4px}
+  th.sort.on{color:var(--accent2)}
+  th.sort.on .arr{opacity:1}
   details summary{cursor:pointer;font:700 16px system-ui,sans-serif;color:var(--accent);list-style:none}
   details summary::before{content:"+ ";}
   details[open] summary::before{content:"− ";}
@@ -238,13 +248,29 @@
     <div class="partlabel"><span class="stepnum">1</span> The investigation</div>
     <h2>Your work makes the profit. You should see the numbers.</h2>
     <p class="big">Every year, public companies report exactly how much they earned. The people who stock the shelves and run the registers help earn it, but almost nobody shows them what that money could mean for their paycheck. We do.</p>
-    <input id="q" type="search" placeholder="Type your company's name…" aria-label="Search companies">
+    <div class="tools">
+      <input id="q" type="search" placeholder="Type your company's name…" aria-label="Search companies">
+      <label>Sort by
+        <select id="sort" aria-label="Sort companies">
+          <option value="yearFT:desc">Per year, full-time: highest first</option>
+          <option value="yearFT:asc">Per year, full-time: lowest first</option>
+          <option value="base:desc">Raise it can afford: highest first</option>
+          <option value="base:asc">Raise it can afford: lowest first</option>
+          <option value="ni:desc">Profit: highest first</option>
+          <option value="ni:asc">Profit: lowest first</option>
+          <option value="emp:desc">Employees: most first</option>
+          <option value="emp:asc">Employees: fewest first</option>
+          <option value="name:asc">Company: A to Z</option>
+          <option value="name:desc">Company: Z to A</option>
+        </select>
+      </label>
+    </div>
     <div class="card scroll" style="padding:6px 14px">
       <table>
         <thead><tr>
-          <th class="rank">#</th><th>Company</th>
-          <th class="num">Raise it can afford</th>
-          <th class="num hide-sm">Per year, full-time</th>
+          <th class="rank">#</th><th class="sort" data-k="name" data-d="asc" title="Sort by company name">Company<span class="arr"></span></th>
+          <th class="num sort" data-k="base" data-d="desc" title="Sort by raise">Raise it can afford<span class="arr"></span></th>
+          <th class="num hide-sm sort" data-k="yearFT" data-d="desc" title="Sort by yearly amount">Per year, full-time<span class="arr"></span></th>
         </tr></thead>
         <tbody id="tbody"></tbody>
       </table>
@@ -370,16 +396,37 @@ const hr=n=>"$"+n.toFixed(2);
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 const SITE="https://gitda.info/", TOP=10;
-let ranked=[], showAll=false;
-function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})).sort((a,b)=>b.raw-a.raw); }
+let ranked=[], showAll=false, sortKey="yearFT", sortDir="desc";
+function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})); }
+function sorted(){
+  const k=sortKey, m=sortDir==="asc"?1:-1;
+  return ranked.slice().sort((a,b)=>{
+    const d = k==="name" ? a.name.localeCompare(b.name) : (a[k]-b[k]) || (a.raw-b.raw);
+    return m*d || a.name.localeCompare(b.name);
+  });
+}
+function setSort(k,d){
+  sortKey=k; sortDir=d;
+  document.getElementById("sort").value=k+":"+d;
+  document.querySelectorAll("th.sort").forEach(th=>{
+    const on=th.dataset.k===k; th.classList.toggle("on",on);
+    th.querySelector(".arr").textContent = on ? (d==="asc"?"▲":"▼") : "↕";
+    th.setAttribute("aria-sort", on?(d==="asc"?"ascending":"descending"):"none");
+  });
+  renderTable(document.getElementById("q").value);
+}
+document.getElementById("sort").addEventListener("change",e=>{const [k,d]=e.target.value.split(":"); setSort(k,d);});
+document.querySelectorAll("th.sort").forEach(th=>th.addEventListener("click",()=>{
+  const k=th.dataset.k; setSort(k, k===sortKey ? (sortDir==="asc"?"desc":"asc") : th.dataset.d);
+}));
 
 function renderTable(filter=""){
   const f=filter.trim().toLowerCase();
-  let rows=ranked.map((c,i)=>({c,i})).filter(({c})=>!f||c.name.toLowerCase().includes(f)||(c.ticker||"").toLowerCase()===f);
+  let rows=sorted().map((c,i)=>({c,i})).filter(({c})=>!f||c.name.toLowerCase().includes(f)||(c.ticker||"").toLowerCase()===f);
   const total=rows.length, limited=!f&&!showAll&&total>TOP;
   if(limited) rows=rows.slice(0,TOP);
   document.getElementById("more").innerHTML = (!f && ranked.length>TOP)
-    ? `<p style="margin:14px 0 0"><button class="btn ghost sm" onclick="showAll=!showAll;renderTable(document.getElementById('q').value)">${showAll?"Show only the top "+TOP:"See all "+ranked.length.toLocaleString()+" companies"}</button> <span class="note">&nbsp;${showAll?"":"Showing the top "+TOP+". Search finds any company."}</span></p>` : "";
+    ? `<p style="margin:14px 0 0"><button class="btn ghost sm" onclick="showAll=!showAll;renderTable(document.getElementById('q').value)">${showAll?"Show only the first "+TOP:"See all "+ranked.length.toLocaleString()+" companies"}</button> <span class="note">&nbsp;${showAll?"":"Showing the first "+TOP+". Search finds any company."}</span></p>` : "";
   document.getElementById("tbody").innerHTML=rows.length?rows.map(({c,i})=>`
   <tr class="row" onclick="location.hash='${c.id}'">
     <td class="rank">${i+1}</td>
@@ -390,7 +437,7 @@ function renderTable(filter=""){
 }
 document.getElementById("q").addEventListener("input",e=>renderTable(e.target.value));
 function init(list){
-  ranked=rank(list); renderTable();
+  ranked=rank(list); setSort(sortKey,sortDir);
   }
 /* Full list lives in companies.json (built by the data pipeline). Falls back to the built-in list. */
 fetch("companies.json").then(r=>r.ok?r.json():null).catch(()=>null)
