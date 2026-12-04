@@ -47,5 +47,150 @@
   },
   "TDAY": {
     "emp": 9500
+  },
+  "SCCO": {
+    "emp": 16617
+  },
+  "UDR": {
+    "emp": 1426
+  },
+  "RLI": {
+    "med": 142581
+  },
+  "TKR": {
+    "emp": 19000
+  },
+  "ROK": {
+    "emp": 27000
+  },
+  "AVY": {
+    "emp": 35000
+  },
+  "ALL": {
+    "emp": 53300
+  },
+  "ILMN": {
+    "emp": 8650
+  },
+  "MAR": {
+    "emp": 148000
+  },
+  "GXO": {
+    "emp": 105000
+  },
+  "ULTA": {
+    "emp": 66820
+  },
+  "MGM": {
+    "emp": 78000
+  },
+  "EPAM": {
+    "emp": 62850
+  },
+  "LULU": {
+    "med": 26179,
+    "med_src": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/proxy-statements/pdf-docs/proxy-statement-may-2026.pdf",
+    "med_year": "2025"
+  },
+  "FERG": {
+    "med": 66365,
+    "med_src": "https://www.sec.gov/Archives/edgar/data/2011641/000201164125000045/ferg-20251014.htm",
+    "med_year": "fiscal 2025"
+  },
+  "TEVA": {
+    "emp": 32842
+  },
+  "BROS": {
+    "emp": 23000
+  },
+  "SFD": {
+    "emp": 34500
+  },
+  "IMKTA": {
+    "med": 23748,
+    "med_src": "https://www.sec.gov/Archives/edgar/data/50493/000114036126012518/ny20056136x5_defc14a.htm",
+    "med_year": "fiscal 2025"
+  },
+  "XPO": {
+    "emp": 37300
+  },
+  "FN": {
+    "emp": 21521
+  },
+  "MTD": {
+    "emp": 16600
+  },
+  "GCO": {
+    "med": 3867,
+    "med_src": "https://www.sec.gov/Archives/edgar/data/18498/000119312526251478/gco-20260131.htm",
+    "med_year": "fiscal 2026"
+  },
+  "FLO": {
+    "emp": 10300
+  },
+  "LEN": {
+    "emp": 12532
+  },
+  "CON": {
+    "med": 53008
+  },
+  "MBC": {
+    "emp": 12633
+  },
+  "VMC": {
+    "emp": 11548
+  },
+  "ALLY": {
+    "emp": 10300
+  },
+  "PSN": {
+    "emp": 21000
+  },
+  "MKSI": {
+    "emp": 10200
+  },
+  "EEFT": {
+    "emp": 10800
+  },
+  "SOLV": {
+    "emp": 20000
+  },
+  "TTC": {
+    "emp": 9227
+  },
+  "AMRX": {
+    "emp": 8700
+  },
+  "CSGP": {
+    "emp": 8441
+  },
+  "PHIN": {
+    "emp": 12500
+  },
+  "RUSHA": {
+    "emp": 7937
+  },
+  "OPCH": {
+    "emp": 8266
+  },
+  "WMS": {
+    "emp": 6425
+  },
+  "GNRC": {
+    "emp": 9400
+  },
+  "AWI": {
+    "emp": 3800
+  },
+  "ARLP": {
+    "med": 104552,
+    "med_src": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926020468/arlp-20251231x10k.htm",
+    "med_year": "2025"
+  },
+  "HLI": {
+    "emp": 2800
+  },
+  "TXNM": {
+    "emp": 1755
   }
 }

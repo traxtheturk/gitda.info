@@ -8,7 +8,7 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - `scripts/build_companies.py` — pulls net income (SEC XBRL frames), employee counts (latest 10-K) and median employee pay (latest proxy) for the largest profitable U.S. filers. Needs internet access to sec.gov.
 - `scripts/ai_extract.py` — Claude (Haiku) reads the 10-K workforce passage and proxy pay-ratio passage; a figure is used only if its quote is found in the filing and contains the number. Needs the `ANTHROPIC_API_KEY` repo secret; results are cached so only new filings cost anything.
 - `scripts/extract.py` — text extractors; `scripts/test_extract.py` tests them on real filing wording (`python3 scripts/test_extract.py`).
-- `data/overrides.json` — hand corrections keyed by ticker (name, emp, med, team, extra, contact, committee, unionized, exclude).
+- `data/overrides.json` — hand corrections keyed by ticker (name, emp, med, med_src, med_year, team, extra, contact, committee, unionized, exclude).
 - `data/verified.json` — hand checks keyed by ticker (date, ni, emp, med, quotes). A company shows "✓ verified" only while its published numbers still match what was checked; otherwise "not yet verified".
 - `data/cache.json` — filing cache so monthly runs only download new filings.
 - `data/review.json` — companies left out because something wasn't found; check these by hand and add overrides.

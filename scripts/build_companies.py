@@ -25,7 +25,7 @@ from extract import debug_snippets, find_employees, find_median_pay, html_to_tex
 from ai_extract import payratio_excerpt, read_with_ai, workforce_excerpt  # noqa: E402
 
 USE_AI = bool(os.environ.get("ANTHROPIC_API_KEY"))
-NI_VER = 1  # bump to re-read net income for every company
+NI_VER = 2  # bump to re-read net income for every company
 AI_VER = 1  # bump to re-ask Claude for every company
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -150,27 +150,29 @@ def doc_url(cik, f):
     return f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{f['acc'].replace('-', '')}/{f['doc']}"
 
 
+NI_CONCEPTS = ("NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic", "ProfitLoss")
 ANNUAL_FORMS = {"10-K", "10-K/A", "10-KT", "10-KT/A", "10-K405"}
 
 
 def ni_from_10k(cik):
     """Net income as reported in the company's own 10-K (latest full fiscal year).
     The bulk 'frames' data can pick up a proxy statement's pay-versus-performance table,
-    which some companies tag in millions without saying so (FedEx: 4433 instead of 4.433 billion)."""
-    for concept in ("NetIncomeLoss", "ProfitLoss", "NetIncomeLossAvailableToCommonStockholdersBasic"):
+    which some companies tag in millions without saying so (FedEx: 4433 instead of 4.433 billion).
+    Companies also switch concepts over the years (Mastercard stopped using NetIncomeLoss in 2013),
+    so look at every concept and take the latest year; on the same year prefer the earlier concept."""
+    best = None
+    for rank, concept in enumerate(NI_CONCEPTS):
         d = get_json(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{int(cik):010d}/us-gaap/{concept}.json")
-        best = None
         for f in ((d or {}).get("units") or {}).get("USD", []):
             if f.get("form") not in ANNUAL_FORMS or not f.get("start"):
                 continue
             days = (dt.date.fromisoformat(f["end"]) - dt.date.fromisoformat(f["start"])).days
             if not 330 <= days <= 380:
                 continue
-            if best is None or (f["end"], f.get("filed", "")) > (best["end"], best.get("filed", "")):
-                best = f
-        if best:
-            return {"val": best["val"], "end": best["end"], "accn": best["accn"]}
-    return None
+            key = (f["end"], -rank, f.get("filed", ""))
+            if best is None or key > best[0]:
+                best = (key, {"val": f["val"], "end": f["end"], "accn": f["accn"], "concept": concept})
+    return best[1] if best else None
 
 
 def main():
@@ -267,6 +269,8 @@ def main():
             problems.append("employee count not found in 10-K")
         if not med:
             problems.append("median pay not found in proxy")
+        if c.get("tenk_date") and (dt.date.fromisoformat(c["tenk_date"]) - dt.date.fromisoformat(ni[cik]["end"])).days > 200:
+            problems.append("net income is older than the latest 10-K")
         if ni[cik].get("unchecked"):
             problems.append("net income not found in the 10-K's own data")
         if emp and ni_m * 1e6 / emp > 3_000_000:
@@ -280,8 +284,8 @@ def main():
             "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,
             "team": ov.get("team") or (c.get("ai_team") or "").lower() or c.get("team") or "employees",
             "how": {"emp": emp_how, "med": med_how},
-            "med": med, "medYear": (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
-            "medSrc": c.get("proxy_url", ""),
+            "med": med, "medYear": ov.get("med_year") or (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
+            "medSrc": ov.get("med_src") or c.get("proxy_url", ""),
             "sources": [[f"SEC financial data: net income ${ni_m:,.0f} million ({fy_label(ni[cik]['end'])})",
                          (c["tenk_url"] if c.get("tenk_url") and ni[cik].get("accn", "").replace("-", "") in c["tenk_url"].replace("-", "")
                           else f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={int(cik)}&type=10-K")]],
