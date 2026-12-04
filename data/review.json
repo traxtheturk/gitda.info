@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03",
- "count": 284,
+ "updated": "2026-12-04",
+ "count": 310,
  "companies": [
+  {
+   "ticker": "MCK",
+   "name": "McKesson",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "o bring our mission and purpose to life every day. As of March 31, 2026, we had more than 43,000 employees worldwide, which includes 1,400 part-ti",
+   "med_snip": "median employee compensation is $67,803",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000169/mck-20260612.htm"
+  },
   {
    "ticker": "COR",
    "name": "Cencora",
@@ -18,6 +31,19 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1140859/000162828026003061/cor-20260122.htm"
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "Human Capital Management As of the end of fiscal year 2026, we had approximately 42,000 employees in 38 countries; 31,000 were engaged in",
+   "med_snip": "median employee\u2019s total compensation for Fiscal 2026 was $282,050",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
   },
   {
    "ticker": "CVX",
@@ -63,7 +89,8 @@
    "name": "Alibaba",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -71,6 +98,19 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "our strategic vision. Employee Profile As of December 31, 2025, we employed approximately 18,500 people in full-time and part-time roles. Many",
+   "med_snip": "Median employee\u2019s annual total compensation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . $186,132",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm"
   },
   {
    "ticker": "SNEX",
@@ -88,6 +128,24 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000049/intl-20260930.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/913760/000091376026000006/intl-20260126.htm"
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "enable us to deliver industry leading performance. At December 31, 2025, we had approximately 12,600 employees working toward our mission of providing",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "shareholder return of 146% for the period from June 30, 2022, to March 20, 2026, outperforming the median of our performance peer group (defined on page 66 ). I would also like to take a moment to thank Glenn Tilton and Marna Whittington for their service on the Board, as they will both be retiring as of this year\u2019s Annual Meeting. Glenn and Marna each joined the Board in 2012, with Glenn being a member of our inaugural Board following our separation from ConocoPhillips. They have each had a tremendous impact on Phillips 66, and we will miss their presence in the boardroom. As we look for",
+    "TAL SHAREHOLDER RETURN \u2022 Our TSR performance of 46.5% during the performance period was above the median of our performance peers (32.6%), and we ranked 6th out of 14 peers in the Performance Peer Group. This resulted in a payout of 120% of target for the TSR performance component at the 62nd percentile relative to peers. The Performance Peer Group (defined on page 70 ) includes 12 peer companies, the S&P 100 Index and Phillips 66. 66 Phillips 66 2026 Proxy Statement LONG-TERM INCENTIVES The HRCC considers individual performance when determining the target LTI to be granted to each o",
+    "tion, calculated in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, of our median employee and the annual total compensation of our Chief Executive Officer, Mr. Lashier. For 2025, the annual total compensation of our Chief Executive Officer was 145 times that of the median of the annual total compensation of all employees, based on annual total compensation of $23,143,982 for the Chief Executive Officer and $159,592 for the median employee. For 2025, with the promotion of the previous median employee, we selected a new median employee whose compensation more closel",
+    "For 2025, the annual total compensation of our Chief Executive Officer was 145 times that of the median of the annual total compensation of all employees, based on annual total compensation of $23,143,982 for the Chief Executive Officer and $159,592 for the median employee. For 2025, with the promotion of the previous median employee, we selected a new median employee whose compensation more closely reflected the median compensation level determined as of December 2023, in compliance with Item 402(c)(2)(x). This ratio is based on a December 1, 2023, employee population of 14,179, which, i"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000010/psx-20260401.htm"
   },
   {
    "ticker": "HUM",
@@ -108,10 +166,25 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/49071/000110465926024393/tm2518709-2_def14a.htm"
   },
   {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "problems": [
+    "profit per employee over $3M (check headcount)",
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "period in accordance with local country processes and regulations and impacted approximately 1,400 employees across back-office and commercial funct",
+   "med_snip": "median employee was $50,373",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/fdx-20260531.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926097836/tm2531093-3_def14a.htm"
+  },
+  {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "problems": [
-    "profit per employee over $3M (check headcount)"
+    "profit per employee over $3M (check headcount)",
+    "revenue per employee over $5M (check headcount)"
    ],
    "emp_snip": "28, 2025 and December 29, 2024 the number of employees was approximately: 2025 2024 Employees (1) 140,800 139,800 Full-time equiv",
    "med_snip": "median-paid employee. At least 50% of our employees have annual total compensation amounts higher than $91,000",
@@ -265,7 +338,8 @@
    "name": "PDD",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -273,6 +347,19 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "an inventory of global exploration prospects. On December 31, 2025, we employed approximately 9,900 people worldwide and had total assets of about",
+   "med_snip": "median employee, was $212,063",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm"
   },
   {
    "ticker": "CHTR",
@@ -365,11 +452,38 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
   },
   {
+   "ticker": "PAA",
+   "name": "Plains All American Pipeline",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "our subsidiary, PMC ULC). As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximatel",
+   "med_snip": "median employee for 2025 was $135,058",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1070423/000110465926041710/tm261430-1_def14a.htm"
+  },
+  {
+   "ticker": "PAGP",
+   "name": "Plains GP",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "oyed by GP LLC or PMC ULC. As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximatel",
+   "med_snip": "median employee for 2025 was $135,058",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/pagp-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1581990/000110465926041724/tm261431-1_def14a.htm"
+  },
+  {
    "ticker": "MGA",
    "name": "Magna International",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -467,6 +581,32 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
   },
   {
+   "ticker": "OKE",
+   "name": "ONEOK",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "ulture and developing individuals and leaders. As of December 31, 2025, we had 6,326 employees. Listed below is a summary of our human",
+   "med_snip": "median employee in 2025 was $174,009",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000010/oke-20260331.htm"
+  },
+  {
+   "ticker": "APO",
+   "name": "Apollo Global Management",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "e had total AUM of $938.4 billion. Our Asset Management segment had a team of approximately 4,130 employees, including 600 employees of Bridge as o",
+   "med_snip": "Median employee total annual compensation: $189,150",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1858681/000119312526177321/d948913ddef14a.htm"
+  },
+  {
    "ticker": "JBL",
    "name": "Jabil",
    "problems": [
@@ -505,8 +645,7 @@
    "ticker": "MDLN",
    "name": "Medline",
    "problems": [
-    "median pay not found in proxy",
-    "profit per employee over $3M (check headcount)"
+    "median pay not found in proxy"
    ],
    "emp_snip": "its and a safe, inclusive workplace. 9 As of December 31, 2025, we employed over 45,000 employees worldwide, with over 26,000 located in",
    "med_snip": null,
@@ -554,7 +693,8 @@
    "ticker": "DINO",
    "name": "HF Sinclair",
    "problems": [
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "revenue per employee over $5M (check headcount)"
    ],
    "emp_snip": "ed in decisions, opportunities and challenges. As of December 31, 2025, we had 5,165 employees located in the following geographies: 4",
    "med_snip": null,
@@ -584,6 +724,24 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1037976/000103797626000037/jll-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1037976/000103797626000099/jll-20260417.htm"
+  },
+  {
+   "ticker": "ATH-PA",
+   "name": "Athene",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "t mix to originate l Human Capital Management As of December 31, 2025, we had approximately 1,970 employees, primarily located in the US. We believ",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "ny pro-rata bonus payable at the discretion of the Company. CEO Pay Ratio We believe our CEO to median employee pay ratio is a reasonable estimate calculated in accordance with Item 402(u) of Regulation S-K and applicable SEC guidance. SEC rules for identifying the median employee and calculating the pay ratio allow companies to apply various methodologies and assumptions and, as a result, the pay ratio reported by us may not be comparable to the pay ratio reported by other companies. In accordance with Item 402(u) of Regulation S-K, we are using the same median employee identified in 20",
+    "dance with Item 402(u) of Regulation S-K and applicable SEC guidance. SEC rules for identifying the median employee and calculating the pay ratio allow companies to apply various methodologies and assumptions and, as a result, the pay ratio reported by us may not be comparable to the pay ratio reported by other companies. In accordance with Item 402(u) of Regulation S-K, we are using the same median employee identified in 2018 in our 2020 pay ratio calculation, as we believe that there has been no material change in our employee population or employee compensation arrangements that would res",
+    "orted by other companies. In accordance with Item 402(u) of Regulation S-K, we are using the same median employee identified in 2018 in our 2020 pay ratio calculation, as we believe that there has been no material change in our employee population or employee compensation arrangements that would result in a significant change to our pay ratio disclosure for 2020. We identified the median employee in 2018 by examining the total cash compensation for all employees, excluding our CEO, for the nine-month period from January 1, 2018 to September 30, 2018, who were employed by us as of October 1",
+    "that would result in a significant change to our pay ratio disclosure for 2020. We identified the median employee in 2018 by examining the total cash compensation for all employees, excluding our CEO, for the nine-month period from January 1, 2018 to September 30, 2018, who were employed by us as of October 1, 2018. We included all employees, whether employed on a full-time, part-time, or seasonal basis. In the U.S., we distinguished employees versus independent contractors based on the methodology we use for payroll purposes, which is based on IRS guidance. For non-US employees we classifie"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000013/ahl-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1527469/000152746921000052/a2021proxy.htm"
   },
   {
    "ticker": "LYV",
@@ -642,7 +800,8 @@
    "name": "HDFC Bank",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -674,6 +833,19 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm"
   },
   {
+   "ticker": "RGA",
+   "name": "Reinsurance Group of America",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": ": to make financial protection accessible to all . The Company\u2019s global team of approximately 4,300 employees as of December 31, 2025, consistently d",
+   "med_snip": "median employee's compensation for 2025, in accordance with the requirements of the pay ratio rules, resulting in annual total compensation of $167,596",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000006/rga-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/898174/000089817426000017/rga-20260408.htm"
+  },
+  {
    "ticker": "SHW",
    "name": "Sherwin Williams",
    "problems": [
@@ -689,6 +861,19 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/shw-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000025/shw-20260310.htm"
+  },
+  {
+   "ticker": "WCC",
+   "name": "Wesco International",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "reference to Exhibit 10.2 to Wesco\u2019s Current Report on Form 8-K, dated June 24, 2020 Employees Incorporated by reference to Exhibit",
+   "med_snip": "median employee was $69,965",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/929008/000119312526159688/wcc-20260416.htm"
   },
   {
    "ticker": "LEA",
@@ -729,7 +914,8 @@
    "name": "Sea",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -759,6 +945,19 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/rost-20260131.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000013/rost-20260406.htm"
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "continued deve Human Capital Management As of December 31, 2025, EOG employed approximately 3,400 persons, including foreign national employees.",
+   "med_snip": "Median Employee (determined as described below) was $225,792",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/821189/000110465926036125/eog-20260520xdef14a.htm"
   },
   {
    "ticker": "THC",
@@ -893,7 +1092,8 @@
    "name": "Baidu",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -942,10 +1142,24 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1144980/000114498026000070/abg-20260324.htm"
   },
   {
+   "ticker": "EG",
+   "name": "Everest",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "d range of thought and experiences. As of February 1, 2026, the Company employed 3,064 persons. Management believes that colleague eng",
+   "med_snip": "median employee was $187,057",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1095073/000162828026024596/eg-20260406.htm"
+  },
+  {
    "ticker": "DVN",
    "name": "Devon Energy",
    "problems": [
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "revenue per employee over $5M (check headcount)"
    ],
    "emp_snip": "ctivities. As of December 31, 2025, Devon and its consolidated subsidiaries had approximately 2,200 employees, all located in the U.S. Employee Saf",
    "med_snip": null,
@@ -1054,7 +1268,8 @@
    "name": "Vipshop",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1062,6 +1277,28 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "FANG",
+   "name": "Diamondback Energy",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "Corporate Responsibility Committee (the \u201cSS&CR Committee\u201d), provides an important oversight of our human capital management strategy, including on issues of diversity, equity and inclusion. The SS&CR Committee receives regular updates from our executive leadership, senior management and third-party consultants on human capital trends and other key human capital matters impacting our business. We ended the year 2025 with 1,762 full-time employees. None of our full-time employees are represented by labor unions or covered by any collective bargaining agreements. In addition, we engage indepen",
+    "ves regular updates from our executive leadership, senior management and third-party consultants on human capital trends and other key human capital matters impacting our business. We ended the year 2025 with 1,762 full-time employees. None of our full-time employees are represented by labor unions or covered by any collective bargaining agreements. In addition, we engage independent contractors and consultants in land, technical, regulatory and other disciplines to support our full-time employees. Equal Opportunity, Recruiting and Retention Equal employment opportunity is a core princip",
+    "ive leadership, senior management and third-party consultants on human capital trends and other key human capital matters impacting our business. We ended the year 2025 with 1,762 full-time employees. None of our full-time employees are represented by labor unions or covered by any collective bargaining agreements. In addition, we engage independent contractors and consultants in land, technical, regulatory and other disciplines to support our full-time employees. Equal Opportunity, Recruiting and Retention Equal employment opportunity is a core principle of our organization. We are comm"
+   ],
+   "med_debug": [
+    "402(u) of Regulation S-K, we are disclosing the pay ratio and supporting information comparing the median of the annual total compensation of our employees (including full-time, part-time, seasonal and temporary employees) other than our principal executive officer (\u201cChief Executive Officer\u201d), and the annual total compensation of our Chief Executive Officer. The pay ratio is calculated in a manner consistent with Item 402(u) of Regulation S-K. For the year ended December 31, 2025, our last completed fiscal year: \u2022 The median of the annual total compensation of all of our employees, other t",
+    ") of Regulation S-K. For the year ended December 31, 2025, our last completed fiscal year: \u2022 The median of the annual total compensation of all of our employees, other than our Chief Executive Officer, is $168,095. \u2022 The annual total compensation of our Chief Executive Officer serving on December 31, 2025 is $14,931,423. \u2022 The ratio of the annual total compensation of our Chief Executive Officer to the median of the annual total compensation of all other employees is 89 to 1. To identify the median employee for 2025 (the 2025 Median Employee), we reviewed our employee populatio",
+    "$14,931,423. \u2022 The ratio of the annual total compensation of our Chief Executive Officer to the median of the annual total compensation of all other employees is 89 to 1. To identify the median employee for 2025 (the 2025 Median Employee), we reviewed our employee population as of December 31, 2025. For 2025, we used wages reported in Box 1 of IRS Form W-2 during the 12-month period ending on December 31, 2025, as a consistently applied compensation measure. We did not annualize the wages for new employees or employees on unpaid leave of absence who were employed for less than the full",
+    "o the median of the annual total compensation of all other employees is 89 to 1. To identify the median employee for 2025 (the 2025 Median Employee), we reviewed our employee population as of December 31, 2025. For 2025, we used wages reported in Box 1 of IRS Form W-2 during the 12-month period ending on December 31, 2025, as a consistently applied compensation measure. We did not annualize the wages for new employees or employees on unpaid leave of absence who were employed for less than the full fiscal year, or make cost of living adjustments. Based on this methodology, we identified an e"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1539838/000130817926000242/fang015366-def14a.htm"
   },
   {
    "ticker": "BX",
@@ -1188,7 +1425,8 @@
    "name": "Ke",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1230,6 +1468,19 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm"
+  },
+  {
+   "ticker": "RNR",
+   "name": "RenaissanceRe",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "an resources tactical plans. 18 Employees At February 6, 2026, we employed 1,040 people worldwide (February 7, 2025 - 945, Febr",
+   "med_snip": "Median Employee $308,533",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/913144/000091314426000012/rnr-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/913144/000091314426000060/rnr-20260318.htm"
   },
   {
    "ticker": "DXC",
@@ -1327,6 +1578,19 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/319201/000119312526397898/d83268ddef14a.htm"
   },
   {
+   "ticker": "EXE",
+   "name": "Expand Energy",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "Human Capital Resources Employees We had approximately 1,600 employees as of December 31, 2025. None of our em",
+   "med_snip": "median employee\u2019s was $158,503",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/895126/000089512626000011/exe-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/895126/000110465926048155/tm261495d1_def14a.htm"
+  },
+  {
    "ticker": "AMRZ",
    "name": "Amrize",
    "problems": [
@@ -1346,7 +1610,8 @@
    "name": "STMicroelectronics",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1407,6 +1672,37 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026044888/snblt-20260430.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/2083785/000119312526310387/d63647ddef14a.htm"
+  },
+  {
+   "ticker": "ANDE",
+   "name": "Andersons",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "man Capital Resources and Management As of December 31, 2025, the Company had a total of 2,137 employees across its Agribusiness and Renewables",
+   "med_snip": "median compensated employee was $92,051",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/821026/000082102626000010/ande-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/821026/000110465926026341/tmb-20260311xdef14a.htm"
+  },
+  {
+   "ticker": "GOLD",
+   "name": "Gold.com",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "and legal behavior of all its employees. As of June 30, 2026, the Company had 1,355 employees, with 1,246 located in North America, 1",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "402(u) of Regulation S-K, we are providing the following information about the relationship of the median of the annual total compensation of our employees and the annual total compensation of Gregory N. Roberts, our Chief Executive Officer. To identify the employee whose annual total compensation represents the median of that of our employees (the \"median employee\"), our methodology and the material assumptions, adjustments and estimates were as follows: We determined that, as of June 30, 2026, our employee population (other than our CEO) consisted of approximately 1,355 individuals work",
+    "Chief Executive Officer. To identify the employee whose annual total compensation represents the median of that of our employees (the \"median employee\"), our methodology and the material assumptions, adjustments and estimates were as follows: We determined that, as of June 30, 2026, our employee population (other than our CEO) consisted of approximately 1,355 individuals working for us and our consolidated subsidiaries, including all full-time, part-time, seasonal and temporary employees. Non-United States-based employees were included in the analysis except for one jurisdiction, for whic",
+    "y the employee whose annual total compensation represents the median of that of our employees (the \"median employee\"), our methodology and the material assumptions, adjustments and estimates were as follows: We determined that, as of June 30, 2026, our employee population (other than our CEO) consisted of approximately 1,355 individuals working for us and our consolidated subsidiaries, including all full-time, part-time, seasonal and temporary employees. Non-United States-based employees were included in the analysis except for one jurisdiction, for which all seven employees were excluded (a",
+    "en employees were excluded (as permitted by applicable regulations). To identify the fiscal 2026 \u201cmedian employee\u201d from our employee population, we conducted an analysis of our entire U.S. employee population. Given the variety of the jobs filled by our employees across multiple industries, we use a variety of pay elements to compensate our employees. For example, some employees are paid an hourly wage while others are paid a fixed salary. In addition, many of our employees have historically received cash bonuses. Consequently, we used payroll data and selected all wages paid (as defined for"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526410500/gold-20261001.htm"
   },
   {
    "ticker": "WELL",
@@ -1493,6 +1789,19 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm"
+  },
+  {
+   "ticker": "FTI",
+   "name": "TechnipFMC",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "nt employees 21,975 21,693 21,469 Temporary employees (fixed-term) 1,114 1,155 1,293 Employees on payroll 23,089 22,848 22,762 Contr",
+   "med_snip": "median employee was $148,212",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1681459/000168145926000010/fti-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1681459/000162828026019819/fti-20260319.htm"
   },
   {
    "ticker": "WTW",
@@ -1624,7 +1933,8 @@
    "name": "Trip.com",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1632,6 +1942,19 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "OVV",
+   "name": "Ovintiv",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "kplace and employment standards. As of December 31, 2025, the Company employed 1,465 employees. The following table outlines our emplo",
+   "med_snip": "median employee\u2019s annual total compensation for 2025 calculated in accordance with Item 402 of Regulation S-K (which includes 2025 base salary, grant date fair value of LTI awards, annual bonus, Company contributions to retirement plan, annual allowance and other benefits) was $194,016",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526124351/d62879ddef14a.htm"
   },
   {
    "ticker": "TDG",
@@ -1746,7 +2069,8 @@
    "name": "AerCap",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1777,7 +2101,8 @@
    "name": "Icon",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -1791,7 +2116,8 @@
    "name": "Elbit Systems",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2109,7 +2435,9 @@
    "ticker": "HST",
    "name": "Host Hotels & Resorts",
    "problems": [
-    "profit per employee over $3M (check headcount)"
+    "profit per employee over $3M (check headcount)",
+    "revenue per employee over $5M (check headcount)",
+    "fewer than 500 employees (check headcount)"
    ],
    "emp_snip": null,
    "med_snip": "median employee\u2019s annual total compensation for 2025 was $243,291",
@@ -2155,6 +2483,24 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1711269/000171126926000017/evrg-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1711269/000114036126011357/ny20059674x1_def14a.htm"
+  },
+  {
+   "ticker": "STE",
+   "name": "Steris",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": "thcare 12,496 12,341 AST 3,489 3,502 Life Sciences 837 834 Corporate 1,115 1,110 Total employees 17,937 17,787 We strive to recruit th",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "ve dates of grant. Differences in pay mix between the named executive officers are driven by market median pay levels that are used to determine named executive officer target pay opportunities, consistent with the Company\u2019s pay philosophy and objectives, as well as other factors such as performance, experience and the complexity and responsibilities of the position. Pay Mix of Named Executive Officers FY 2026 Amounts shown in the first pie chart are for Mr. Carestio, and in the second are for Mr. Zangerle, Mr. Majors, Ms. Burton and Ms. Fraser, and are based upon figures appearing in the",
+    "compensation and total direct compensation within a general range of 15% above or below the market median of those components. Actual bonus payments and realized equity values will vary based upon Company performance and the value of Company stock. Factors used in the process of assessing and determining senior management compensation include individual and team performance, scope of responsibilities and accountability, peer and other industry compensation survey data, special circumstances and expertise, business performance, and comparison with compensation of our other senior managers. T",
+    "-term equity compensation, as well as total direct compensation. These target ranges reflect market median pay consistent with the Company\u2019s pay philosophy. In the third quarter of fiscal year 2025, FW Cook reviewed with the Committee the peer group proposed to be used for executive pay comparison purposes for the Company\u2019s CEO and CFO for fiscal year 2026. The compensation consultant regularly reviews the group with the Committee to help ensure that the companies comprising the peer group continue to be appropriate. In selecting recommended peers, the compensation consultant focused on comp",
+    "s peer group size criteria. STERIS generally fell within a reasonable range around the peer group\u2019s medians in terms of annual revenue, market cap and employees. The following table, which is based upon information provided by FW Cook, shows the metrics and the rankings of the Company relative to the fiscal 2026 peer group that were utilized for the selection of the fiscal 2026 peer group at the time of measurement in the third quarter of fiscal year 2025: Revenues (Trailing Twelve Months) Market Cap (9/30/24) Employee Numbers Median $3.9 billion $21.9 billion 15,000 Company $5.2"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1757898/000162828026039136/ste-20260331.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526267599/d142920ddef14a.htm"
   },
   {
    "ticker": "HUBB",
@@ -2217,7 +2563,8 @@
    "name": "New Oriental Education & Technology",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2312,7 +2659,8 @@
    "name": "Melco Resorts & Entertainment",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2387,7 +2735,8 @@
    "name": "Amdocs",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2401,7 +2750,8 @@
    "name": "Arm",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2512,7 +2862,8 @@
    "name": "Arcos Dorados",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2656,7 +3007,8 @@
    "name": "Bilibili",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -2861,7 +3213,9 @@
    "ticker": "VICI",
    "name": "Vici Properties",
    "problems": [
-    "profit per employee over $3M (check headcount)"
+    "profit per employee over $3M (check headcount)",
+    "revenue per employee over $5M (check headcount)",
+    "fewer than 500 employees (check headcount)"
    ],
    "emp_snip": null,
    "med_snip": "median employee, we calculated annual total compensation for such employee using the same methodology we use for our named executive officers as set forth in the Summary Compensation Table. The 2025 annual total compensation of our median employee was $468,119",
@@ -3109,7 +3463,8 @@
    "name": "H World",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3153,7 +3508,8 @@
    "name": "Dingdong (Cayman)",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3241,7 +3597,8 @@
    "name": "Madison Air Solutions",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3372,6 +3729,28 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000023/msci-20260310.htm"
   },
   {
+   "ticker": "RRC",
+   "name": "Range Resources",
+   "problems": [
+    "revenue per employee over $5M (check headcount)"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "6 Competition 6 Marketing and Customers 6 Seasonal Nature of Business 7 Markets 7 Human Capital Management 7 Executive Officers of the Registrant 8 Governmental Regulation 9 Environmental and Occupational Health and Safety Matters 11 ITEM 1A. Risk Factors 16 ITEM 1B. Unresolved Staff Comments 28 ITEM 1C. Cybersecurity 28 ITEM 3. Legal Proceedings 29 ITEM 4. Mine Safety Disclosures 29 PART II ITEM 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities 30 Market for Co",
+    "Worth, Texas 76102. Our Code of Business Conduct and Ethics applies to all directors, officers and employees, including our President and Chief Executive Officer and Chief Financial Officer. The SEC maintains a website that contains reports, proxy and information statements and other information regarding issuers, including Range, that file electronically with the SEC. The public can obtain any document we file with the SEC at http://www.sec.gov . Our Business Strategy Our overarching business objective is to build stockholder value through returns-focused development of our natural gas",
+    "e Equity Ownership and Incentive Compensation Aligned with Our Stakeholders\u2019 Interests. We want our employees to think and act like business owners. To achieve this, we reward and encourage them through equity ownership in Range. All full-time employees are eligible to receive equity grants. As of December 31, 2025, our employees and directors owned equity securities in our benefit plans (vested and unvested) that had an aggregate market value of approximately $140.6 million. However, many employees and directors have Range stock ownership outside of our benefit plans, which would only further"
+   ],
+   "med_debug": [
+    "\u2022 have enterprise values, market capitalizations and total assets that place our Company near the median. 2026 PROXY STATEMENT 30 PROPOSAL 2: ADVISORY VOTE TO APPROVE EXECUTIVE COMPENSATION The Compensation Committee makes additions or deletions to the Compensation Peer Group typically in the last quarter of each calendar year, including, where appropriate, adjusting companies that were acquired or merged during the year. The chart below sets forth the Compensation Peer Group in 2025: 2025 Compens ation Peer Group Antero Resources Corporation Civitas Resources, Inc. Chord Ene",
+    "s granted in February 2024 have a performance end date of February 2027 with a target payout at the median performance compared to 17 peer companies (including the SPDR S&P Midcap 400 ETF and SPDR Oil & Gas Exploration & Production ETF). 2023 TSR-PSUs. The performance units granted in March 2023 had a performance end date of March 2026 with a target payout at the median performance compared to 11 peer companies (including the S&P 500 index). 2026 PROXY STATEMENT 38 PROPOSAL 2: ADVISORY VOTE TO APPROVE EXECUTIVE COMPENSATION 2022 TSR-PSUs. The performance units granted in February 202",
+    "ce units granted in March 2023 had a performance end date of March 2026 with a target payout at the median performance compared to 11 peer companies (including the S&P 500 index). 2026 PROXY STATEMENT 38 PROPOSAL 2: ADVISORY VOTE TO APPROVE EXECUTIVE COMPENSATION 2022 TSR-PSUs. The performance units granted in February 2022 had a performance end date of February 2025 with a target payout at the median performance compared to 11 peer companies (including the S&P 500 index). Our TSR resulted in a ranking of third as shown below, providing for a payout of 160% of target. 3-YEAR TSR AS O",
+    "ts granted in February 2022 had a performance end date of February 2025 with a target payout at the median performance compared to 11 peer companies (including the S&P 500 index). Our TSR resulted in a ranking of third as shown below, providing for a payout of 160% of target. 3-YEAR TSR AS OF FEBRUARY 2025 TABLE Performance-Based Internal Metrics Stock Units (\u201cPSUs-Internal Metrics\u201d). There were no performance-based internal metric grants issued in 2024 or 2025. In 2023, the Compensation Committee set performance based on two internal measures - Net Debt and Emissions Performance. The perf"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/315852/000119312526067292/rrc-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/315852/000119312526134699/rrc-20260325.htm"
+  },
+  {
    "ticker": "HE",
    "name": "Hawaiian Electric Industries",
    "problems": [
@@ -3415,7 +3794,8 @@
    "name": "TAL Education",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3480,7 +3860,8 @@
    "name": "Nice",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3516,7 +3897,8 @@
    "name": "Futu",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3595,6 +3977,24 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000015/nbix-20260415.htm"
   },
   {
+   "ticker": "DOC",
+   "name": "Healthpeak Properties",
+   "problems": [
+    "revenue per employee over $5M (check headcount)",
+    "fewer than 500 employees (check headcount)"
+   ],
+   "emp_snip": null,
+   "med_snip": "median employee was $124,450",
+   "emp_debug": [
+    "s associated with climate risk matters, see \u201cItem 1A, Risk Factors\u201d in this report. Social: See \u201c\u2014Human Capital Matters\u201d below. Governance: Our transparent corporate governance initiatives incorporate sustainability as a critical component in achieving our business objectives and properly managing risks. Our recent corporate impact highlights include: \u2022 Obtained 6 new LEED certifications, 14 new ENERGY STAR certifications, 135 ENERGY STAR recertifications, and 13 ENERGY STAR NextGen certifications in 2025 \u2022 Received a Green Star rating from the Global Real Estate Sustainability Bench",
+    "es, methodologies, and strategy, please visit our website at www.healthpeak.com/corporate-impact. Human Capital Matters Our employees represent our greatest asset, and as of December 31, 2025, we had 411 full-time employees. Our Board of Directors, through its Compensation and Human Capital Committee, retains oversight of human capital management, including corporate culture, talent acquisition, retention, employee satisfaction, engagement, and succession planning. We report on human capital matters at each regularly scheduled Board of Directors meeting and periodically throughout the year",
+    "egy, please visit our website at www.healthpeak.com/corporate-impact. Human Capital Matters Our employees represent our greatest asset, and as of December 31, 2025, we had 411 full-time employees. Our Board of Directors, through its Compensation and Human Capital Committee, retains oversight of human capital management, including corporate culture, talent acquisition, retention, employee satisfaction, engagement, and succession planning. We report on human capital matters at each regularly scheduled Board of Directors meeting and periodically throughout the year. The most significant human"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/765880/000162828026005044/peak-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/765880/000110465926027086/doc-20260430xdef14a.htm"
+  },
+  {
    "ticker": "SPB",
    "name": "Spectrum Brands",
    "problems": [
@@ -3650,7 +4050,8 @@
    "name": "Check Point Software Technologies",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3798,7 +4199,8 @@
    "name": "Brightstar Lottery",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3812,7 +4214,8 @@
    "name": "Pelagos Insurance Capital",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -3843,7 +4246,8 @@
    "name": "Algonquin Power & Utilities",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4267,7 +4671,8 @@
    "name": "Qiagen",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4298,7 +4703,8 @@
    "name": "Wix.com",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4356,7 +4762,8 @@
    "name": "FinVolution",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4387,7 +4794,8 @@
    "name": "Wise",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4508,7 +4916,8 @@
    "name": "Chagee",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4642,7 +5051,8 @@
    "name": "Mobility Global",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4784,7 +5194,8 @@
    "name": "Paysafe",
    "problems": [
     "employee count not found in 10-K",
-    "median pay not found in proxy"
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
    "emp_snip": null,
    "med_snip": null,
@@ -4809,6 +5220,23 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000014/svv-20260103.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1883313/000188331326000034/svv-20260427.htm"
+  },
+  {
+   "ticker": "FOR",
+   "name": "Forestar",
+   "problems": [
+    "fewer than 500 employees (check headcount)"
+   ],
+   "emp_snip": null,
+   "med_snip": "median employee and Mr. Oxley to bette r reflect our employee compensation practices. For fiscal 2025: \u2022 the total compensation of our median employee was $166,267",
+   "emp_debug": [
+    "particular fiscal quarter are not necessarily representative of the remainder of our fiscal year. Human Capital Resources People and Culture At September 30, 2026, we employed 408 employees, of whom 310 worked in our regional and divisional offices and 98 worked at our corporate office. In fiscal 2026, our total cost for employee compensation and benefits was $99.6 million. In addition to our employees, we also have a Shared Services Agreement with D.R. Horton whereby D.R. Horton employees provide us with certain administrative, compliance, operational and procurement services. We beli",
+    "iscal year. Human Capital Resources People and Culture At September 30, 2026, we employed 408 employees, of whom 310 worked in our regional and divisional offices and 98 worked at our corporate office. In fiscal 2026, our total cost for employee compensation and benefits was $99.6 million. In addition to our employees, we also have a Shared Services Agreement with D.R. Horton whereby D.R. Horton employees provide us with certain administrative, compliance, operational and procurement services. We believe the people who work for our company are our most important resources and are criti",
+    "l 2026, our total cost for employee compensation and benefits was $99.6 million. In addition to our employees, we also have a Shared Services Agreement with D.R. Horton whereby D.R. Horton employees provide us with certain administrative, compliance, operational and procurement services. We believe the people who work for our company are our most important resources and are critical to our continued success. We focus significant attention on attracting and retaining talented and experienced individuals to manage and support our operations. Our people are expected to exhibit and promote hones"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1406587/000162828026074699/for-20260930.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1406587/000162828025057287/for-20251216.htm"
   },
   {
    "ticker": "MTB",
