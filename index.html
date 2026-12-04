@@ -254,8 +254,6 @@
       <input id="q" type="search" placeholder="Type your company's name…" aria-label="Search companies">
       <label>Sort by
         <select id="sort" aria-label="Sort companies">
-          <option value="yearFT:desc">Per year, full-time: highest first</option>
-          <option value="yearFT:asc">Per year, full-time: lowest first</option>
           <option value="base:desc">Raise it can afford: highest first</option>
           <option value="base:asc">Raise it can afford: lowest first</option>
           <option value="ni:desc">Profit: highest first</option>
@@ -272,7 +270,6 @@
         <thead><tr>
           <th class="rank">#</th><th class="sort" data-k="name" data-d="asc" title="Sort by company name">Company<span class="arr"></span></th>
           <th class="num sort" data-k="base" data-d="desc" title="Sort by raise">Raise it can afford<span class="arr"></span></th>
-          <th class="num hide-sm sort" data-k="yearFT" data-d="desc" title="Sort by yearly amount">Per year, full-time<span class="arr"></span></th>
         </tr></thead>
         <tbody id="tbody"></tbody>
       </table>
@@ -398,7 +395,7 @@ const hr=n=>"$"+n.toFixed(2);
 const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 const SITE="https://gitda.info/", TOP=100;
-let ranked=[], showAll=false, sortKey="yearFT", sortDir="desc";
+let ranked=[], showAll=false, sortKey="base", sortDir="desc";
 function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})); }
 function sorted(){
   const k=sortKey, m=sortDir==="asc"?1:-1;
@@ -440,8 +437,7 @@ function renderTable(filter=""){
     <td class="rank">${i+1}</td>
     <td><strong>${esc(c.name)}</strong>${vbadge(c)}<br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
     <td class="num"><span class="ask">+${hr(c.base)}/hr</span></td>
-    <td class="num hide-sm">${money(c.yearFT)}</td>
-  </tr>`).join(""):`<tr><td colspan="4" style="padding:20px 8px">No company matches "${esc(filter)}" yet. <a href="#letter">Ask us to add it.</a></td></tr>`;
+  </tr>`).join(""):`<tr><td colspan="3" style="padding:20px 8px">No company matches "${esc(filter)}" yet. <a href="#letter">Ask us to add it.</a></td></tr>`;
 }
 document.getElementById("q").addEventListener("input",e=>renderTable(e.target.value));
 function init(list){
@@ -552,7 +548,7 @@ function showCompany(){
   const id=location.hash.slice(1), box=document.getElementById("company");
   const c=ranked.find(x=>x.id===id);
   if(!c){box.innerHTML="";return;}
-  const rank=ranked.slice().sort((a,b)=>b.yearFT-a.yearFT).indexOf(c)+1;
+  const rank=ranked.slice().sort((a,b)=>(b.base-a.base)||(b.raw-a.raw)).indexOf(c)+1;
   const template=!c.contact;
   
   box.innerHTML=`
