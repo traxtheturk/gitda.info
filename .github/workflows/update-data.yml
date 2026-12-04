@@ -9,6 +9,7 @@ on:
     paths:
       - "scripts/**"
       - "data/overrides.json"
+      - "data/verified.json"
       - ".github/workflows/update-data.yml"
 
 permissions:

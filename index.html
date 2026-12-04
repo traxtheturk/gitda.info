@@ -56,6 +56,8 @@
   .rank{color:var(--muted);width:32px}
   .ask{font-weight:800;color:var(--accent2);font-size:17px}
   .tick{color:#7fb3bd;font-size:13px}
+  .vb{display:inline-block;font:600 11px/1.6 system-ui,sans-serif;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;white-space:nowrap;vertical-align:2px}
+  .vb.ok{color:#8fdcae;border-color:rgba(143,220,174,.35)}
   .scroll{overflow-x:auto}
   .btn{display:inline-block;font:700 15px system-ui,sans-serif;background:var(--accent);color:#111;text-decoration:none;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;
        box-shadow:0 0 30px -6px rgba(235,169,78,.8);transition:transform .2s,box-shadow .2s}
@@ -276,7 +278,7 @@
       </table>
     </div>
     <div id="more"></div>
-    <p class="note">Tap a company to see its numbers and its letter.</p>
+    <p class="note">Tap a company to see its numbers and its letter. <span class="vb ok">✓ verified</span> means we checked every number by hand against the company's filings. We're hand-checking the rest now.</p>
     <div id="company" aria-live="polite"></div>
   </section>
 
@@ -420,6 +422,11 @@ document.querySelectorAll("th.sort").forEach(th=>th.addEventListener("click",()=
   const k=th.dataset.k; setSort(k, k===sortKey ? (sortDir==="asc"?"desc":"asc") : th.dataset.d);
 }));
 
+function vbadge(c){
+  return c.verified
+    ? `<span class="vb ok" title="Every number checked by hand against the filings on ${esc(c.verified)}">✓ verified</span>`
+    : `<span class="vb" title="Read automatically from the filings; hand check in progress">not yet verified</span>`;
+}
 function renderTable(filter=""){
   const f=filter.trim().toLowerCase();
   let rows=sorted().map((c,i)=>({c,i})).filter(({c})=>!f||c.name.toLowerCase().includes(f)||(c.ticker||"").toLowerCase()===f);
@@ -430,7 +437,7 @@ function renderTable(filter=""){
   document.getElementById("tbody").innerHTML=rows.length?rows.map(({c,i})=>`
   <tr class="row" onclick="location.hash='${c.id}'">
     <td class="rank">${i+1}</td>
-    <td><strong>${esc(c.name)}</strong><br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
+    <td><strong>${esc(c.name)}</strong>${vbadge(c)}<br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
     <td class="num"><span class="ask">+${hr(c.base)}/hr</span></td>
     <td class="num hide-sm">${money(c.yearFT)}</td>
   </tr>`).join(""):`<tr><td colspan="4" style="padding:20px 8px">No company matches "${esc(filter)}" yet. <a href="#letter">Ask us to add it.</a></td></tr>`;
@@ -544,11 +551,14 @@ function showCompany(){
   const id=location.hash.slice(1), box=document.getElementById("company");
   const c=ranked.find(x=>x.id===id);
   if(!c){box.innerHTML="";return;}
-  const rank=ranked.indexOf(c)+1;
+  const rank=ranked.slice().sort((a,b)=>b.yearFT-a.yearFT).indexOf(c)+1;
   const template=!c.contact;
   
   box.innerHTML=`
-    <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span></h2>
+    <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span>${vbadge(c)}</h2>
+    <p class="note">${c.verified
+      ? "✓ Every number below was checked by hand against "+esc(c.name)+"'s own filings ("+esc(c.verified)+"). The sources are at the bottom."
+      : "These numbers were read automatically from "+esc(c.name)+"'s filings and haven't been hand-checked yet. Check the sources at the bottom before sharing."}</p>
     <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong>${c.bonus>0?`, plus about ${hr(c.bonus)}/hr more as quarterly bonuses`:""} for every eligible ${esc(c.team.replace(/s$/,""))}. That's about ${money(c.yearFT)} a year for a full-timer. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
     <div class="card" style="padding:8px 16px">
       <table>
@@ -573,7 +583,7 @@ function showCompany(){
     ${letterHTML(c)}
     <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
     <h3>Sources</h3>
-    <ul class="sources">${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
+    <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
   box.scrollIntoView({behavior:"smooth"});
 }
 function printLetter(){document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}

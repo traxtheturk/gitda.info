@@ -35,6 +35,7 @@ VER = 6  # bump when the extractors change, so cached filings are re-read
 CACHE = os.path.join(DATA, "cache.json")
 REVIEW = os.path.join(DATA, "review.json")
 OVERRIDES = os.path.join(DATA, "overrides.json")
+VERIFIED = os.path.join(DATA, "verified.json")  # hand checks: {ticker: {date, ni, emp, med, emp_quote, med_quote}}
 
 UA = os.environ.get("SEC_USER_AGENT", "gitda.info data pipeline admin@gitda.info")
 TOP_N = int(os.environ.get("TOP_N", "1000"))
@@ -176,6 +177,7 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     cache = load(CACHE, {})
     overrides = load(OVERRIDES, {})
+    verified = load(VERIFIED, {})
     year = dt.date.today().year
     years = [year - 2, year - 1]
 
@@ -287,6 +289,11 @@ def main():
         if c.get("tenk_url"):
             rec["sources"].append([f"Annual report (10-K, filed {c['tenk_date']}): about {emp:,} {rec['team']}" if emp
                                    else f"Annual report (10-K, filed {c['tenk_date']})", c["tenk_url"]])
+        # hand check: only counts while the published numbers still match what was checked
+        v = verified.get(ticker)
+        if v and v.get("emp") == emp and v.get("med") == med and abs(v.get("ni", -1) - ni_m) < 0.6:
+            rec["verified"] = v["date"]
+            rec["checks"] = [q for q in (v.get("emp_quote"), v.get("med_quote")) if q]
         for k in ("extra", "contact", "committee", "unionized"):
             if k in ov:
                 rec[k] = ov[k]
