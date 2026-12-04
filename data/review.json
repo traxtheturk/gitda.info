@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-04",
- "count": 313,
+ "count": 312,
  "companies": [
   {
    "ticker": "MCK",
@@ -31,19 +31,6 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1140859/000162828026003061/cor-20260122.htm"
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "problems": [
-    "revenue per employee over $5M (check headcount)"
-   ],
-   "emp_snip": "Human Capital Management As of the end of fiscal year 2026, we had approximately 42,000 employees in 38 countries; 31,000 were engaged in",
-   "med_snip": "median employee\u2019s total compensation for Fiscal 2026 was $282,050",
-   "emp_debug": null,
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
   },
   {
    "ticker": "CVX",
