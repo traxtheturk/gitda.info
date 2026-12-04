@@ -44,5 +44,8 @@
   },
   "MCD": {
     "name": "McDonald's"
+  },
+  "TDAY": {
+    "emp": 9500
   }
 }
