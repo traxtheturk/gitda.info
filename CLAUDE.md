@@ -23,6 +23,6 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - Cost of the raise and bonus = net income × 2/3, shown next to cash paid to shareholders (dividends + buybacks, same fiscal year, from the 10-K cash flow statement)
 
 ## Rules
-- Only the Tractor Supply letter is signed with a real committee and contact; other letters are templates with fill-in blanks. Never put the organizer's contact on another company's letter.
+- Every letter is a template with fill-in blanks for the committee name and contact. Don't put anyone's name, phone number or other contact details on the site or in a letter.
 - Every number on the site must link to its source filing.
 - Changes to `main` go live in about a minute.

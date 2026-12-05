@@ -2,8 +2,6 @@
   "_readme": "Hand corrections keyed by ticker. Any field here wins over what the pipeline extracts: name, emp, med, team, extra, contact, committee, unionized, exclude.",
   "TSCO": {
     "team": "team members",
-    "contact": "Text (307) 240-9822.",
-    "committee": "The Tractor Supply Workers Organizing Committee",
     "extra": [
       [
         "Median team member pay in 2025: $24,376 a year.",
