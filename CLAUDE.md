@@ -18,7 +18,7 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - Hours = employees × 1,500
 - Full raise/hr = (net income × 2/3) ÷ (hours × 1.08 × 0.76)
 - Ceiling = median annual pay ÷ 1,500; base raise = min(full raise, ceiling)
-- Bonus per employee per year = (full raise − ceiling) × 1,500 (the leftover pool split equally), paid quarterly
+- Quarterly bonus per employee = (full raise − ceiling) × 1,500 ÷ 4 (the leftover pool split equally)
 - Company keeps net income ÷ 3
 - Cost of the raise and bonus = net income × 2/3, shown next to cash paid to shareholders (dividends + buybacks, same fiscal year, from the 10-K cash flow statement)
 
