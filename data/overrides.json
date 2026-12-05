@@ -360,7 +360,8 @@
   },
   "VICI": {
     "emp": 28,
-    "med": 468119
+    "med": 468119,
+    "exclude": true
   },
   "ATH-PA": {
     "emp": 1970,
