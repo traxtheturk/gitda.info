@@ -292,7 +292,7 @@
         <li><strong>Workers' share.</strong> Two-thirds of the profit goes toward raises. One-third stays with the company.</li>
         <li><strong>Taxes.</strong> Raises add about 8% in payroll taxes but lower the company's income tax (24%). Each $1 of raise costs about 82¢ of profit.</li>
         <li><strong>Divide.</strong> <span class="formula">Raise per hour = (profit × ⅔) ÷ (hours × 0.82)</span></li>
-        <li><strong>A ceiling.</strong> The permanent raise can't be more than the company's own median hourly pay (median yearly pay from its proxy statement ÷ 1,500), so pay at most doubles. Anything above that is paid as a bonus.</li>
+        <li><strong>A ceiling.</strong> The permanent raise can't be more than the company's own median hourly pay (median yearly pay from its proxy statement ÷ 1,500), so pay at most doubles. Anything above that is split equally among all employees as a yearly bonus, paid after each earnings report.</li>
         <li><strong>Growth bonus.</strong> If profits rise later, workers' share of the increase is paid as a bonus after each earnings report.</li>
       </ol>
       <p class="note">These are estimates from public figures, and every number links to its source. The raise is an opening ask for bargaining, not a promise of what a company will agree to.</p>
@@ -375,14 +375,15 @@ const COMPANIES = [
 const HOURS=1500, SHARE=2/3, COST=1.08*(1-0.24);
 /* Ceiling: base raise can't exceed the median employee's hourly pay
    (median annual pay from the proxy statement ÷ 1,500 hours).
-   Anything above the ceiling is paid as a profit-sharing bonus.     */
+   Anything above the ceiling is split equally per employee as a yearly bonus. */
 function calc(ni,emp,med){
   const hours=emp*HOURS, pool=ni*1e6*SHARE;
   const raw=pool/(hours*COST);
   const ceiling=med?med/HOURS:Infinity;
   const baseRaw=Math.min(raw,ceiling), bonusRaw=Math.max(0,raw-ceiling);
   const q=x=>Math.round(x*4)/4;
-  return {hours, raw, ceiling, base:q(baseRaw), bonus:q(bonusRaw), ask:q(raw),
+  const bonusYear=Math.round(bonusRaw*HOURS/100)*100;   // per employee, per year: (bonus pool) ÷ employees
+  return {hours, raw, ceiling, base:q(baseRaw), bonus:bonusYear, bonusQ:Math.round(bonusYear/400)*100, baseFT:q(baseRaw)*2000, ask:q(raw),
           yearFT:raw*2000, kept:ni/3, perEmp:ni*1e6/emp};
 }
 const money=n=>"$"+n.toLocaleString("en-US",{maximumFractionDigits:0});
@@ -473,7 +474,7 @@ function letterHTML(c){
     <h3>What we're asking for</h3>
     <p><strong>${hr(c.base)} more per hour, added to every eligible ${esc(c.team.replace(/s$/,""))}'s current base wage.</strong></p>
     <p>If you make $${ex1}.00 now, you'd make ${hr(ex1+c.base)}. If you make $${ex2}.00, you'd make ${hr(ex2+c.base)}.</p>
-    ${c.bonus>0?`<p><strong>Plus about ${hr(c.bonus)} per hour more, paid as a bonus after each earnings report</strong>, rising and falling with the company's profits.</p>`:`<p><strong>Plus a share of future growth:</strong> if profits rise, the extra is paid to us as a bonus after each earnings report.</p>`}
+    ${c.bonus>0?`<p><strong>Plus a bonus of about ${money(c.bonus)} a year for each of us</strong> (about ${money(c.bonusQ)} after each quarterly earnings report), rising and falling with the company's profits.</p>`:`<p><strong>Plus a share of future growth:</strong> if profits rise, the extra is paid to us as a bonus after each earnings report.</p>`}
     <p>By our estimate, this would cost about ${big(c.cost)} a year${c.payout?`, compared with the ${big(c.payout)} paid to shareholders`:""}. ${esc(c.name)} would still keep about <strong>${big(c.kept)} in profit every year</strong>, one-third of what it makes today.</p>
     <p>We're not asking the company to stop being profitable. We're asking for a fairer split of what we help earn.</p>
     <h3>Your rights</h3>
@@ -509,7 +510,7 @@ function letterText(c){
   (c.extra||[]).forEach(([b,r])=>L.push("- "+(b+r).replace(/\.$/,"")));
   L.push("","WHAT WE'RE ASKING FOR",
   `${hr(c.base)} more per hour, added to every eligible ${team1}'s current base wage. If you make $15.00 now, you'd make ${hr(15+c.base)}.`,
-  c.bonus>0?`Plus about ${hr(c.bonus)} per hour more as a bonus after each earnings report.`:`Plus a share of future growth, paid as a bonus if profits rise.`,
+  c.bonus>0?`Plus a bonus of about ${money(c.bonus)} a year for each of us (about ${money(c.bonusQ)} after each quarterly earnings report).`:`Plus a share of future growth, paid as a bonus if profits rise.`,
   `This would cost about ${big(c.cost)} a year${c.payout?`, compared with the ${big(c.payout)} paid to shareholders`:""}. ${c.name} would still keep about ${big(c.kept)} in profit every year.`,"",
   "YOUR RIGHTS",
   "Federal law protects your right to talk with coworkers about pay and to form or join a union. Your employer can't fire, punish, threaten or question you for it.","",
@@ -556,7 +557,7 @@ function showCompany(){
   
   box.innerHTML=`
     <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span>${vbadge(c)}</h2>
-    <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong>${c.bonus>0?`, plus about ${hr(c.bonus)}/hr more as quarterly bonuses`:""} for every eligible ${esc(c.team.replace(/s$/,""))}. That's about ${money(c.yearFT)} a year for a full-timer. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
+    <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong> for every eligible ${esc(c.team.replace(/s$/,""))}, about ${money(c.baseFT)} more a year for a full-timer${c.bonus>0?`, plus a bonus of about ${money(c.bonus)} a year per employee`:""}. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
     ${c.payout?`<p><strong>Paid to shareholders: ${big(c.payout)}</strong> in the ${esc(c.fy.split(" (")[0])} (${payoutParts(c)}). The raise and bonus above would cost about ${big(c.cost)} a year.</p>`:""}
     <div class="card" style="padding:8px 16px">
       <table>
@@ -568,7 +569,7 @@ function showCompany(){
         <tr><td>Full raise per hour: ${big(c.ni*SHARE)} ÷ (${(c.hours/1e6).toFixed(1)}M hrs × 0.82)</td><td class="num">${hr(c.raw)}</td></tr>
         <tr><td>Ceiling: median pay ${money(c.med)} (${esc(c.medYear)}) ÷ 1,500 hrs</td><td class="num">${hr(c.ceiling)}</td></tr>
         <tr><td><strong>Base raise</strong> (permanent)</td><td class="num"><strong>+${hr(c.base)}/hr</strong></td></tr>
-        <tr><td><strong>Bonus</strong> (after each earnings report)</td><td class="num"><strong>${c.bonus>0?"+"+hr(c.bonus)+"/hr":"Only if profits grow"}</strong></td></tr>
+        <tr><td><strong>Bonus</strong> (what is left above the ceiling, split equally)</td><td class="num"><strong>${c.bonus>0?money(c.bonus)+" a year per employee":"Only if profits grow"}</strong></td></tr>
         <tr><td><strong>Profit the company keeps</strong></td><td class="num"><strong>${big(c.kept)}</strong></td></tr>
       </table>
     </div>
@@ -592,7 +593,7 @@ if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
 function quick(){
   const ni=parseFloat(document.getElementById("cni").value)||0, emp=parseFloat(document.getElementById("cemp").value)||1, med=parseFloat(document.getElementById("cmed").value)||0;
   const r=calc(ni,emp,med);
-  document.getElementById("cout").innerHTML=`<strong style="font-size:22px;display:block">+${hr(r.base)}/hr base${r.bonus>0?` + ${hr(r.bonus)}/hr bonus`:""}</strong>About ${money(r.yearFT)} a year for a full-timer · profit per employee ${money(r.perEmp)} · the company keeps ${big(r.kept)} a year`;
+  document.getElementById("cout").innerHTML=`<strong style="font-size:22px;display:block">+${hr(r.base)}/hr base${r.bonus>0?` + ${money(r.bonus)} yearly bonus per employee`:""}</strong>About ${money(r.baseFT)} more a year in base pay for a full-timer · profit per employee ${money(r.perEmp)} · the company keeps ${big(r.kept)} a year`;
 }
 ["cni","cemp","cmed"].forEach(id=>document.getElementById(id).addEventListener("input",quick)); quick();
 
