@@ -177,6 +177,27 @@ def ni_from_10k(cik):
     return best[1] if best else None
 
 
+PAY_VER = 1  # bump to re-read dividends and buybacks
+DIV_CONCEPTS = ("PaymentsOfDividendsCommonStock", "PaymentsOfDividends")
+BUY_CONCEPTS = ("PaymentsForRepurchaseOfCommonStock", "PaymentsForRepurchaseOfEquity")
+
+
+def annual_value(cik, concepts, end):
+    """Full-year value from the 10-K's cash flow statement for the fiscal year ending `end`."""
+    for concept in concepts:
+        d = get_json(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{int(cik):010d}/us-gaap/{concept}.json")
+        best = None
+        for f in ((d or {}).get("units") or {}).get("USD", []):
+            if f.get("form") not in ANNUAL_FORMS or not f.get("start") or f.get("end") != end:
+                continue
+            days = (dt.date.fromisoformat(f["end"]) - dt.date.fromisoformat(f["start"])).days
+            if 330 <= days <= 380 and (best is None or f.get("filed", "") > best.get("filed", "")):
+                best = f
+        if best:
+            return {"val": best["val"], "accn": best["accn"], "concept": concept}
+    return None
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     cache = load(CACHE, {})
@@ -243,6 +264,10 @@ def main():
             c.update(ni_for=tenk["acc"], ni_ver=NI_VER, ni_10k=got)
         if c.get("ni_10k"):
             ni[cik] = c["ni_10k"]
+            end = c["ni_10k"]["end"]
+            if c.get("pay_for") != end or c.get("pay_ver") != PAY_VER:
+                c.update(pay_for=end, pay_ver=PAY_VER,
+                         div=annual_value(cik, DIV_CONCEPTS, end), buy=annual_value(cik, BUY_CONCEPTS, end))
         elif cik in ni:
             ni[cik] = dict(ni[cik], unchecked=True)
         if ni[cik]["val"] <= 0:
@@ -297,6 +322,13 @@ def main():
                          (c["tenk_url"] if c.get("tenk_url") and ni[cik].get("accn", "").replace("-", "") in c["tenk_url"].replace("-", "")
                           else f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={int(cik)}&type=10-K")]],
         }
+        # cash sent to shareholders in the same fiscal year (cash flow statement)
+        ni_url = rec["sources"][0][1]
+        for key, label in (("div", "dividends paid"), ("buy", "stock buybacks")):
+            x = c.get(key) if c.get("pay_for") == ni[cik]["end"] else None
+            if x and x["val"] > 0:
+                rec[key] = round(x["val"] / 1e6, 1)
+                rec["sources"].append([f"SEC financial data: {label} ${rec[key]:,.0f} million ({fy_label(ni[cik]['end'])})", ni_url])
         if c.get("tenk_url"):
             rec["sources"].append([f"Annual report (10-K, filed {c['tenk_date']}): about {emp:,} {rec['team']}" if emp
                                    else f"Annual report (10-K, filed {c['tenk_date']})", c["tenk_url"]])

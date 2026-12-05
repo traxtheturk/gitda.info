@@ -251,6 +251,7 @@
         <select id="sort" aria-label="Sort companies">
           <option value="base:desc">Raise it can afford: highest first</option>
           <option value="base:asc">Raise it can afford: lowest first</option>
+          <option value="payout:desc">Paid to shareholders: highest first</option>
           <option value="ni:desc">Profit: highest first</option>
           <option value="ni:asc">Profit: lowest first</option>
           <option value="emp:desc">Employees: most first</option>
@@ -391,7 +392,12 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&qu
 
 const SITE="https://gitda.info/", TOP=100;
 let ranked=[], showAll=false, sortKey="base", sortDir="desc";
-function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med)})); }
+function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med),payout:(c.div||0)+(c.buy||0),cost:c.ni*SHARE})); }
+// "$9.1 billion in dividends and $20 billion in stock buybacks"
+function payoutParts(c){
+  const p=[]; if(c.div) p.push(big(c.div)+" in dividends"); if(c.buy) p.push(big(c.buy)+" in stock buybacks");
+  return p.join(" and ");
+}
 function sorted(){
   const k=sortKey, m=sortDir==="asc"?1:-1;
   return ranked.slice().sort((a,b)=>{
@@ -460,6 +466,7 @@ function letterHTML(c){
       <li><strong>Profit in ${esc(c.fy.split(" (")[0])}: ${big(c.ni)}.</strong></li>
       <li><strong>About ${c.emp.toLocaleString()} of us</strong> work here.</li>
       <li><strong>That's about ${money(c.perEmp)} in profit for every employee.</strong></li>
+      ${c.payout?`<li><strong>It paid ${big(c.payout)} to shareholders</strong> that year: ${payoutParts(c)}.</li>`:""}
       ${extras}
     </ul>
     <p>The company is healthy. The money is there.</p>
@@ -467,7 +474,7 @@ function letterHTML(c){
     <p><strong>${hr(c.base)} more per hour, added to every eligible ${esc(c.team.replace(/s$/,""))}'s current base wage.</strong></p>
     <p>If you make $${ex1}.00 now, you'd make ${hr(ex1+c.base)}. If you make $${ex2}.00, you'd make ${hr(ex2+c.base)}.</p>
     ${c.bonus>0?`<p><strong>Plus about ${hr(c.bonus)} per hour more, paid as a bonus after each earnings report</strong>, rising and falling with the company's profits.</p>`:`<p><strong>Plus a share of future growth:</strong> if profits rise, the extra is paid to us as a bonus after each earnings report.</p>`}
-    <p>By our estimate, ${esc(c.name)} would still keep about <strong>${big(c.kept)} in profit every year</strong>, one-third of what it makes today.</p>
+    <p>By our estimate, this would cost about ${big(c.cost)} a year${c.payout?`, compared with the ${big(c.payout)} paid to shareholders`:""}. ${esc(c.name)} would still keep about <strong>${big(c.kept)} in profit every year</strong>, one-third of what it makes today.</p>
     <p>We're not asking the company to stop being profitable. We're asking for a fairer split of what we help earn.</p>
     <h3>Your rights</h3>
     <p>Federal law (the National Labor Relations Act) protects your right to talk with coworkers about pay and to form or join a union. That's true even before a union exists.</p>
@@ -498,11 +505,12 @@ function letterText(c){
   `- Profit in ${c.fy.split(" (")[0]}: ${big(c.ni)}`,
   `- About ${c.emp.toLocaleString()} of us work here`,
   `- That's about ${money(c.perEmp)} in profit for every employee`);
+  if(c.payout) L.push(`- It paid ${big(c.payout)} to shareholders that year: ${payoutParts(c)}`);
   (c.extra||[]).forEach(([b,r])=>L.push("- "+(b+r).replace(/\.$/,"")));
   L.push("","WHAT WE'RE ASKING FOR",
   `${hr(c.base)} more per hour, added to every eligible ${team1}'s current base wage. If you make $15.00 now, you'd make ${hr(15+c.base)}.`,
   c.bonus>0?`Plus about ${hr(c.bonus)} per hour more as a bonus after each earnings report.`:`Plus a share of future growth, paid as a bonus if profits rise.`,
-  `${c.name} would still keep about ${big(c.kept)} in profit every year.`,"",
+  `This would cost about ${big(c.cost)} a year${c.payout?`, compared with the ${big(c.payout)} paid to shareholders`:""}. ${c.name} would still keep about ${big(c.kept)} in profit every year.`,"",
   "YOUR RIGHTS",
   "Federal law protects your right to talk with coworkers about pay and to form or join a union. Your employer can't fire, punish, threaten or question you for it.","",
   `See the math: ${SITE}#${c.id}`,"",
@@ -549,6 +557,7 @@ function showCompany(){
   box.innerHTML=`
     <h2>${esc(c.name)} <span class="tick" style="font-size:16px;font-weight:500">· ranked #${rank} of ${ranked.length}</span>${vbadge(c)}</h2>
     <p><strong>The ask: +${hr(c.base)} per hour in base pay</strong>${c.bonus>0?`, plus about ${hr(c.bonus)}/hr more as quarterly bonuses`:""} for every eligible ${esc(c.team.replace(/s$/,""))}. That's about ${money(c.yearFT)} a year for a full-timer. Even then, ${esc(c.name)} keeps about ${big(c.kept)} a year in profit.</p>
+    ${c.payout?`<p><strong>Paid to shareholders: ${big(c.payout)}</strong> in the ${esc(c.fy.split(" (")[0])} (${payoutParts(c)}). The raise and bonus above would cost about ${big(c.cost)} a year.</p>`:""}
     <div class="card" style="padding:8px 16px">
       <table>
         <tr><td>Net income, ${esc(c.fy)}</td><td class="num">${big(c.ni)}</td></tr>

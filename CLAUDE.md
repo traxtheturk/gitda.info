@@ -19,6 +19,7 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - Full raise/hr = (net income × 2/3) ÷ (hours × 1.08 × 0.76)
 - Ceiling = median annual pay ÷ 1,500; base raise = min(full raise, ceiling); the rest is a bonus
 - Company keeps net income ÷ 3
+- Cost of the raise and bonus = net income × 2/3, shown next to cash paid to shareholders (dividends + buybacks, same fiscal year, from the 10-K cash flow statement)
 
 ## Rules
 - Only the Tractor Supply letter is signed with a real committee and contact; other letters are templates with fill-in blanks. Never put the organizer's contact on another company's letter.
