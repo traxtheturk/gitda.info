@@ -65,6 +65,27 @@
   .vb{display:inline-block;font:600 11px/1.6 system-ui,sans-serif;padding:0 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;white-space:nowrap;vertical-align:2px}
   .vb.ok{color:#8fdcae;border-color:rgba(143,220,174,.35)}
   .scroll{overflow-x:auto}
+  .lbl{display:none}
+  @media (max-width:640px){
+    /* phone: each company is its own card, like a feed */
+    .card.scroll{background:none;border:0;box-shadow:none;padding:0!important;overflow:visible;backdrop-filter:none;-webkit-backdrop-filter:none}
+    .card.scroll table, .card.scroll tbody{display:block}
+    .card.scroll thead{display:none}
+    tr.row{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:baseline;
+           background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 0 12px}
+    tr.row:hover td{background:none}
+    tr.row td{display:block;border:0;padding:0}
+    tr.row .rank{width:auto;font:700 13px system-ui,sans-serif}
+    tr.row td:nth-child(2){font-size:18px;line-height:1.35}
+    tr.row td:nth-child(2) .tick{display:block;margin-top:4px;font-size:13.5px}
+    tr.row td.num{grid-column:1/-1;text-align:left;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+    tr.row .lbl{display:block;font:600 11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:2px}
+    tr.row .ask{font-size:30px;line-height:1.1}
+    .tools{flex-direction:column!important;align-items:stretch!important}
+    .tools #q{flex:none!important}
+    .tools label{justify-content:space-between;white-space:nowrap}
+    #sort{flex:1;min-width:0;width:100%}
+  }
   .btn{display:inline-block;font:700 15px system-ui,sans-serif;background:var(--accent);color:#111;text-decoration:none;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;
        box-shadow:0 0 30px -6px rgba(235,169,78,.8);transition:transform .2s,box-shadow .2s}
   .btn:hover{transform:translateY(-2px);box-shadow:0 0 44px -4px rgba(235,169,78,.95)}
@@ -419,8 +440,8 @@ function renderTable(filter=""){
   <tr class="row" onclick="location.hash='${c.id}'">
     <td class="rank">${i+1}</td>
     <td><strong>${esc(c.name)}</strong>${vbadge(c)}<br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
-    <td class="num"><span class="ask">+${hr(c.base)}/hr</span></td>
-  </tr>`).join(""):`<tr><td colspan="3" style="padding:20px 8px">No company matches "${esc(filter)}" yet. <a href="#letter">Ask us to add it.</a></td></tr>`;
+    <td class="num"><span class="lbl">Raise it can afford</span><span class="ask">+${hr(c.base)}/hr</span></td>
+  </tr>`).join(""):`<tr><td colspan="3" style="padding:20px 8px">No company matches "${esc(filter)}" yet.</td></tr>`;
 }
 document.getElementById("q").addEventListener("input",e=>renderTable(e.target.value));
 function init(list){
@@ -590,7 +611,7 @@ function quick(){
 (function(){
   const hdr=document.querySelector("header.top"), stage=document.querySelector(".stage");
   const layers=[...document.querySelectorAll(".land g[data-depth]")];
-  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduce=matchMedia("(prefers-reduced-motion: reduce), (max-width: 760px), (hover: none)").matches;
   let mx=0,my=0,sy=0,ticking=false;
   function paint(){
     ticking=false;
