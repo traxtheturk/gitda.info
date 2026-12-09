@@ -2,7 +2,7 @@ name: Update company data
 
 on:
   schedule:
-    - cron: "17 7 4 * *"      # monthly, on the 4th
+    - cron: "17 7 * * 6"      # weekly: Saturdays 07:17 UTC (2:17 a.m. Eastern), after the week's filings
   workflow_dispatch: {}        # "Run workflow" button on the Actions tab
   push:
     branches: [main]

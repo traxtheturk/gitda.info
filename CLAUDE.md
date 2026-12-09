@@ -12,7 +12,7 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - `data/verified.json` — hand checks keyed by ticker (date, ni, emp, med, quotes). A company shows "✓ verified" only while its published numbers still match what was checked; otherwise "not yet verified".
 - `data/cache.json` — filing cache so monthly runs only download new filings.
 - `data/review.json` — companies left out because something wasn't found; check these by hand and add overrides.
-- `.github/workflows/update-data.yml` — runs the pipeline monthly, on manual dispatch, and when scripts or overrides change; commits the results.
+- `.github/workflows/update-data.yml` — runs the pipeline every Saturday, on manual dispatch, and when scripts or overrides change; commits the results.
 
 ## The formula (keep site text and code in sync)
 - Hours = employees × 1,500
