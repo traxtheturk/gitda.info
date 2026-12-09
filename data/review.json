@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-09",
  "count": 68,
  "companies": [
   {
@@ -450,21 +450,6 @@
    "proxy": null
   },
   {
-   "ticker": "DOX",
-   "name": "Amdocs",
-   "problems": [
-    "employee count not found in 10-K",
-    "median pay not found in proxy",
-    "net income not found in the 10-K's own data"
-   ],
-   "emp_snip": null,
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": null,
-   "tenk": null,
-   "proxy": null
-  },
-  {
    "ticker": "ARM",
    "name": "Arm",
    "problems": [
@@ -518,6 +503,21 @@
   {
    "ticker": "ARCO",
    "name": "Arcos Dorados",
+   "problems": [
+    "employee count not found in 10-K",
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": null,
+   "proxy": null
+  },
+  {
+   "ticker": "DOX",
+   "name": "Amdocs",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy",
