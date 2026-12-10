@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "count": 68,
+ "updated": "2026-12-10",
+ "count": 71,
  "companies": [
   {
    "ticker": "BABA",
@@ -46,6 +46,19 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "h new talent through acquisitions. As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on",
+   "med_snip": "median associate, other than our CEO, was $32,046",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/ferg-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000016/ferg-20260315.htm"
   },
   {
    "ticker": "JBL",
@@ -361,7 +374,8 @@
    "ticker": "ANG-PD",
    "name": "American National",
    "problems": [
-    "employee count not found in 10-K"
+    "employee count not found in 10-K",
+    "median pay is older than the latest proxy cycle"
    ],
    "emp_snip": null,
    "med_snip": "median employee. Using this methodology, our median employee\u2019s 2022 total compensation was $107,670",
@@ -557,6 +571,24 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "HUBG",
+   "name": "Hub Group",
+   "problems": [
+    "median pay is older than the latest proxy cycle"
+   ],
+   "emp_snip": "ide their services in our warehouse operations. As of December 31, 2024, we had approximately 6,500 employees, which included approximately 3,200 dri",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "hodology described below. \u2022 In 2024, the annual total compensation of the employee identified at median of our company (other than our CEO), was $73,745; and \u2022 the annual total compensation of the CEO during 2023 for purposes of determining the CEO Pay Ratio was $3,964,450, as set forth in the Summary Compensation Table. Based on this information, for 2024, the ratio of the annual total compensation of our CEO to the median of the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees,",
+    "Based on this information, for 2024, the ratio of the annual total compensation of our CEO to the median of the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after",
+    "the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after excluding, pursuant to SEC rules, 90 employees who work in Canada, Mexico or India, and employees who work fo",
+    "al compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after excluding, pursuant to SEC rules, 90 employees who work in Canada, Mexico or India, and employees who work for the EASO joint venture business, which the Company formed in 2024; and \u2022 the median employee\u2019s annual total compensatio"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/940942/000114036125012045/ny20037326x1_def14a.htm"
   },
   {
    "ticker": "SOLS",
@@ -949,6 +981,19 @@
    ],
    "tenk": "https://www.sec.gov/Archives/edgar/data/1465128/000146512826000009/stwd-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1465128/000114036126009388/ny20063510x1_def14a.htm"
+  },
+  {
+   "ticker": "SGU",
+   "name": "Star Group",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "ws from supervisors, and management training. As of September 30, 2026, we had 2,890 employees, of whom 881 were office, clerical and",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1002590/000119312526489707/sgu-20260930.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1002590/000119312517285783/d421777ddef14a.htm"
   },
   {
    "ticker": "AMRC",
