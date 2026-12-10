@@ -259,7 +259,10 @@ def main():
                      med=hit[0] if hit else None, med_snip=hit[1] if hit else None)
 
         # profit straight from the 10-K, refreshed whenever a new 10-K appears
-        if tenk and (c.get("ni_for") != tenk["acc"] or c.get("ni_ver") != NI_VER):
+        def ni_current(x):
+            return bool(x) and tenk and (dt.date.fromisoformat(tenk["date"]) - dt.date.fromisoformat(x["end"])).days <= 200
+        if tenk and (c.get("ni_for") != tenk["acc"] or c.get("ni_ver") != NI_VER or not ni_current(c.get("ni_10k"))):
+            # the SEC's data feed can lag a new filing by days, so keep retrying until the year matches
             got = ni_from_10k(cik)
             c.update(ni_for=tenk["acc"], ni_ver=NI_VER, ni_10k=got)
         if c.get("ni_10k"):
@@ -286,10 +289,15 @@ def main():
                 print(f"   AI error for {ticker}: {e}", flush=True)
         name = ov.get("name") or clean_name(title)
         # verified AI reading first, then the pattern reading
-        emp = ov.get("emp") or (c.get("ai_emp") if c.get("ai_emp_ok") else None) or c.get("emp")
-        med = ov.get("med") or (c.get("ai_med") if c.get("ai_med_ok") else None) or c.get("med")
-        emp_how = "override" if ov.get("emp") else ("ai" if c.get("ai_emp_ok") else ("pattern" if c.get("emp") else None))
-        med_how = "override" if ov.get("med") else ("ai" if c.get("ai_med_ok") else ("pattern" if c.get("med") else None))
+        # a hand correction is tied to the filing it was read from; a newer filing replaces it
+        ov_emp = ov.get("emp") if ov.get("emp_for") in (None, c.get("tenk_acc")) else None
+        ov_med = ov.get("med") if ov.get("med_for") in (None, c.get("proxy_acc"), c.get("tenk_acc")) else None
+        if not ov_med:
+            ov = {k: v for k, v in ov.items() if k not in ("med_src", "med_year")}
+        emp = ov_emp or (c.get("ai_emp") if c.get("ai_emp_ok") else None) or c.get("emp")
+        med = ov_med or (c.get("ai_med") if c.get("ai_med_ok") else None) or c.get("med")
+        emp_how = "override" if ov_emp else ("ai" if c.get("ai_emp_ok") else ("pattern" if c.get("emp") else None))
+        med_how = "override" if ov_med else ("ai" if c.get("ai_med_ok") else ("pattern" if c.get("med") else None))
         ni_m = round(ni[cik]["val"] / 1e6, 1)
         problems = []
         if not emp:
@@ -298,6 +306,8 @@ def main():
             problems.append("median pay not found in proxy")
         if c.get("tenk_date") and (dt.date.fromisoformat(c["tenk_date"]) - dt.date.fromisoformat(ni[cik]["end"])).days > 200:
             problems.append("net income is older than the latest 10-K")
+        if not ov_med and c.get("proxy_date") and (dt.date.today() - dt.date.fromisoformat(c["proxy_date"])).days > 600:
+            problems.append("median pay is older than the latest proxy cycle")
         if ni[cik].get("unchecked"):
             problems.append("net income not found in the 10-K's own data")
         if emp and ni_m * 1e6 / emp > 3_000_000:
@@ -310,7 +320,7 @@ def main():
         if vchk and vchk.get("emp") == emp:  # headcount confirmed by hand: unusual ratios are real
             problems = [p for p in problems if "(check headcount)" not in p]
         if vchk and vchk.get("emp") == emp and vchk.get("med") == med and abs(vchk.get("ni", -1) - ni_m) < 0.6:
-            problems = []  # every figure confirmed by hand against the filings
+            problems = [p for p in problems if "older than" in p]  # figures confirmed by hand; staleness still counts
         rec = {
             "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
             "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,

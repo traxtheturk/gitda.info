@@ -1848,12 +1848,12 @@
   "med_quote": "The total compensation of the median employee for calendar year 2025 was $80,510."
  },
  "AMTM": {
-  "date": "2026-12-04",
+  "date": "2026-12-10",
   "ni": 338.0,
   "emp": 45000,
-  "med": 83741,
+  "med": 87521,
   "emp_quote": "With approximately 45,000 employees over 70 countries",
-  "med_quote": "For fiscal year 2025, the annual compensation of our median employee was $83,741"
+  "med_quote": "For fiscal year 2026, the annual compensation of our median employee was $87,521."
  },
  "AEO": {
   "date": "2026-12-04",
@@ -7208,12 +7208,12 @@
   "med_quote": "The total compensation of the median employee in 2025 was $346,350."
  },
  "SGU": {
-  "date": "2026-12-04",
-  "ni": 73.5,
-  "emp": 3024,
-  "med": 79789,
-  "emp_quote": "As of September 30, 2025, we had 3,024 employees, of whom 915 were office, clerical and customer service personnel;",
-  "med_quote": "For fiscal 2025, our last completed fiscal year, our CEO's total compensation was $1,402,604 ... our median employee compensation of $79,789."
+  "date": "2026-12-10",
+  "ni": 112.7,
+  "emp": 2890,
+  "med": 87427,
+  "emp_quote": "As of September 30, 2026, we had 2,890 employees, of whom 881 were office, clerical and customer service personnel;",
+  "med_quote": "our CEO’s total compensation was $1,551,050 versus our median employee compensation of $87,427."
  },
  "DOC": {
   "date": "2026-12-04",
