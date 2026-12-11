@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "count": 71,
+ "updated": "2026-12-11",
+ "count": 72,
  "companies": [
   {
    "ticker": "BABA",
@@ -67,7 +67,7 @@
     "employee count not found in 10-K"
    ],
    "emp_snip": null,
-   "med_snip": "median compensated associate in fiscal 2025 was $12,144",
+   "med_snip": "median compensated associate in fiscal 2026 was $14,276",
    "emp_debug": [
     "ess is materially dependent upon any such individual technology or intellectual property license. Human Capital Management As of August 31, 2026, our workforce consists of talented and dedicated employees across approximately 120 locations in 30 countries. Following is a summary of employees by region (in thousands): Region Number of Employees Asia 72 Americas 52 Europe 16 Total (1) 140 (1) Total headcount includes permanent, temporary and contingent workers. In certain locations, our employees are represented by labor unions and by works councils. We promote positive emplo",
     "echnology or intellectual property license. Human Capital Management As of August 31, 2026, our workforce consists of talented and dedicated employees across approximately 120 locations in 30 countries. Following is a summary of employees by region (in thousands): Region Number of Employees Asia 72 Americas 52 Europe 16 Total (1) 140 (1) Total headcount includes permanent, temporary and contingent workers. In certain locations, our employees are represented by labor unions and by works councils. We promote positive employee relations globally and have not experienced a sign",
@@ -75,7 +75,7 @@
    ],
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/898293/000119312525316927/d946966ddef14a.htm"
+   "proxy": "https://www.sec.gov/Archives/edgar/data/898293/000162828026078411/jbl-20261209.htm"
   },
   {
    "ticker": "MDLN",
@@ -494,6 +494,28 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1937926/000162828026013098/bam-20251231.htm",
    "proxy": null
+  },
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "iven by people. Our technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of execu",
+    "technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our busines",
+    "lobal workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our business plans. Our executive 10 Table of Contents leadership regularly shar"
+   ],
+   "med_debug": [
+    "omparison 36 2026 Proxy Statement The Committee noted that Ciena was generally aligned with the medians of the Peer Group for the revenue criterion (42%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also",
+    "%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also considered the criteria used by ISS and the degree of overlap between Ciena\u2019s existing Peer Group and ISS\u2019s recommended peer group of companies. Market D",
+    "nt Market Stock Units MSU equity awards earned based on Ciena TSR relative to an identified median company from a comparison index over a three-year performance period, and vest in full at end of that period We also provide market-aligned severance and change in control related payments and benefits for our NEOs, and other benefits such as a 401(k) plan, health and wellness benefits including an annual physical examination, and financial planning and tax preparation services. In addition, our NEOs participate in the Deferred Compensation Plan available to other senior management empl",
+    "ry In determining base salaries for fiscal 2025, the Committee considered the Market Data, market medians of equivalent positions, anticipated merit increases by peer companies, and the ongoing criticality of the NEOs' respective roles, as described in \"Qualitative Factors\" above. Accordingly, for fiscal 2025, the Committee determined to increase the base salaries of Messrs. Smith, Moylan, DiPerna, Phipps, and Rothenstein, as set forth below (in Canadian dollars for Mr. DiPerna). As set forth in \u201cAppointment of Mr. Graff\u201d below, the Committee established Mr. Graff's compensation at the time"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/936395/000119312526047977/cien-20260212.htm"
   },
   {
    "ticker": "Q",
