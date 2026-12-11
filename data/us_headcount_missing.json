@@ -1,0 +1,1211 @@
+{
+ "_about": "Companies whose filings give no U.S.-only employee count (worldwide or U.S.-and-Canada used instead). Not shown on the site; check each new 10-K or proxy for a U.S. figure.",
+ "companies": [
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "worldwide_employees": 1576000,
+   "note": "10-K gives only the worldwide total."
+  },
+  {
+   "ticker": "TGT",
+   "name": "Target",
+   "worldwide_employees": 415000,
+   "note": "No U.S. split; not all-U.S.: Target has administrative operations in Bangalore, India, and the proxy says non-U.S. Team Members were included in the median."
+  },
+  {
+   "ticker": "CTSH",
+   "name": "Cognizant Technology Solutions",
+   "north_america_employees": 41600,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "YUMC",
+   "name": "Yum China",
+   "worldwide_employees": 290000,
+   "note": "Operates in China; no U.S. figure given (U.S. headcount, if any, is negligible)."
+  },
+  {
+   "ticker": "IBM",
+   "name": "International Business Machines",
+   "worldwide_employees": 273000,
+   "note": "10-K incorporates the employee count by reference to the Annual Report (page 15); no U.S. figure in the 10-K."
+  },
+  {
+   "ticker": "HLT",
+   "name": "Hilton Worldwide",
+   "worldwide_employees": 182000,
+   "note": "No U.S. count or percentage given."
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "worldwide_employees": 167000,
+   "note": "10-K gives only the worldwide total."
+  },
+  {
+   "ticker": "CCL",
+   "name": "Carnival",
+   "worldwide_employees": 160000,
+   "note": "Shipboard staff sourced from ~150 countries; no U.S. figure given."
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "worldwide_employees": 140800,
+   "note": "10-K has an 'Employees by region (in percentages)' chart, but its figures are not in the filing text; only the total (~140,800) is stated."
+  },
+  {
+   "ticker": "T",
+   "name": "AT&T",
+   "worldwide_employees": 133030,
+   "note": "No U.S. split; AT&T has operations outside the U.S. (e.g. Mexico), so not treated as all-U.S."
+  },
+  {
+   "ticker": "SLB",
+   "name": "SLB",
+   "worldwide_employees": 109000,
+   "note": "10-K gives only a worldwide workforce of ~109,000 in 100+ countries."
+  },
+  {
+   "ticker": "RHI",
+   "name": "Robert Half",
+   "worldwide_employees": 108800,
+   "note": "10-K gives ~14,500 full-time internal staff and ~94,300 engagement professionals placed, no U.S. split; operates in U.S. and 18 other countries."
+  },
+  {
+   "ticker": "CPNG",
+   "name": "Coupang",
+   "worldwide_employees": 108000,
+   "note": "10-K: ~108,000 employees, majority in Korea; no U.S. figure."
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "worldwide_employees": 97000,
+   "note": "10-K: approximately 97,000 employees, no U.S. split."
+  },
+  {
+   "ticker": "MRSH",
+   "name": "Marsh & McLennan",
+   "worldwide_employees": 95000,
+   "note": "10-K: more than 95,000 colleagues worldwide, no U.S. split."
+  },
+  {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "worldwide_employees": 83334,
+   "note": "10-K: 83,334 employees, no U.S. split."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "worldwide_employees": 78865,
+   "note": "10-K: global workforce of 78,865, no U.S. split."
+  },
+  {
+   "ticker": "COF",
+   "name": "Capital One Financial",
+   "worldwide_employees": 76300,
+   "note": "10-K: ~76,300 employees worldwide, no U.S. split (has UK and Canada operations)."
+  },
+  {
+   "ticker": "AMCR",
+   "name": "Amcor",
+   "north_america_employees": 29250,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide",
+   "worldwide_employees": 72000,
+   "note": "10-K gives regions only (21% Americas of ~72,000). Proxy reuses 2024 population: 10,083 U.S.-based of 73,964 as of Oct 1, 2024 (stale, so not used)."
+  },
+  {
+   "ticker": "EMR",
+   "name": "Emerson Electric",
+   "worldwide_employees": 70000,
+   "note": "10-K gives worldwide total only."
+  },
+  {
+   "ticker": "USB",
+   "name": "U.S. Bancorp",
+   "worldwide_employees": 68520,
+   "note": "10-K gives global total only. Proxy (from 2023 median identification) says 3,217 non-U.S. of ~75,465 at Dec 29, 2023 (~4.3%), so nearly all are U.S., but no 2025 U.S. figure is stated."
+  },
+  {
+   "ticker": "ADP",
+   "name": "Automatic Data Processing",
+   "worldwide_employees": 67000,
+   "note": "10-K gives global total only."
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "worldwide_employees": 67000,
+   "note": "10-K says ~67,000 employees at Oct 31, 2025 with no U.S. split. Proxy: 13,756 U.S.-based and 44,363 outside the U.S. as of Aug 31, 2025, excluding ~11,097 Juniper employees."
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde",
+   "worldwide_employees": 65177,
+   "note": "10-K gives worldwide total only."
+  },
+  {
+   "ticker": "GPC",
+   "name": "Genuine Parts",
+   "worldwide_employees": 65000,
+   "note": "10-K gives worldwide total only."
+  },
+  {
+   "ticker": "BLMN",
+   "name": "Bloomin' Brands",
+   "worldwide_employees": 64000,
+   "note": "10-K gives ~64,000 Team Members with no U.S. split (company still owns 10 restaurants in Hong Kong/China; Brazil sold Dec 2024). Proxy: 60,459 of 60,868 active employees with 2025 earnings based in the U.S. — nearly all U.S.; caller may treat as all_us."
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "worldwide_employees": 61000,
+   "note": ""
+  },
+  {
+   "ticker": "AON",
+   "name": "Aon",
+   "worldwide_employees": 60000,
+   "note": ""
+  },
+  {
+   "ticker": "DHR",
+   "name": "Danaher",
+   "north_america_employees": 22000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "worldwide_employees": 57000,
+   "note": "10-K gives no U.S. split (38 countries)."
+  },
+  {
+   "ticker": "BKR",
+   "name": "Baker Hughes",
+   "worldwide_employees": 56000,
+   "note": "10-K: approximately 56,000 employees at Dec 31, 2025, and 'More than 45,000 of our employees work outside the U.S.'; implies roughly 11,000 or fewer in the U.S., but no U.S. figure is stated."
+  },
+  {
+   "ticker": "CWK",
+   "name": "Cushman & Wakefield",
+   "worldwide_employees": 53000,
+   "note": "10-K: approximately 53,000 employees worldwide, about 67% in the Americas; no U.S. figure. Proxy: 51,615 employees at Dec 31, 2025, of whom 23,140 were outside the U.S. (implies ~28,475 U.S.)."
+  },
+  {
+   "ticker": "R",
+   "name": "Ryder System",
+   "north_america_employees": 51600,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent",
+   "worldwide_employees": 51000,
+   "note": "Only an 'Americas' figure (3,719), which includes non-U.S. countries."
+  },
+  {
+   "ticker": "CAKE",
+   "name": "Cheesecake Factory",
+   "north_america_employees": 48400,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CTAS",
+   "name": "Cintas",
+   "worldwide_employees": 48100,
+   "note": "10-K: approximately 48,100 employee-partners in our global workforce; no U.S. split. Proxy says non-U.S., non-Canadian employee-partners are under 5% of workforce."
+  },
+  {
+   "ticker": "ECL",
+   "name": "Ecolab",
+   "north_america_employees": 20640,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CARR",
+   "name": "Carrier Global",
+   "worldwide_employees": 47000,
+   "note": "Only 'Americas' share. Proxy: approximately 10,400 U.S.-based employees as of Oct 1, 2025."
+  },
+  {
+   "ticker": "MET",
+   "name": "MetLife",
+   "worldwide_employees": 46000,
+   "note": "Worldwide total only; no U.S. split in 10-K or proxy pay-ratio section."
+  },
+  {
+   "ticker": "CB",
+   "name": "Chubb",
+   "north_america_employees": 16650,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "LKQ",
+   "name": "LKQ",
+   "north_america_employees": 17000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "ADM",
+   "name": "Archer-Daniels-Midland",
+   "north_america_employees": 18851,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "worldwide_employees": 38000,
+   "note": "No U.S. split in 10-K or proxy."
+  },
+  {
+   "ticker": "LYV",
+   "name": "Live Nation Entertainment",
+   "worldwide_employees": 34700,
+   "note": "Plus ~17,000 seasonal/part-time at year end; spread across 51 countries; no U.S. split."
+  },
+  {
+   "ticker": "BG",
+   "name": "Bunge",
+   "north_america_employees": 6800,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "MMS",
+   "name": "Maximus",
+   "worldwide_employees": 33700,
+   "note": "10-K segment breakdown (16,400 U.S. Federal Services, 16,100 U.S. Services, 6,600 Outside the U.S., 2,300 corporate) sums to 41,400 = employees plus contingent workers, so no U.S. employee count can be taken from it."
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "worldwide_employees": 32169,
+   "note": "Only 'three geographic regions'; no U.S. figure."
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "worldwide_employees": 31400,
+   "note": "10-K gives worldwide total only."
+  },
+  {
+   "ticker": "WAB",
+   "name": "Westinghouse Air Brake Technologies",
+   "worldwide_employees": 31000,
+   "note": "Global total only."
+  },
+  {
+   "ticker": "LAD",
+   "name": "Lithia Motors",
+   "worldwide_employees": 30000,
+   "note": "Worldwide FTE total only; operates in U.S., Canada and U.K."
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "worldwide_employees": 30000,
+   "note": "No U.S. figure; only Asia (~25,000) is broken out."
+  },
+  {
+   "ticker": "PAG",
+   "name": "Penske Automotive",
+   "worldwide_employees": 27700,
+   "note": "Worldwide total only; operates in U.S., U.K., and other countries."
+  },
+  {
+   "ticker": "SIG",
+   "name": "Signet Jewelers",
+   "north_america_employees": 24166,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CACI",
+   "name": "CACI International",
+   "worldwide_employees": 27000,
+   "note": "No U.S./non-U.S. split; mostly U.S. government contractor but has international (UK) operations (3.2% of revenue)."
+  },
+  {
+   "ticker": "ROK",
+   "name": "Rockwell Automation",
+   "north_america_employees": 9000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "GPN",
+   "name": "Global Payments",
+   "worldwide_employees": 26000,
+   "note": "Only Americas share given, no U.S. figure."
+  },
+  {
+   "ticker": "HWM",
+   "name": "Howmet Aerospace",
+   "worldwide_employees": 25430,
+   "note": "No explicit U.S. total; this sentence implies roughly 14,850 U.S. employees (3,860 / 26%), not used per rules."
+  },
+  {
+   "ticker": "SCI",
+   "name": "Service Corp International",
+   "worldwide_employees": 25187,
+   "note": "No U.S./Canada split; company has Canadian associates. Overwhelmingly U.S., but no figure given."
+  },
+  {
+   "ticker": "UVV",
+   "name": "Universal Corporation",
+   "worldwide_employees": 25000,
+   "note": "Only an upper bound (<5% of 25,000+, i.e. under ~1,250)."
+  },
+  {
+   "ticker": "GWW",
+   "name": "W. W. Grainger",
+   "north_america_employees": 22500,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "BLK",
+   "name": "BlackRock",
+   "worldwide_employees": 24900,
+   "note": "Only Americas share given."
+  },
+  {
+   "ticker": "ADI",
+   "name": "Analog Devices",
+   "worldwide_employees": 24800,
+   "note": "No U.S. figure."
+  },
+  {
+   "ticker": "SNX",
+   "name": "TD Synnex",
+   "worldwide_employees": 24000,
+   "note": "No U.S. or Americas figure."
+  },
+  {
+   "ticker": "CLS",
+   "name": "Celestica",
+   "worldwide_employees": 23803,
+   "note": "Only an Americas figure (6,485) in a location table; proxy says over 85% are outside both Canada and the U.S."
+  },
+  {
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "north_america_employees": 9760,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CCK",
+   "name": "Crown Holdings",
+   "worldwide_employees": 23000,
+   "note": "10-K gives only segments (Americas Beverage includes non-U.S.). Proxy pay-ratio section gives 5,970 U.S. employees, but as of Dec 31, 2024 (prior year): 'was 21,633 employees, 5,970 of whom were U.S. employees'."
+  },
+  {
+   "ticker": "GRMN",
+   "name": "Garmin",
+   "worldwide_employees": 23000,
+   "note": "Only an 'Americas region' figure (8,100), which includes Latin America; no U.S. or North America split."
+  },
+  {
+   "ticker": "GPK",
+   "name": "Graphic Packaging",
+   "worldwide_employees": 23000,
+   "note": "Only an Americas share (66% of more than 23,000); no U.S. split."
+  },
+  {
+   "ticker": "MSI",
+   "name": "Motorola Solutions",
+   "north_america_employees": 11730,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "BRO",
+   "name": "Brown & Brown",
+   "worldwide_employees": 22888,
+   "note": "No U.S. split in 10-K. Proxy gives an old figure: 12,719 of approximately 16,781 employees located in the United States as of December 22, 2023."
+  },
+  {
+   "ticker": "ON",
+   "name": "ON Semiconductor",
+   "north_america_employees": 3390,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CLH",
+   "name": "Clean Harbors",
+   "worldwide_employees": 22591,
+   "note": "No U.S. headcount; only union counts by country (1,616 U.S., 642 Canada). Operates in U.S., Canada and elsewhere."
+  },
+  {
+   "ticker": "ARW",
+   "name": "Arrow Electronics",
+   "worldwide_employees": 22230,
+   "note": "Regional table shows only Americas 5,860 / EMEA 8,020 / Asia-Pacific 8,350; no U.S. split."
+  },
+  {
+   "ticker": "INGM",
+   "name": "Ingram Micro",
+   "worldwide_employees": 22200,
+   "note": "No country/region breakdown in 10-K or proxy excerpt."
+  },
+  {
+   "ticker": "AIG",
+   "name": "American International",
+   "north_america_employees": 5970,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "CTVA",
+   "name": "Corteva",
+   "north_america_employees": 10110,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "PSN",
+   "name": "Parsons",
+   "worldwide_employees": 21000,
+   "note": "No U.S. split in 10-K. Proxy gives an old figure: 10,636 of 18,313 employees based in the United States as of December 31, 2023."
+  },
+  {
+   "ticker": "TPR",
+   "name": "Tapestry",
+   "worldwide_employees": 20600,
+   "note": "No U.S. split in 10-K or proxy excerpt."
+  },
+  {
+   "ticker": "DBD",
+   "name": "Diebold Nixdorf",
+   "worldwide_employees": 20000,
+   "note": "No U.S. split in 10-K."
+  },
+  {
+   "ticker": "GME",
+   "name": "GameStop",
+   "worldwide_employees": 20000,
+   "note": "10-K: approximately 4,000 full-time plus 11,000-16,000 part-time associates worldwide; no U.S. split. Stores at Jan 31, 2026: 1,598 U.S., 308 Europe, 300 Australia."
+  },
+  {
+   "ticker": "RJF",
+   "name": "Raymond James Financial",
+   "worldwide_employees": 20000,
+   "note": "Total approximately 20,000 associates; no U.S. count given."
+  },
+  {
+   "ticker": "HSY",
+   "name": "Hershey",
+   "worldwide_employees": 19595,
+   "note": "Worldwide total only; proxy also gives only a global figure."
+  },
+  {
+   "ticker": "HNI",
+   "name": "HNI",
+   "worldwide_employees": 19500,
+   "note": "No U.S. split; total includes temps; Steelcase (approx. 11,000, international operations) acquired Dec 2025."
+  },
+  {
+   "ticker": "LEVI",
+   "name": "Levi Strauss",
+   "worldwide_employees": 19000,
+   "note": "Only an Americas figure (9,900), not U.S. or North America."
+  },
+  {
+   "ticker": "SGI",
+   "name": "Somnigroup International",
+   "worldwide_employees": 19000,
+   "note": "Worldwide total only."
+  },
+  {
+   "ticker": "INTU",
+   "name": "Intuit",
+   "worldwide_employees": 18600,
+   "note": "No U.S. split."
+  },
+  {
+   "ticker": "PRIM",
+   "name": "Primoris Services",
+   "worldwide_employees": 18526,
+   "note": "No U.S./Canada split given."
+  },
+  {
+   "ticker": "MAS",
+   "name": "Masco",
+   "worldwide_employees": 18000,
+   "note": "Worldwide total only."
+  },
+  {
+   "ticker": "MCHP",
+   "name": "Microchip Technology",
+   "worldwide_employees": 17900,
+   "note": "10-K gives only approximately 17,900 global workforce."
+  },
+  {
+   "ticker": "SLGN",
+   "name": "Silgan",
+   "worldwide_employees": 17200,
+   "note": "No U.S. split; significant operations in Europe, Asia, South and Central America."
+  },
+  {
+   "ticker": "SCCO",
+   "name": "Southern Copper",
+   "worldwide_employees": 16617,
+   "note": "10-K gives 5,432 Peruvian and 11,156 Mexican employees; no U.S. count stated (remainder of 29 is not identified as U.S.)."
+  },
+  {
+   "ticker": "MTD",
+   "name": "Mettler-Toledo",
+   "worldwide_employees": 16600,
+   "note": "Only a North and South America figure (5,200), not U.S. or North America."
+  },
+  {
+   "ticker": "VVX",
+   "name": "V2X",
+   "worldwide_employees": 16200,
+   "note": "No U.S. split."
+  },
+  {
+   "ticker": "EW",
+   "name": "Edwards Lifesciences",
+   "worldwide_employees": 16000,
+   "note": "10-K says the majority were located in the United States, Singapore, and Costa Rica; no U.S. count."
+  },
+  {
+   "ticker": "FLS",
+   "name": "Flowserve",
+   "north_america_employees": 4900,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "GCO",
+   "name": "Genesco",
+   "north_america_employees": 13000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "TDY",
+   "name": "Teledyne Technologies",
+   "worldwide_employees": 15800,
+   "note": "Only regional percentages: Americas 64%, EMEA 33%, APAC 3%."
+  },
+  {
+   "ticker": "AVT",
+   "name": "Avnet",
+   "worldwide_employees": 15040,
+   "note": "Only regional split given; Americas = 4,125 (includes non-U.S. Americas). No U.S. figure."
+  },
+  {
+   "ticker": "DAR",
+   "name": "Darling Ingredients",
+   "worldwide_employees": 15000,
+   "note": "Only global total (~15,000 full-time) given; no U.S. or North America count."
+  },
+  {
+   "ticker": "EFX",
+   "name": "Equifax",
+   "worldwide_employees": 15000,
+   "note": "Global total ~15,000 in 22 countries; breakdown only by business unit."
+  },
+  {
+   "ticker": "AA",
+   "name": "Alcoa",
+   "worldwide_employees": 14900,
+   "note": "Only U.S. union-covered count (~1,100) given, not total U.S. employees."
+  },
+  {
+   "ticker": "WEN",
+   "name": "Wendy's",
+   "worldwide_employees": 14900,
+   "note": "10-K says the vast majority are in the U.S. (mostly company-operated Wendy's U.S. restaurants) but gives no number; ~14,900 total. Could be treated as near all-U.S. if desired."
+  },
+  {
+   "ticker": "AIZ",
+   "name": "Assurant",
+   "north_america_employees": 10660,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "NSIT",
+   "name": "Insight Enterprises",
+   "north_america_employees": 11017,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "ADSK",
+   "name": "Autodesk",
+   "worldwide_employees": 14300,
+   "note": "Only global total ~14,300; no U.S. split."
+  },
+  {
+   "ticker": "MKC",
+   "name": "McCormick",
+   "worldwide_employees": 14100,
+   "note": "10-K gives ~14,100 full-time worldwide only. Proxy pay-ratio section says ~5,078 U.S. employees as of Sept 1, 2024 (older date)."
+  },
+  {
+   "ticker": "ATR",
+   "name": "AptarGroup",
+   "north_america_employees": 2430,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "ARCB",
+   "name": "ArcBest",
+   "worldwide_employees": 14000,
+   "note": "10-K gives 14,000 total with no geographic split; ArcBest is mostly U.S. but also serves Canada/Mexico, so not marked all_us."
+  },
+  {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial",
+   "worldwide_employees": 13600,
+   "note": "10-K gives ~13,600 employees with no U.S./non-U.S. split."
+  },
+  {
+   "ticker": "AEIS",
+   "name": "Advanced Energy Industries",
+   "worldwide_employees": 13000,
+   "note": "Only global total ~13,000; located in Asia-Pacific, Europe and North America, no counts."
+  },
+  {
+   "ticker": "EMN",
+   "name": "Eastman Chemical",
+   "north_america_employees": 9360,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "STGW",
+   "name": "Stagwell",
+   "worldwide_employees": 12629,
+   "note": "10,951 full-time plus ~1,678 contractors/part-time; segment breakdown only, no geographic split."
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "worldwide_employees": 12600,
+   "note": "Only total ~12,600; no U.S. split."
+  },
+  {
+   "ticker": "PRMB",
+   "name": "Primo Brands",
+   "north_america_employees": 12600,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "PHIN",
+   "name": "Phinia",
+   "worldwide_employees": 12500,
+   "note": "10-K table: Americas 5,500, Europe 5,300, Asia 1,700; no U.S. figure. Proxy: 445 U.S. employees in median population after exclusions (median employee in Mexico)."
+  },
+  {
+   "ticker": "LCII",
+   "name": "LCI Industries",
+   "north_america_employees": 10900,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "worldwide_employees": 11700,
+   "note": "10-K gives worldwide total only."
+  },
+  {
+   "ticker": "TRMB",
+   "name": "Trimble",
+   "north_america_employees": 4720,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "RMD",
+   "name": "ResMed",
+   "worldwide_employees": 11370,
+   "note": "Only an 'Americas' figure (3,490), broader than U.S. or North America."
+  },
+  {
+   "ticker": "CPRI",
+   "name": "Capri",
+   "worldwide_employees": 11200,
+   "note": "No U.S. split in 10-K or proxy; proxy says median employee was a U.S. part-time retail sales assistant."
+  },
+  {
+   "ticker": "EEFT",
+   "name": "Euronet Worldwide",
+   "worldwide_employees": 10800,
+   "note": "No U.S. figure found in 10-K human capital section or proxy."
+  },
+  {
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "north_america_employees": 4640,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "LZB",
+   "name": "La-Z-Boy",
+   "worldwide_employees": 10200,
+   "note": "10-K splits by segment only; has Mexico operations."
+  },
+  {
+   "ticker": "BEN",
+   "name": "Franklin Templeton",
+   "worldwide_employees": 9900,
+   "note": "No U.S. figure."
+  },
+  {
+   "ticker": "NDAQ",
+   "name": "Nasdaq",
+   "worldwide_employees": 9525,
+   "note": "Worldwide total only; no U.S. split in 10-K."
+  },
+  {
+   "ticker": "STZ",
+   "name": "Constellation Brands",
+   "worldwide_employees": 9400,
+   "note": "10-K says \"Employee geographic data is as follows:\" but the table is not in the text (likely an image); no U.S. figure could be read."
+  },
+  {
+   "ticker": "PZZA",
+   "name": "Papa John's International",
+   "worldwide_employees": 9400,
+   "note": "10-K gives no location split. Proxy says non-U.S. employees (303: UK 282, Canada 18, China 2, S. Korea 1) were ~1.4% of workforce, so nearly all are U.S., but 10-K does not state it."
+  },
+  {
+   "ticker": "AVNT",
+   "name": "Avient",
+   "north_america_employees": 2970,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "MYRG",
+   "name": "MYR Group",
+   "north_america_employees": 9000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "SF",
+   "name": "Stifel Financial",
+   "worldwide_employees": 9000,
+   "note": "Proxy: 8,742 employees in U.S. and U.K. combined; 581 in 12 other jurisdictions. No U.S.-only figure."
+  },
+  {
+   "ticker": "UGI",
+   "name": "UGI",
+   "worldwide_employees": 9000,
+   "note": "No total U.S. figure. Segment counts: PA Gas Utility ~1,550, Mountaineer ~500, Electric ~80, Midstream & Marketing ~350, AmeriGas nearly 4,800 (all U.S.); UGI International (Europe) ~1,380. 9,000 - 1,380 = ~7,620 would be U.S. but that is a computation, not stated."
+  },
+  {
+   "ticker": "HUBS",
+   "name": "HubSpot",
+   "worldwide_employees": 8882,
+   "note": "Only \"Americas\" (5,724 of 8,882) given, which may include Latin America; no U.S. figure."
+  },
+  {
+   "ticker": "WRB",
+   "name": "W. R. Berkley",
+   "worldwide_employees": 8804,
+   "note": "No U.S./non-U.S. split."
+  },
+  {
+   "ticker": "NMRK",
+   "name": "Newmark",
+   "worldwide_employees": 8800,
+   "note": "No U.S. split; 10-K notes non-U.S. headcount has grown."
+  },
+  {
+   "ticker": "ILMN",
+   "name": "Illumina",
+   "worldwide_employees": 8650,
+   "note": "Only \"Americas\" given."
+  },
+  {
+   "ticker": "HURN",
+   "name": "Huron Consulting",
+   "worldwide_employees": 8610,
+   "note": "No U.S. split; 10-K says approximately 3,500 employees in India."
+  },
+  {
+   "ticker": "NTNX",
+   "name": "Nutanix",
+   "worldwide_employees": 8350,
+   "note": ""
+  },
+  {
+   "ticker": "ABNB",
+   "name": "Airbnb",
+   "worldwide_employees": 8200,
+   "note": ""
+  },
+  {
+   "ticker": "SITE",
+   "name": "SiteOne Landscape Supply",
+   "worldwide_employees": 8200,
+   "note": "10-K gives no U.S./Canada split. Proxy (FY2024 median identification) says U.S. employee population was ~7,400 as of December 29, 2024 (a year older)."
+  },
+  {
+   "ticker": "ACGL",
+   "name": "Arch Capital",
+   "north_america_employees": 4300,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "FSLR",
+   "name": "First Solar",
+   "worldwide_employees": 7900,
+   "note": ""
+  },
+  {
+   "ticker": "TROW",
+   "name": "T. Rowe Price",
+   "worldwide_employees": 7773,
+   "note": ""
+  },
+  {
+   "ticker": "ENTG",
+   "name": "Entegris",
+   "north_america_employees": 3930,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "worldwide_employees": 7480,
+   "note": "Only \"Americas\" given."
+  },
+  {
+   "ticker": "BIO",
+   "name": "Bio-Rad Laboratories",
+   "worldwide_employees": 7450,
+   "note": "Regional shares only (~46% Americas)."
+  },
+  {
+   "ticker": "PTC",
+   "name": "PTC",
+   "worldwide_employees": 7305,
+   "note": "10-K gives no U.S. split. Prior-year FY2025 proxy says approximately 68% of employees located outside the U.S. (not used; different year)."
+  },
+  {
+   "ticker": "LOGI",
+   "name": "Logitech",
+   "worldwide_employees": 7300,
+   "note": "Only regional split of office employees (27% Americas); no U.S. figure."
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro Computer",
+   "worldwide_employees": 7000,
+   "note": "Says over 3,200 at San Jose HQ and about half based in San Jose; no U.S. total."
+  },
+  {
+   "ticker": "GTX",
+   "name": "Garrett Motion",
+   "worldwide_employees": 6700,
+   "note": "Excerpt has a page number (13) inside the sentence after 6,700."
+  },
+  {
+   "ticker": "CNA",
+   "name": "CNA Financial",
+   "worldwide_employees": 6600,
+   "note": "No U.S. split in 10-K or proxy pay-ratio section."
+  },
+  {
+   "ticker": "FELE",
+   "name": "Franklin Electric",
+   "worldwide_employees": 6500,
+   "note": ""
+  },
+  {
+   "ticker": "SLVM",
+   "name": "Sylvamo",
+   "north_america_employees": 1690,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "MEDP",
+   "name": "Medpace",
+   "worldwide_employees": 6200,
+   "note": "Only demographic percentages for U.S.-based employees; no U.S. count."
+  },
+  {
+   "ticker": "NYT",
+   "name": "New York Times",
+   "worldwide_employees": 6000,
+   "note": "'Primarily', not 'substantially all'; no U.S. count. Total ~6,000 FTE."
+  },
+  {
+   "ticker": "GDDY",
+   "name": "GoDaddy",
+   "worldwide_employees": 5845,
+   "note": "10-K (5,845 worldwide) gives no U.S. count. Proxy gives 4,249 in U.S. but as of Dec 31, 2023 (stale; not used)."
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water Technologies",
+   "worldwide_employees": 5700,
+   "note": "'Americas' (3,100) includes more than North America; no U.S. split."
+  },
+  {
+   "ticker": "ENR",
+   "name": "Energizer",
+   "north_america_employees": 1415,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "SSD",
+   "name": "Simpson Manufacturing",
+   "north_america_employees": 3276,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "KEX",
+   "name": "Kirby",
+   "worldwide_employees": 5233,
+   "note": "Only 'large majority' in U.S.; no U.S. figure. Proxy pay-ratio population was approximately 5,025 employees excluding a de minimis number of non-U.S. employees, so U.S. is likely close to total."
+  },
+  {
+   "ticker": "CENT",
+   "name": "Central Garden & Pet",
+   "worldwide_employees": 5200,
+   "note": "No U.S. split; company has facilities in Puebla, Mexico and Brandon, Canada."
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "worldwide_employees": 5115,
+   "note": ""
+  },
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "worldwide_employees": 5100,
+   "note": "10-K gives no U.S. split. Proxy: 5,146 qualifying individuals (incl. part-time and temporary), of which 20% were based outside the United States (~4,120 U.S., not used)."
+  },
+  {
+   "ticker": "SMG",
+   "name": "Scotts Miracle-Gro",
+   "worldwide_employees": 5100,
+   "note": "No U.S. split in 10-K; only that ~2,100 in-store associates were in the U.S. Proxy population includes employees outside the U.S."
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR",
+   "worldwide_employees": 5043,
+   "note": "Breakdown by segment only (Asset Management 2,705, Insurance 1,491, Subsidiary Organizations 847); no U.S. split."
+  },
+  {
+   "ticker": "ITRI",
+   "name": "Itron",
+   "north_america_employees": 2613,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "MLI",
+   "name": "Mueller Industries",
+   "worldwide_employees": 4832,
+   "note": "No U.S. split; company has U.K. and Mexico operations."
+  },
+  {
+   "ticker": "MTW",
+   "name": "Manitowoc",
+   "north_america_employees": 1750,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "BGC",
+   "name": "BGC",
+   "worldwide_employees": 4560,
+   "note": "10-K gives no U.S. split. Proxy says approximately 21% of approximately 4,560 (incl. part-time and temporary) work in the United States (~960, not used)."
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "worldwide_employees": 4501,
+   "note": ""
+  },
+  {
+   "ticker": "ATMU",
+   "name": "Atmus Filtration Technologies",
+   "worldwide_employees": 4500,
+   "note": "10-K gives no U.S. split. Proxy: 'Approximately 36% of the headcount is located in the U.S.' (~1,620 of 4,500, not used)."
+  },
+  {
+   "ticker": "CRS",
+   "name": "Carpenter Technology",
+   "worldwide_employees": 4500,
+   "note": "10-K gives no U.S. split. Proxy: of 4,461 employees, 109 in Asia Pacific, Canada and Europe were excluded under the de minimis rule, leaving 4,352 (not stated to be all U.S.)."
+  },
+  {
+   "ticker": "DLR",
+   "name": "Digital Realty Trust",
+   "north_america_employees": 1948,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "ARES",
+   "name": "Ares Management",
+   "worldwide_employees": 4250,
+   "note": ""
+  },
+  {
+   "ticker": "ESTC",
+   "name": "Elastic",
+   "worldwide_employees": 4019,
+   "note": ""
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group",
+   "worldwide_employees": 4000,
+   "note": ""
+  },
+  {
+   "ticker": "LYFT",
+   "name": "Lyft",
+   "worldwide_employees": 3913,
+   "note": "No U.S. headcount in 10-K or proxy excerpt."
+  },
+  {
+   "ticker": "ALG",
+   "name": "Alamo Group",
+   "worldwide_employees": 3800,
+   "note": ""
+  },
+  {
+   "ticker": "VAL",
+   "name": "Valaris",
+   "worldwide_employees": 3800,
+   "note": "Offshore driller; 78 nationalities across 25 locations; no U.S. split."
+  },
+  {
+   "ticker": "EOG",
+   "name": "EOG Resources",
+   "worldwide_employees": 3400,
+   "note": "Proxy: 'After excluding the foregoing non-U.S. employees, our adjusted employee population as of December 31, 2025 was 3,272.' (139 excluded: Bahrain 2, Trinidad 134, UAE 3). Likely all U.S. but the filing does not say so; caller may choose to use 3,272."
+  },
+  {
+   "ticker": "GFF",
+   "name": "Griffon",
+   "north_america_employees": 3355,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "LAZ",
+   "name": "Lazard",
+   "worldwide_employees": 3309,
+   "note": ""
+  },
+  {
+   "ticker": "BMRN",
+   "name": "BioMarin Pharmaceutical",
+   "north_america_employees": 2026,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "EG",
+   "name": "Everest",
+   "worldwide_employees": 3064,
+   "note": ""
+  },
+  {
+   "ticker": "ACIW",
+   "name": "ACI Worldwide",
+   "worldwide_employees": 2930,
+   "note": "Americas (1,335) includes Latin America, so not a U.S. or North America figure."
+  },
+  {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets",
+   "north_america_employees": 2606,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "INCY",
+   "name": "Incyte",
+   "north_america_employees": 2000,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "SAM",
+   "name": "Boston Beer",
+   "worldwide_employees": 2736,
+   "note": "No U.S. split; company has small foreign (Canada) operations so not marked all_us."
+  },
+  {
+   "ticker": "CG",
+   "name": "Carlyle",
+   "worldwide_employees": 2500,
+   "note": ""
+  },
+  {
+   "ticker": "GATX",
+   "name": "GATX",
+   "worldwide_employees": 2371,
+   "note": "Proxy split (1,103 U.S. of 1,888) is as of October 1, 2023 and stale, not used."
+  },
+  {
+   "ticker": "SCL",
+   "name": "Stepan",
+   "worldwide_employees": 2328,
+   "note": ""
+  },
+  {
+   "ticker": "ANDE",
+   "name": "The Andersons",
+   "worldwide_employees": 2137,
+   "note": "No country split; proxy only lists 44 de minimis employees outside U.S./Canada."
+  },
+  {
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences",
+   "worldwide_employees": 2000,
+   "note": "About 2,000 full-time employees, 'primarily' in the U.S.; no U.S. count given."
+  },
+  {
+   "ticker": "TPG",
+   "name": "TPG",
+   "worldwide_employees": 1900,
+   "note": "Worldwide total only."
+  },
+  {
+   "ticker": "UI",
+   "name": "Ubiquiti",
+   "worldwide_employees": 1818,
+   "note": "1,818 FTEs (employed and/or contracted); 12% in the Americas, no U.S. split."
+  },
+  {
+   "ticker": "GOLD",
+   "name": "Gold.com",
+   "north_america_employees": 1246,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "SPNT",
+   "name": "SiriusPoint",
+   "north_america_employees": 551,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "RNR",
+   "name": "RenaissanceRe",
+   "north_america_employees": 270,
+   "note": "Only a U.S.-and-Canada figure is reported"
+  },
+  {
+   "ticker": "VIRT",
+   "name": "Virtu Financial",
+   "worldwide_employees": 1027,
+   "note": "Approximately 1,027 employees; 'Americas' not split."
+  },
+  {
+   "ticker": "PTCT",
+   "name": "PTC Therapeutics",
+   "worldwide_employees": 991,
+   "note": "Worldwide total only."
+  },
+  {
+   "ticker": "MUR",
+   "name": "Murphy Oil",
+   "worldwide_employees": 813,
+   "note": "813 total; employees in U.S., Canada and Vietnam but no country counts."
+  }
+ ]
+}

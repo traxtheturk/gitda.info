@@ -311,7 +311,7 @@
     <div class="pillars three">
       <div class="card"><b>Find the profit</b>We take the company's yearly profit from its own report.</div>
       <div class="card"><b>Split it fairly</b>For every $3 of profit, $2 goes to workers. The company keeps $1, so it stays profitable.</div>
-      <div class="card"><b>Divide by hours</b>Spread the workers' share over everyone's hours. That's your raise.</div>
+      <div class="card"><b>Divide by hours</b>Spread the workers' share over the hours of the company's U.S. employees. That's your raise.</div>
     </div>
     <details class="card">
       <summary>Show the full math</summary>
@@ -328,7 +328,7 @@
       <h3>Check any company yourself</h3>
       <div class="calc">
         <label>Yearly profit ($ millions)<input id="cni" type="number" value="1100" min="0"></label>
-        <label>Number of employees<input id="cemp" type="number" value="52000" min="1"></label>
+        <label>Number of U.S. employees<input id="cemp" type="number" value="52000" min="1"></label>
         <label>Median yearly pay ($)<input id="cmed" type="number" value="24376" min="0"></label>
       </div>
       <div id="cout" class="calcout"></div>
@@ -354,9 +354,10 @@
   <p class="sign">git da <span>info</span></p>
   <section id="faq" class="faqs">
     <p class="sign sub">git da <span>faq's</span></p>
-      <details class="faq"><summary>Where do the numbers come from?</summary><p>Each company's own reports to the SEC: profit and headcount from its annual report (10-K), and median pay from its proxy statement. Every number links to the filing it came from.</p></details>
-      <details class="faq"><summary>How is the raise worked out?</summary><p>Take the company's yearly profit. Two-thirds goes toward workers and one-third stays with the company. Spread the workers' share over every hour employees work in a year. That's the raise per hour.</p></details>
+      <details class="faq"><summary>Where do the numbers come from?</summary><p>Each company's own reports to the SEC: profit and U.S. headcount from its annual report (10-K), and median pay from its proxy statement. Every number links to the filing it came from.</p></details>
+      <details class="faq"><summary>How is the raise worked out?</summary><p>Take the company's yearly profit. Two-thirds goes toward workers and one-third stays with the company. Spread the workers' share over every hour the company's U.S. employees work in a year. That's the raise per hour.</p></details>
       <details class="faq"><summary>Why two-thirds?</summary><p>It's an opening ask, and opening asks start high. You can always come down in bargaining, but you can't go back up. The company still keeps a third of its profit, so it stays profitable.</p></details>
+      <details class="faq"><summary>Why U.S. employees only?</summary><p>The site is for workers in the United States. It spreads the company's full yearly profit across its U.S. employees, using the U.S. headcount the company reports. When a company reports only a worldwide or North American headcount, that number is used, which makes the raise smaller, never larger. When a company also reports the median pay of its U.S. employees, that figure sets the limit on the raise; otherwise the limit uses the median for all its employees.</p></details>
       <details class="faq"><summary>Why 1,500 hours?</summary><p>Companies report how many people they employ, not how many hours they work. 1,500 hours a year sits between full-time (about 2,000) and part-time (about 1,000).</p></details>
       <details class="faq"><summary>Why is the raise a little more than two-thirds divided by hours?</summary><p>A $1 raise costs the company about 82¢, not $1. It adds payroll tax but lowers the company's income tax, so the same money goes a bit further.</p></details>
       <details class="faq"><summary>Is there a limit on the raise?</summary><p>Yes. The permanent raise is never more than the median worker's current hourly pay, so pay at most doubles. Most companies never reach this limit.</p></details>
@@ -371,7 +372,7 @@
 <script>
 /* ---- Data: one entry per company. To add a company, add an entry. ----
    ni = net income, $ millions, latest full fiscal year
-   emp = total employees (from the annual report)            */
+   emp = U.S. employees (from the annual report)             */
 const COMPANIES = [{"id": "tractor-supply", "name": "Tractor Supply", "ticker": "TSCO", "fy": "fiscal year ended Dec 2025", "ni": 1096.1, "emp": 52000, "med": 24376, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/916365/000119312526126620/d16327ddef14a.htm", "team": "team members", "sources": [["SEC financial data: net income $1,096 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm"], ["SEC financial data: dividends paid $488 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm"], ["SEC financial data: stock buybacks $361 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm"], ["Annual report (10-K, filed 2026-02-19): about 52,000 team members", "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm"]], "div": 487.7, "buy": 361.3, "verified": "2026-12-04", "checks": ["As of December 27, 2025, we employed approximately 26,000 full-time and 26,000 part-time team members", "The median team member’s annual total compensation for fiscal 2025 that would be reportable in the Summary Compensation Table was $24,376."]}, {"id": "home-depot", "name": "Home Depot", "ticker": "HD", "fy": "fiscal year ended Feb 2026", "ni": 14156.0, "emp": 472400, "med": 37881, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm", "team": "associates", "sources": [["SEC financial data: net income $14,156 million (fiscal year ended Feb 2026)", "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"], ["SEC financial data: dividends paid $9,152 million (fiscal year ended Feb 2026)", "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"], ["Annual report (10-K, filed 2026-03-18): about 472,400 associates", "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"]], "div": 9152.0, "verified": "2026-12-04", "checks": ["At the end of fiscal 2025, we employed approximately 472,400 associates", "The annual total compensation of our median-paid associate, other than our CEO, was $37,881"]}, {"id": "lowe-s", "name": "Lowe's", "ticker": "LOW", "fy": "fiscal year ended Jan 2026", "ni": 6654.0, "emp": 276000, "med": 37371, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm", "team": "associates", "sources": [["SEC financial data: net income $6,654 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"], ["SEC financial data: dividends paid $2,636 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"], ["SEC financial data: stock buybacks $211 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"], ["Annual report (10-K, filed 2026-03-23): about 276,000 associates", "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm"]], "div": 2636.0, "buy": 211.0, "verified": "2026-12-04", "checks": ["As of January 30, 2026, Lowe's employed approximately 167,000 full-time associates and 109,000 part-time associates", "The Annual Total Compensation for 2025 for our median-paid associate, excluding Mr. Ellison, was $37,371."]}, {"id": "target", "name": "Target", "ticker": "TGT", "fy": "fiscal year ended Jan 2026", "ni": 3705.0, "emp": 415000, "med": 27506, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/27419/000162828026027508/tgt-20260426.htm", "team": "team members", "sources": [["SEC financial data: net income $3,705 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"], ["SEC financial data: dividends paid $2,053 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"], ["SEC financial data: stock buybacks $408 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"], ["Annual report (10-K, filed 2026-03-11): about 415,000 team members", "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm"]], "div": 2053.0, "buy": 408.0, "verified": "2026-12-04", "checks": ["As of January 31, 2026, we employed approximately 415,000 full-time, part-time, and seasonal team members.", "the Fiscal 2025 total annual compensation for the median Team Member was $27,506"]}, {"id": "autozone", "name": "AutoZone", "ticker": "AZO", "fy": "fiscal year ended Aug 2026", "ni": 2572.8, "emp": 132000, "med": 29450, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/866787/000110465926119175/azo-20261216xdef14a.htm", "team": "AutoZoners", "sources": [["SEC financial data: net income $2,573 million (fiscal year ended Aug 2026)", "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"], ["SEC financial data: stock buybacks $2,013 million (fiscal year ended Aug 2026)", "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"], ["Annual report (10-K, filed 2026-10-26): about 132,000 AutoZoners", "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"]], "buy": 2013.2, "verified": "2026-12-04", "checks": ["As of August 29, 2026, we employed approximately 132,000 AutoZoners", "Total compensation for the median employee for fiscal 2026 (not including the CEO): $ 29,450"]}, {"id": "o-reilly-automotive", "name": "O'Reilly Automotive", "ticker": "ORLY", "fy": "fiscal year ended Dec 2025", "ni": 2538.2, "emp": 92923, "med": 33054, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000014/orly-20251231xdef14a.htm", "team": "team members", "sources": [["SEC financial data: net income $2,538 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm"], ["SEC financial data: stock buybacks $2,097 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm"], ["Annual report (10-K, filed 2026-02-27): about 92,923 team members", "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm"]], "buy": 2097.0, "verified": "2026-12-04", "checks": ["As of January 31, 2026, we employed 92,923 Team Members (78,258 full-time Team Members and 14,665 part-time Team Members)", "Annual total compensation, as determined under the Rule, for the Company's median employee $ 33,054"]}, {"id": "walmart", "name": "Walmart", "ticker": "WMT", "fy": "fiscal year ended Jan 2026", "ni": 21893.0, "emp": 2100000, "med": 30520, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm", "team": "associates", "sources": [["SEC financial data: net income $21,893 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"], ["SEC financial data: dividends paid $7,507 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"], ["SEC financial data: stock buybacks $8,088 million (fiscal year ended Jan 2026)", "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"], ["Annual report (10-K, filed 2026-03-13): about 2,100,000 associates", "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"]], "div": 7507.0, "buy": 8088.0, "verified": "2026-12-04", "checks": ["our approximately 2.1 million associates around the world", "the fiscal 2026 annual total compensation of our median associate was $30,520"]}, {"id": "costco", "name": "Costco", "ticker": "COST", "fy": "fiscal year ended Aug 2026", "ni": 9226.0, "emp": 355000, "med": 49186, "medYear": "2024", "medSrc": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm", "team": "employees", "sources": [["SEC financial data: net income $9,226 million (fiscal year ended Aug 2026)", "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"], ["SEC financial data: dividends paid $2,458 million (fiscal year ended Aug 2026)", "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"], ["SEC financial data: stock buybacks $848 million (fiscal year ended Aug 2026)", "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"], ["Annual report (10-K, filed 2026-10-07): about 355,000 employees", "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"]], "div": 2458.0, "buy": 848.0, "verified": "2026-12-04", "checks": ["At the end of 2026, we employed 355,000 employees worldwide.", "The median employee in the considered population had a total compensation of $49,186."]}, {"id": "mcdonald-s", "name": "McDonald's", "ticker": "MCD", "fy": "fiscal year ended Dec 2025", "ni": 8563.0, "emp": 150000, "med": 19020, "medYear": "2025", "medSrc": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm", "team": "employees", "sources": [["SEC financial data: net income $8,563 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"], ["SEC financial data: dividends paid $5,115 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"], ["SEC financial data: stock buybacks $2,056 million (fiscal year ended Dec 2025)", "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"], ["Annual report (10-K, filed 2026-02-24): about 150,000 employees", "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"]], "div": 5115.0, "buy": 2056.0, "verified": "2026-12-04", "checks": ["totaled over 150,000 worldwide as of year-end 2025, of which approximately 70% were based outside of the U.S.", "in 2025 had total compensation of $19,020 as calculated in accordance with the Summary Compensation Table rules."]}];
 
 const HOURS=1500, SHARE=2/3, COST=1.08*(1-0.24);
@@ -395,6 +396,7 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&qu
 
 const SITE="https://gitda.info/", TOP=100;
 let ranked=[], showAll=false, sortKey="base", sortDir="desc";
+const us=c=>c.empScope==="all"?"":"U.S. ";   // "U.S. " only where the count is U.S.-only
 function rank(list){ return list.map(c=>({...c,...calc(c.ni,c.emp,c.med),payout:(c.div||0)+(c.buy||0),cost:c.ni*SHARE})); }
 // "$9.1 billion in dividends and $20 billion in stock buybacks"
 function payoutParts(c){
@@ -439,7 +441,7 @@ function renderTable(filter=""){
   document.getElementById("tbody").innerHTML=rows.length?rows.map(({c,i})=>`
   <tr class="row" onclick="location.hash='${c.id}'">
     <td class="rank">${i+1}</td>
-    <td><strong>${esc(c.name)}</strong>${vbadge(c)}<br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} employees</span></td>
+    <td><strong>${esc(c.name)}</strong>${vbadge(c)}<br><span class="tick">${big(c.ni)} profit · ${c.emp.toLocaleString()} ${us(c)}employees</span></td>
     <td class="num"><span class="lbl">Raise it can afford</span><span class="ask">+${hr(c.base)}/hr</span></td>
   </tr>`).join(""):`<tr><td colspan="3" style="padding:20px 8px">No company matches "${esc(filter)}" yet.</td></tr>`;
 }
@@ -468,7 +470,7 @@ function letterHTML(c){
     <ul>
       <li><strong>Profit in ${esc(c.fy.split(" (")[0])}: ${big(c.ni)}.</strong></li>
       <li><strong>About ${c.emp.toLocaleString()} of us</strong> work here.</li>
-      <li><strong>That's about ${money(c.perEmp)} in profit for every employee.</strong></li>
+      <li><strong>That's about ${money(c.perEmp)} in profit for every ${us(c)}employee.</strong></li>
       ${c.payout?`<li><strong>It paid ${big(c.payout)} to shareholders</strong> that year: ${payoutParts(c)}.</li>`:""}
       ${extras}
     </ul>
@@ -507,7 +509,7 @@ function letterText(c){
   "WHAT THE COMPANY'S OWN NUMBERS SAY",
   `- Profit in ${c.fy.split(" (")[0]}: ${big(c.ni)}`,
   `- About ${c.emp.toLocaleString()} of us work here`,
-  `- That's about ${money(c.perEmp)} in profit for every employee`);
+  `- That's about ${money(c.perEmp)} in profit for every ${us(c)}employee`);
   if(c.payout) L.push(`- It paid ${big(c.payout)} to shareholders that year: ${payoutParts(c)}`);
   (c.extra||[]).forEach(([b,r])=>L.push("- "+(b+r).replace(/\.$/,"")));
   L.push("","WHAT WE'RE ASKING FOR",
@@ -564,12 +566,12 @@ function showCompany(){
     <div class="card" style="padding:8px 16px">
       <table>
         <tr><td>Net income, ${esc(c.fy)}</td><td class="num">${big(c.ni)}</td></tr>
-        <tr><td>Employees</td><td class="num">${c.emp.toLocaleString()}</td></tr>
-        <tr><td>Profit per employee</td><td class="num">${money(c.perEmp)}</td></tr>
-        <tr><td>Estimated hours (employees × 1,500)</td><td class="num">${(c.hours/1e6).toFixed(1)} million</td></tr>
+        <tr><td>${c.empScope==="all"?"Employees":"U.S. employees"}${c.empAll?` (of ${c.empAll.toLocaleString()} worldwide)`:""}</td><td class="num">${c.emp.toLocaleString()}</td></tr>
+        <tr><td>Profit per ${us(c)}employee</td><td class="num">${money(c.perEmp)}</td></tr>
+        <tr><td>Estimated hours (${us(c)}employees × 1,500)</td><td class="num">${(c.hours/1e6).toFixed(1)} million</td></tr>
         <tr><td>Two-thirds of profit toward raises</td><td class="num">${big(c.ni*SHARE)}</td></tr>
         <tr><td>Full raise per hour: ${big(c.ni*SHARE)} ÷ (${(c.hours/1e6).toFixed(1)}M hrs × 0.82)</td><td class="num">${hr(c.raw)}</td></tr>
-        <tr><td>Ceiling: median pay ${money(c.med)} (${esc(c.medYear)}) ÷ 1,500 hrs</td><td class="num">${hr(c.ceiling)}</td></tr>
+        <tr><td>Ceiling: median pay${c.medScope==="U.S."?" of U.S. employees":""} ${money(c.med)} (${esc(c.medYear)}) ÷ 1,500 hrs</td><td class="num">${hr(c.ceiling)}</td></tr>
         <tr><td><strong>Base raise</strong> (permanent)</td><td class="num"><strong>+${hr(c.base)}/hr</strong></td></tr>
         <tr><td><strong>Quarterly bonus</strong> (what is left above the ceiling, split equally)</td><td class="num"><strong>${c.bonus>0?money(c.bonusQ)+" per employee":"Only if profits grow"}</strong></td></tr>
         <tr><td><strong>Profit the company keeps</strong></td><td class="num"><strong>${big(c.kept)}</strong></td></tr>
@@ -584,7 +586,7 @@ function showCompany(){
     ${letterHTML(c)}
     <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
     <h3>Sources</h3>
-    <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
+    <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
   box.scrollIntoView({behavior:"smooth"});
 }
 function printLetter(){document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}

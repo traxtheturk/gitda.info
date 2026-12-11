@@ -14,30 +14,62 @@
     ]
   },
   "HD": {
-    "team": "associates"
+    "team": "associates",
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-019436",
+    "us_emp": 422500,
+    "us_quote": "Geographic Location Number of Associates % of Total Workforce United States 422,500 89.4 %",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm"
   },
   "LOW": {
     "team": "associates"
   },
   "WMT": {
-    "team": "associates"
+    "team": "associates",
+    "us_status": "found",
+    "us_emp_for": "0000104169-26-000055",
+    "us_emp": 1600000,
+    "us_quote": "Our business is focused on serving people and this is delivered by our approximately 2.1 million associates around the world with approximately 1.6 million associates in the U.S. and approximately 0.5 million associates internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm"
   },
   "TGT": {
-    "team": "team members"
+    "team": "team members",
+    "us_status": "not_reported",
+    "us_emp_for": "0000027419-26-000016"
   },
   "AZO": {
-    "team": "AutoZoners"
+    "team": "AutoZoners",
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-118791",
+    "us_emp": 111000,
+    "us_quote": "Included in the above numbers are approximately 21,000 AutoZoners employed in our international operations.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"
   },
   "ORLY": {
     "team": "team members",
-    "name": "O'Reilly Automotive"
+    "name": "O'Reilly Automotive",
+    "us_status": "found",
+    "us_emp_for": "0000898173-26-000009",
+    "us_emp": 89339,
+    "us_quote": "For 2025, the employee population for the ratio calculation consisted of 89,339 full-time, part-time, and seasonal workers who were employed in the United States as of December 31, 2025.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000014/orly-20251231xdef14a.htm"
   },
   "COST": {
     "name": "Costco",
-    "team": "employees"
+    "team": "employees",
+    "us_status": "found",
+    "us_emp_for": "0000909832-26-000093",
+    "us_emp": 232000,
+    "us_quote": "The total number of employees by segment was: 2026 2025 2024 United States 232,000 223,000 219,000",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
   },
   "MCD": {
-    "name": "McDonald's"
+    "name": "McDonald's",
+    "us_status": "found",
+    "us_emp_for": "0000063908-26-000035",
+    "us_emp": 45000,
+    "us_quote": "totaled over 150,000 worldwide as of year-end 2025, of which approximately 70% were based outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm"
   },
   "TDAY": {
     "emp": 9500,
@@ -45,11 +77,22 @@
   },
   "SCCO": {
     "emp": 16617,
-    "emp_for": "0001104659-26-021492"
+    "emp_for": "0001104659-26-021492",
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-021492"
   },
   "UDR": {
     "emp": 1426,
-    "emp_for": "0000074208-26-000013"
+    "emp_for": "0000074208-26-000013",
+    "us_status": "all_us",
+    "us_emp_for": "0000074208-26-000013",
+    "us_emp": 1426,
+    "us_quote": "As of December 31, 2025, our Company had approximately 1,420 full-time associates and 6 part-time associates, all of whom are dedicated to the success of our organization.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000013/udr-20251231x10k.htm",
+    "us_med": 86140,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/74208/000007420826000037/udr-20260521xdef14a.htm",
+    "us_med_quote": "Once we identified our median employee, we combined all of the elements of such employee's compensation for fiscal 2025 in accordance with the requirements of Item 402(c)(2)(x) of Regulation S-K, resulting in annual total compensation of $86,140.",
+    "us_med_for": "0000074208-26-000037"
   },
   "RLI": {
     "med": 142581,
@@ -61,7 +104,12 @@
   },
   "ROK": {
     "emp": 27000,
-    "emp_for": "0001024478-26-000048"
+    "emp_for": "0001024478-26-000048",
+    "us_status": "north_america",
+    "us_emp_for": "0001024478-26-000048",
+    "us_emp": 9000,
+    "us_quote": "At September 30, 2026, our employees, including those employed by consolidated subsidiaries, by region were approximately:",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000048/rok-20260930.htm"
   },
   "AVY": {
     "emp": 35000,
@@ -73,11 +121,18 @@
   },
   "ILMN": {
     "emp": 8650,
-    "emp_for": "0001110803-26-000024"
+    "emp_for": "0001110803-26-000024",
+    "us_status": "not_reported",
+    "us_emp_for": "0001110803-26-000024"
   },
   "MAR": {
     "emp": 148000,
-    "emp_for": "0001048286-26-000007"
+    "emp_for": "0001048286-26-000007",
+    "us_status": "found",
+    "us_emp_for": "0001048286-26-000007",
+    "us_emp": 115000,
+    "us_quote": "Approximately 115,000 of the associates employed by Marriott are located in the U.S., of which approximately 19,000 belong to labor unions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm"
   },
   "GXO": {
     "emp": 105000,
@@ -89,7 +144,12 @@
   },
   "MGM": {
     "emp": 78000,
-    "emp_for": "0000789570-26-000018"
+    "emp_for": "0000789570-26-000018",
+    "us_status": "found",
+    "us_emp_for": "0000789570-26-000018",
+    "us_emp": 62000,
+    "us_quote": "As of December 31, 2025, we had approximately 44,000 full-time and 18,000 part-time employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/789570/000078957026000018/mgm-20251231.htm"
   },
   "EPAM": {
     "emp": 62850,
@@ -111,7 +171,12 @@
   },
   "TEVA": {
     "emp": 32842,
-    "emp_for": "0001193125-26-034532"
+    "emp_for": "0001193125-26-034532",
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-034532",
+    "us_emp": 4613,
+    "us_quote": "United States 4,613 5,104 5,438",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/818686/000119312526034532/d93612d10k.htm"
   },
   "BROS": {
     "emp": 23000,
@@ -129,7 +194,12 @@
   },
   "XPO": {
     "emp": 37300,
-    "emp_for": "0001166003-26-000016"
+    "emp_for": "0001166003-26-000016",
+    "us_status": "found",
+    "us_emp_for": "0001166003-26-000016",
+    "us_emp": 22200,
+    "us_quote": "As of December 31, 2025, we had 37,267 employees globally, including 22,200 U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1166003/000110465926040425/tm261502-1_def14a.htm"
   },
   "FN": {
     "emp": 21521,
@@ -137,13 +207,20 @@
   },
   "MTD": {
     "emp": 16600,
-    "emp_for": "0001037646-26-000011"
+    "emp_for": "0001037646-26-000011",
+    "us_status": "not_reported",
+    "us_emp_for": "0001037646-26-000011"
   },
   "GCO": {
     "med": 3867,
     "med_src": "https://www.sec.gov/Archives/edgar/data/18498/000119312526251478/gco-20260131.htm",
     "med_year": "fiscal 2026",
-    "med_for": "0001193125-25-121346"
+    "med_for": "0001193125-25-121346",
+    "us_status": "north_america",
+    "us_emp_for": "0001193125-26-123492",
+    "us_emp": 13000,
+    "us_quote": "We had approximately 16,000 employees as of January 31, 2026, with approximately 13,000 employed in the United States and Canada, and approximately 3,000 in the U.K.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/18498/000119312526123492/gco-20260131.htm"
   },
   "FLO": {
     "emp": 10300,
@@ -171,7 +248,9 @@
   },
   "PSN": {
     "emp": 21000,
-    "emp_for": "0001193125-26-045495"
+    "emp_for": "0001193125-26-045495",
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-045495"
   },
   "MKSI": {
     "emp": 10200,
@@ -179,7 +258,9 @@
   },
   "EEFT": {
     "emp": 10800,
-    "emp_for": "0001554855-26-000131"
+    "emp_for": "0001554855-26-000131",
+    "us_status": "not_reported",
+    "us_emp_for": "0001554855-26-000131"
   },
   "SOLV": {
     "emp": 20000,
@@ -191,15 +272,27 @@
   },
   "AMRX": {
     "emp": 8700,
-    "emp_for": "0001723128-26-000011"
+    "emp_for": "0001723128-26-000011",
+    "us_status": "found",
+    "us_emp_for": "0001723128-26-000011",
+    "us_emp": 2500,
+    "us_quote": "Of the Amneal Employees, nearly 2,500 employees were in the U.S. and over 6,000 employees were located outside of the U.S., primarily in India and Ireland.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1723128/000172312826000011/amrx-20251231.htm"
   },
   "CSGP": {
     "emp": 8441,
-    "emp_for": "0001057352-26-000020"
+    "emp_for": "0001057352-26-000020",
+    "us_status": "found",
+    "us_emp_for": "0001057352-26-000020",
+    "us_emp": 6602,
+    "us_quote": "6,602 U.S.-based employees, representing approximately 78% of the overall employee population",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1057352/000105735226000020/csgp-20251231.htm"
   },
   "PHIN": {
     "emp": 12500,
-    "emp_for": "0001968915-26-000023"
+    "emp_for": "0001968915-26-000023",
+    "us_status": "not_reported",
+    "us_emp_for": "0001968915-26-000023"
   },
   "RUSHA": {
     "emp": 7937,
@@ -233,7 +326,12 @@
   },
   "TXNM": {
     "emp": 1755,
-    "emp_for": "0001108426-26-000006"
+    "emp_for": "0001108426-26-000006",
+    "us_status": "all_us",
+    "us_emp_for": "0001108426-26-000006",
+    "us_emp": 1755,
+    "us_quote": "TXNM depends on over 1,700 dedicated employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1108426/000110842626000006/pnm-20251231.htm"
   },
   "NVDA": {
     "emp": 42000,
@@ -245,7 +343,9 @@
     "emp": 140800,
     "med": 91000,
     "emp_for": "0000200406-26-000016",
-    "med_for": "0000200406-26-000063"
+    "med_for": "0000200406-26-000063",
+    "us_status": "not_reported",
+    "us_emp_for": "0000200406-26-000016"
   },
   "V": {
     "emp": 34800,
@@ -269,7 +369,12 @@
     "emp": 226000,
     "med": 73145,
     "emp_for": "0000831001-26-000011",
-    "med_for": "0001206774-26-000185"
+    "med_for": "0001206774-26-000185",
+    "us_status": "found",
+    "us_emp_for": "0000831001-26-000011",
+    "us_emp": 70060,
+    "us_quote": "Approximately 31% are based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm"
   },
   "CVX": {
     "emp": 43039,
@@ -293,25 +398,42 @@
     "emp": 273000,
     "med": 49630,
     "emp_for": "0000051143-26-000010",
-    "med_for": "0000051143-26-000025"
+    "med_for": "0000051143-26-000025",
+    "us_status": "not_reported",
+    "us_emp_for": "0000051143-26-000010"
   },
   "CAT": {
     "emp": 118000,
     "med": 89253,
     "emp_for": "0000018230-26-000008",
-    "med_for": "0001308179-26-000358"
+    "med_for": "0001308179-26-000358",
+    "us_status": "found",
+    "us_emp_for": "0000018230-26-000008",
+    "us_emp": 51600,
+    "us_quote": "In the United States, we employed approximately 51,600 full-time persons",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
   },
   "SCHW": {
     "emp": 33000,
     "med": 131480,
     "emp_for": "0000316709-26-000009",
-    "med_for": "0001193125-26-142826"
+    "med_for": "0001193125-26-142826",
+    "us_status": "all_us",
+    "us_emp_for": "0000316709-26-000009",
+    "us_emp": 33000,
+    "us_quote": "the equivalent of approximately 33,000 full-time employees",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/schw-20251231.htm"
   },
   "COP": {
     "emp": 9900,
     "med": 212063,
     "emp_for": "0001163165-26-000009",
-    "med_for": "0001104659-26-036366"
+    "med_for": "0001104659-26-036366",
+    "us_status": "found",
+    "us_emp_for": "0001163165-26-000009",
+    "us_emp": 6140,
+    "us_quote": "2025 Employees by Country Percent of Total U.S. 62 %",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm"
   },
   "LRCX": {
     "emp": 23300,
@@ -343,13 +465,23 @@
     "emp": 48100,
     "med": 81987,
     "emp_for": "0001390777-26-000033",
-    "med_for": "0001193125-26-092500"
+    "med_for": "0001193125-26-092500",
+    "us_status": "found",
+    "us_emp_for": "0001390777-26-000033",
+    "us_emp": 19240,
+    "us_quote": "At Dec. 31, 2025 , approximately 60% of our total employees (full-time and part-time employees) were based outside the U.S., with approximately 10,100 employees in Europe, the Middle East and Africa (“EMEA”), approximately 18,000 employees in the Asia-Pacific region (“APAC”) and approximately 700 em",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm"
   },
   "LNG": {
     "emp": 1717,
     "med": 232953,
     "emp_for": "0000003570-26-000005",
-    "med_for": "0001193125-26-144572"
+    "med_for": "0001193125-26-144572",
+    "us_status": "found",
+    "us_emp_for": "0000003570-26-000005",
+    "us_emp": 1617,
+    "us_quote": "As of December 31, 2025, we had 1,717 full-time employees with 1,617 located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm"
   },
   "CHTR": {
     "emp": 91900,
@@ -361,7 +493,9 @@
     "emp": 3400,
     "med": 225792,
     "emp_for": "0000821189-26-000054",
-    "med_for": "0001104659-26-036125"
+    "med_for": "0001104659-26-036125",
+    "us_status": "not_reported",
+    "us_emp_for": "0000821189-26-000054"
   },
   "KLAC": {
     "emp": 17000,
@@ -373,13 +507,23 @@
     "emp": 95000,
     "med": 75587,
     "emp_for": "0001628280-26-044354",
-    "med_for": "0001613103-26-000010"
+    "med_for": "0001613103-26-000010",
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-044354",
+    "us_emp": 40850,
+    "us_quote": "Medtronic has over 95,000 full-time employees, of which 43% are based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/mdt-20260424.htm"
   },
   "MCK": {
     "emp": 43000,
     "med": 67803,
     "emp_for": "0000927653-26-000069",
-    "med_for": "0000927653-26-000169"
+    "med_for": "0000927653-26-000169",
+    "us_status": "found",
+    "us_emp_for": "0000927653-26-000069",
+    "us_emp": 38000,
+    "us_quote": "We had approximately 38,000 employees in the U.S., 5,000 employees in Canada, and 400 employees in the rest of the world.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm"
   },
   "FDX": {
     "emp": 530000,
@@ -399,7 +543,9 @@
     "emp": 12600,
     "med": 159592,
     "emp_for": "0001534701-26-000006",
-    "med_for": "0001534701-26-000010"
+    "med_for": "0001534701-26-000010",
+    "us_status": "not_reported",
+    "us_emp_for": "0001534701-26-000006"
   },
   "MPC": {
     "emp": 18500,
@@ -474,13 +620,20 @@
     "emp": 22278,
     "med": 83428,
     "emp_for": "0000036270-26-000010",
-    "med_for": "0001193125-26-099298"
+    "med_for": "0001193125-26-099298",
+    "us_status": "found",
+    "us_emp_for": "0000036270-26-000010",
+    "us_emp": 22131,
+    "us_quote": "Total U.S. employees (not including CEO): 22,131",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/36270/000119312526099298/d74790ddef14a.htm"
   },
   "LYFT": {
     "emp": 3913,
     "med": 157418,
     "emp_for": "0001628280-26-006960",
-    "med_for": "0001628280-26-024680"
+    "med_for": "0001628280-26-024680",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-006960"
   },
   "VICI": {
     "emp": 28,
@@ -507,7 +660,12 @@
     "emp": 1040,
     "med": 308533,
     "emp_for": "0000913144-26-000012",
-    "med_for": "0000913144-26-000060"
+    "med_for": "0000913144-26-000060",
+    "us_status": "north_america",
+    "us_emp_for": "0000913144-26-000012",
+    "us_emp": 270,
+    "us_quote": "Of these employees, 249 were located in Bermuda, 270 in the U.S. and Canada, 492 in Europe and 29 in the Asia-Pacific region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/913144/000091314426000012/rnr-20251231.htm"
   },
   "DVN": {
     "emp": 2200,
@@ -539,7 +697,12 @@
     "med_src": "https://www.sec.gov/Archives/edgar/data/75362/000119312526201546/pcar-20260427.htm",
     "med_year": "2025",
     "emp_for": "0001193125-26-057025",
-    "med_for": "0001193125-26-113876"
+    "med_for": "0001193125-26-113876",
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-057025",
+    "us_emp": 10360,
+    "us_quote": "Approximately 40% were U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/75362/000119312526057025/pcar-20251231.htm"
   },
   "KKR": {
     "emp": 5043,
@@ -547,13 +710,20 @@
     "med_src": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
     "med_year": "2025",
     "emp_for": "0001404912-26-000007",
-    "med_for": "0001404912-26-000007"
+    "med_for": "0001404912-26-000007",
+    "us_status": "not_reported",
+    "us_emp_for": "0001404912-26-000007"
   },
   "MSI": {
     "emp": 23000,
     "med": 106940,
     "emp_for": "0000068505-26-000010",
-    "med_for": "0001193125-26-139004"
+    "med_for": "0001193125-26-139004",
+    "us_status": "north_america",
+    "us_emp_for": "0000068505-26-000010",
+    "us_emp": 11730,
+    "us_quote": "with 51% in the North America region and 49% in the International region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/68505/000006850526000010/msi-20251231.htm"
   },
   "ROST": {
     "emp": 111000,
@@ -607,19 +777,31 @@
     "emp": 9525,
     "med": 101885,
     "emp_for": "0001628280-26-007703",
-    "med_for": "0001628280-26-027245"
+    "med_for": "0001628280-26-027245",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-007703"
   },
   "FOXA": {
     "emp": 10550,
     "med": 104998,
     "emp_for": "0001628280-26-053960",
-    "med_for": "0001628280-26-062480"
+    "med_for": "0001628280-26-062480",
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-053960",
+    "us_emp": 10550,
+    "us_quote": "The vast majority of our workforce is based in the United States, and a portion is unionized.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm"
   },
   "FANG": {
     "emp": 1762,
     "med": 168095,
     "emp_for": "0001539838-26-000010",
-    "med_for": "0001308179-26-000242"
+    "med_for": "0001308179-26-000242",
+    "us_status": "all_us",
+    "us_emp_for": "0001539838-26-000010",
+    "us_emp": 1762,
+    "us_quote": "We ended the year 2025 with 1,762 full-time employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm"
   },
   "LVS": {
     "emp": 41500,
@@ -643,19 +825,31 @@
     "emp": 3064,
     "med": 187057,
     "emp_for": "0001095073-26-000006",
-    "med_for": "0001628280-26-024596"
+    "med_for": "0001628280-26-024596",
+    "us_status": "not_reported",
+    "us_emp_for": "0001095073-26-000006"
   },
   "LDOS": {
     "emp": 47000,
     "med": 120427,
     "emp_for": "0001336920-26-000030",
-    "med_for": "0001336920-26-000138"
+    "med_for": "0001336920-26-000138",
+    "us_status": "found",
+    "us_emp_for": "0001336920-26-000030",
+    "us_emp": 41900,
+    "us_quote": "approximately 41,900 are located in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1336920/000133692026000030/ldos-20260102.htm"
   },
   "PAA": {
     "emp": 3900,
     "med": 135058,
     "emp_for": "0001070423-26-000014",
-    "med_for": "0001104659-26-041710"
+    "med_for": "0001104659-26-041710",
+    "us_status": "found",
+    "us_emp_for": "0001070423-26-000014",
+    "us_emp": 2800,
+    "us_quote": "As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximately 2,800 were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1070423/000107042326000014/paa-20251231.htm"
   },
   "SUI": {
     "emp": 3614,
@@ -679,7 +873,12 @@
     "emp": 1465,
     "med": 194016,
     "emp_for": "0001193125-26-064309",
-    "med_for": "0001193125-26-124351"
+    "med_for": "0001193125-26-124351",
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-064309",
+    "us_emp": 765,
+    "us_quote": "The following table outlines our employees by geographic area.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm"
   },
   "DRI": {
     "emp": 209931,
@@ -723,7 +922,16 @@
     "med_src": "https://www.sec.gov/Archives/edgar/data/1423902/000142390226000030/wes-20251231.htm",
     "med_year": "2025",
     "emp_for": "0001423902-26-000030",
-    "med_for": "0001423902-26-000030"
+    "med_for": "0001423902-26-000030",
+    "us_status": "all_us",
+    "us_emp_for": "0001423902-26-000030",
+    "us_emp": 1704,
+    "us_quote": "As of December 31, 2025, WES employed 1,704 persons, all of whom reside in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1423902/000142390226000030/wes-20251231.htm",
+    "us_med": 173572,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1423902/000142390226000030/wes-20251231.htm",
+    "us_med_quote": "Mr. Brown's total annual compensation was 54 times the annual total compensation of the median employee.",
+    "us_med_for": "0001423902-26-000030"
   },
   "AWK": {
     "emp": 7000,
@@ -768,7 +976,9 @@
     "emp": 7305,
     "med": 90135,
     "emp_for": "0001193125-26-470217",
-    "med_for": "0001104659-25-124170"
+    "med_for": "0001104659-25-124170",
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-470217"
   },
   "FTI": {
     "emp": 23089,
@@ -780,7 +990,9 @@
     "emp": 1818,
     "med": 72054,
     "emp_for": "0001511737-26-000056",
-    "med_for": "0001511737-26-000063"
+    "med_for": "0001511737-26-000063",
+    "us_status": "not_reported",
+    "us_emp_for": "0001511737-26-000056"
   },
   "WELL": {
     "emp": 712,
@@ -799,7 +1011,16 @@
     "emp": 7738,
     "med": 125021,
     "emp_for": "0001111711-26-000027",
-    "med_for": "0001140361-26-011851"
+    "med_for": "0001140361-26-011851",
+    "us_status": "all_us",
+    "us_emp_for": "0001111711-26-000027",
+    "us_emp": 7738,
+    "us_quote": "As of December 31, 2025, we had 7,668 full-time and 70 part-time active employees",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1111711/000111171126000027/nix-20251231.htm",
+    "us_med": 125021,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1111711/000114036126011851/ny20055306x771_def14a.htm",
+    "us_med_quote": "our employee population consisted of approximately 7,743 employees, with all of our employees located in the United States.",
+    "us_med_for": "0001140361-26-011851"
   },
   "AES": {
     "emp": 8336,
@@ -829,19 +1050,28 @@
     "emp": 23803,
     "med": 13855,
     "emp_for": "0001030894-26-000011",
-    "med_for": "0001030894-26-000018"
+    "med_for": "0001030894-26-000018",
+    "us_status": "not_reported",
+    "us_emp_for": "0001030894-26-000011"
   },
   "SNX": {
     "emp": 24000,
     "med": 41033,
     "emp_for": "0001628280-26-003598",
-    "med_for": "0001628280-26-007901"
+    "med_for": "0001628280-26-007901",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-003598"
   },
   "VRSN": {
     "emp": 928,
     "med": 233491,
     "emp_for": "0001014473-26-000006",
-    "med_for": "0001014473-26-000013"
+    "med_for": "0001014473-26-000013",
+    "us_status": "found",
+    "us_emp_for": "0001014473-26-000006",
+    "us_emp": 859,
+    "us_quote": "859 employees (representing approximately 93% of our total workforce) were based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1014473/000101447326000006/vrsn-20251231.htm"
   },
   "CLX": {
     "emp": 9200,
@@ -853,19 +1083,31 @@
     "emp": 2948,
     "med": 177645,
     "emp_for": "0000352541-26-000007",
-    "med_for": "0000352541-26-000025"
+    "med_for": "0000352541-26-000025",
+    "us_status": "all_us",
+    "us_emp_for": "0000352541-26-000007",
+    "us_emp": 2948,
+    "us_quote": "At December 31, 2025, Alliant Energy, IPL and WPL had the following full- and part-time employees:",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/352541/000035254126000007/lnt-20251231.htm"
   },
   "JLL": {
     "emp": 113200,
     "med": 60312,
     "emp_for": "0001037976-26-000037",
-    "med_for": "0001037976-26-000099"
+    "med_for": "0001037976-26-000099",
+    "us_status": "found",
+    "us_emp_for": "0001037976-26-000037",
+    "us_emp": 37730,
+    "us_quote": "As of both December 31, 2025 and December 31, 2024, approximately two-thirds of our employees were based in countries other than the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1037976/000103797626000037/jll-20251231.htm"
   },
   "MKC": {
     "emp": 14100,
     "med": 41468,
     "emp_for": "0000063754-26-000037",
-    "med_for": "0000063754-26-000140"
+    "med_for": "0000063754-26-000140",
+    "us_status": "not_reported",
+    "us_emp_for": "0000063754-26-000037"
   },
   "STE": {
     "emp": 18000,
@@ -927,13 +1169,20 @@
     "emp": 21000,
     "med": 218717,
     "emp_for": "0001327811-26-000014",
-    "med_for": "0001104659-26-055687"
+    "med_for": "0001104659-26-055687",
+    "us_status": "found",
+    "us_emp_for": "0001327811-26-000014",
+    "us_emp": 12180,
+    "us_quote": "of which approximately 58% were located in the U.S. and 42% were located internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm"
   },
   "PTCT": {
     "emp": 991,
     "med": 245742,
     "emp_for": "0001104659-26-017575",
-    "med_for": "0001104659-26-045528"
+    "med_for": "0001104659-26-045528",
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-017575"
   },
   "RRC": {
     "emp": 564,
@@ -957,7 +1206,12 @@
     "emp": 6008,
     "med": 76993,
     "emp_for": "0000039263-26-000011",
-    "med_for": "0000039263-26-000023"
+    "med_for": "0000039263-26-000023",
+    "us_status": "all_us",
+    "us_emp_for": "0000039263-26-000011",
+    "us_emp": 6008,
+    "us_quote": "At December 31, 2025, we employed 6,008 full-time equivalent employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000011/cfr-20251231.htm"
   },
   "WAT": {
     "emp": 7900,
@@ -969,19 +1223,38 @@
     "emp": 21000,
     "med": 69965,
     "emp_for": "0000929008-26-000008",
-    "med_for": "0001193125-26-159688"
+    "med_for": "0001193125-26-159688",
+    "us_status": "found",
+    "us_emp_for": "0000929008-26-000008",
+    "us_emp": 13000,
+    "us_quote": "with more than 13,000 in the U.S. and more than 7,000 in international locations.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm"
   },
   "AR": {
     "emp": 632,
     "med": 137783,
     "emp_for": "0001104659-26-013386",
-    "med_for": "0001308179-26-000330"
+    "med_for": "0001308179-26-000330",
+    "us_status": "all_us",
+    "us_emp_for": "0001104659-26-013386",
+    "us_emp": 632,
+    "us_quote": "As of December 31, 2025, we had 632 full-time employees,",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1433270/000110465926013386/ar-20251231x10k.htm",
+    "us_med": 137783,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1433270/000130817926000330/ar014929-def14a.htm",
+    "us_med_quote": "All of our employees are located in the United States.",
+    "us_med_for": "0001308179-26-000330"
   },
   "CNX": {
     "emp": 390,
     "med": 174876,
     "emp_for": "0001070412-26-000038",
-    "med_for": "0001308179-26-000153"
+    "med_for": "0001308179-26-000153",
+    "us_status": "all_us",
+    "us_emp_for": "0001070412-26-000038",
+    "us_emp": 390,
+    "us_quote": "As of December 31, 2025, CNX had 390 employees, which includes 44 employees directly attributable to our midstream operations",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1070412/000107041226000038/cnx-20251231.htm"
   },
   "INVH": {
     "emp": 1725,
@@ -1006,7 +1279,12 @@
     "emp": 5165,
     "med": 173916,
     "emp_for": "0001915657-26-000016",
-    "med_for": "0001193125-26-134743"
+    "med_for": "0001193125-26-134743",
+    "us_status": "found",
+    "us_emp_for": "0001915657-26-000016",
+    "us_emp": 4301,
+    "us_quote": "As of December 31, 2025, we had 5,165 employees located in the following geographies: 4,301 employees in the United States, 656 employees in Canada and 208 employees in Europe.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000016/dino-20251231.htm"
   },
   "DDS": {
     "emp": 29100,
@@ -1034,7 +1312,9 @@
     "emp": 27000,
     "med": 124903,
     "emp_for": "0001628280-26-054195",
-    "med_for": "0001628280-26-060738"
+    "med_for": "0001628280-26-060738",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-054195"
   },
   "FDS": {
     "emp": 12444,
@@ -1084,13 +1364,20 @@
     "emp": 9600,
     "med": 36000,
     "emp_for": "0001193125-26-061340",
-    "med_for": "0001206774-26-000167"
+    "med_for": "0001206774-26-000167",
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-061340",
+    "us_emp": 1600,
+    "us_quote": "of which approximately 1,600 employees are located inside the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1365135/000119312526061340/wu-20251231.htm"
   },
   "LYV": {
     "emp": 34700,
     "med": 33360,
     "emp_for": "0001335258-26-000009",
-    "med_for": "0001193125-26-174146"
+    "med_for": "0001193125-26-174146",
+    "us_status": "not_reported",
+    "us_emp_for": "0001335258-26-000009"
   },
   "ABG": {
     "emp": 15000,
@@ -1108,7 +1395,9 @@
     "emp": 2000,
     "med": 273341,
     "emp_for": "0000914475-26-000007",
-    "med_for": "0000914475-26-000015"
+    "med_for": "0000914475-26-000015",
+    "us_status": "not_reported",
+    "us_emp_for": "0000914475-26-000007"
   },
   "WPC": {
     "emp": 199,
@@ -1159,7 +1448,12 @@
     "emp": 8700,
     "med": 129570,
     "emp_for": "0001628280-26-011682",
-    "med_for": "0001140361-26-010430"
+    "med_for": "0001140361-26-010430",
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-011682",
+    "us_emp": 5440,
+    "us_quote": "employ approximately 8,000 full-time employees worldwide, of which approximately 68% are located in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1046102/000162828026011682/rba-20251231.htm"
   },
   "EXP": {
     "emp": 2800,
@@ -1209,13 +1503,20 @@
     "emp": 14000,
     "med": 67760,
     "emp_for": "0000896622-26-000007",
-    "med_for": "0001104659-26-035722"
+    "med_for": "0001104659-26-035722",
+    "us_status": "north_america",
+    "us_emp_for": "0000896622-26-000007",
+    "us_emp": 2430,
+    "us_quote": "the remaining 2,430 were located in North America",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000007/atr-20251231.htm"
   },
   "MMS": {
     "emp": 33700,
     "med": 45457,
     "emp_for": "0001032220-26-000056",
-    "med_for": "0001032220-26-000007"
+    "med_for": "0001032220-26-000007",
+    "us_status": "not_reported",
+    "us_emp_for": "0001032220-26-000056"
   },
   "GNTX": {
     "emp": 6398,
@@ -1233,13 +1534,23 @@
     "emp": 23000,
     "med": 117981,
     "emp_for": "0001571123-26-000029",
-    "med_for": "0001571123-26-000069"
+    "med_for": "0001571123-26-000069",
+    "us_status": "all_us",
+    "us_emp_for": "0001571123-26-000029",
+    "us_emp": 23000,
+    "us_quote": "As of January 30, 2026, we employed approximately 23,000 individuals",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000029/saic-20260130.htm"
   },
   "SSD": {
     "emp": 5545,
     "med": 58412,
     "emp_for": "0001628280-26-012920",
-    "med_for": "0001628280-26-020810"
+    "med_for": "0001628280-26-020810",
+    "us_status": "north_america",
+    "us_emp_for": "0001628280-26-012920",
+    "us_emp": 3276,
+    "us_quote": "As of December 31, 2025, our employees, including those employed by consolidated subsidiaries, by region were approximately:",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/920371/000162828026012920/ssd-20251231.htm"
   },
   "DEC": {
     "emp": 1987,
@@ -1301,7 +1612,9 @@
     "emp": 17200,
     "med": 46693,
     "emp_for": "0001628280-26-012202",
-    "med_for": "0001193125-26-158049"
+    "med_for": "0001193125-26-158049",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-012202"
   },
   "RBC": {
     "emp": 5816,
@@ -1343,7 +1656,9 @@
     "emp": 18526,
     "med": 62382,
     "emp_for": "0001104659-26-018677",
-    "med_for": "0001104659-26-032237"
+    "med_for": "0001104659-26-032237",
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-018677"
   },
   "SR": {
     "emp": 3784,
@@ -1361,19 +1676,34 @@
     "emp": 3900,
     "med": 135058,
     "emp_for": "0001581990-26-000012",
-    "med_for": "0001104659-26-041724"
+    "med_for": "0001104659-26-041724",
+    "us_status": "found",
+    "us_emp_for": "0001581990-26-000012",
+    "us_emp": 2800,
+    "us_quote": "As of December 31, 2025, GP LLC and PMC ULC employed approximately 3,900 people in North America, of which approximately 2,800 were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1581990/000158199026000012/pagp-20251231.htm"
   },
   "ECPG": {
     "emp": 7350,
     "med": 31804,
     "emp_for": "0001084961-26-000009",
-    "med_for": "0001084961-26-000030"
+    "med_for": "0001084961-26-000030",
+    "us_status": "found",
+    "us_emp_for": "0001084961-26-000009",
+    "us_emp": 1540,
+    "us_quote": "approximately 7,350 employees, of which approximately 21% were in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1084961/000108496126000009/ecpg-20251231.htm"
   },
   "SAIA": {
     "emp": 14500,
     "med": 67163,
     "emp_for": "0001193125-26-067030",
-    "med_for": "0001193125-26-107135"
+    "med_for": "0001193125-26-107135",
+    "us_status": "all_us",
+    "us_emp_for": "0001193125-26-067030",
+    "us_emp": 14500,
+    "us_quote": "Our nearly 14,500 union-free employees are comprised of about 51% licensed commercial drivers",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1177702/000119312526067030/saia-20251231.htm"
   },
   "FTDR": {
     "emp": 2034,
@@ -1385,7 +1715,12 @@
     "emp": 26000,
     "med": 33567,
     "emp_for": "0000103379-26-000030",
-    "med_for": "0001193125-26-270610"
+    "med_for": "0001193125-26-270610",
+    "us_status": "found",
+    "us_emp_for": "0000103379-26-000030",
+    "us_emp": 13260,
+    "us_quote": "Of VF’s total employees, approximately 56% were full-time and approximately 51% were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/103379/000010337926000030/vfc-20260328.htm"
   },
   "CVSA": {
     "emp": 10680,
@@ -1461,7 +1796,12 @@
     "emp": 10000,
     "med": 34250,
     "emp_for": "0000004127-26-000055",
-    "med_for": "0001104659-26-039476"
+    "med_for": "0001104659-26-039476",
+    "us_status": "found",
+    "us_emp_for": "0000004127-26-000055",
+    "us_emp": 2400,
+    "us_quote": "53% in Mexico, 24% in the United States, 21% in Asia.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/4127/000000412726000055/swks-20261002.htm"
   },
   "APTV": {
     "emp": 140000,
@@ -1493,7 +1833,12 @@
     "emp": 6600,
     "med": 45811,
     "emp_for": "0001628280-26-009650",
-    "med_for": "0001140361-26-011982"
+    "med_for": "0001140361-26-011982",
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-009650",
+    "us_emp": 4950,
+    "us_quote": "We have approximately 6,600 employees, with 75% located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/78814/000162828026009650/pbi-20251231.htm"
   },
   "FOR": {
     "emp": 408,
@@ -1511,7 +1856,12 @@
     "emp": 6500,
     "med": 61869,
     "emp_for": "0001856485-26-000008",
-    "med_for": "0001193125-26-138839"
+    "med_for": "0001193125-26-138839",
+    "us_status": "north_america",
+    "us_emp_for": "0001856485-26-000008",
+    "us_emp": 1690,
+    "us_quote": "As of December 31, 2025, our global workforce of over 6,500 people was located approximately 25% in Europe",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1856485/000185648526000008/syl-20251231.htm"
   },
   "HE": {
     "emp": 2675,
@@ -1537,7 +1887,12 @@
     "emp": 22670,
     "med": 14060,
     "emp_for": "0001097864-26-000006",
-    "med_for": "0001097864-26-000010"
+    "med_for": "0001097864-26-000010",
+    "us_status": "north_america",
+    "us_emp_for": "0001097864-26-000006",
+    "us_emp": 3390,
+    "us_quote": "Of our regular full-time workforce, roughly 15% are based in the United States and Canada,",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm"
   },
   "EFOR": {
     "emp": 22400,
@@ -1563,13 +1918,17 @@
     "emp": 2736,
     "med": 100508,
     "emp_for": "0001193125-26-067467",
-    "med_for": "0001308179-26-000249"
+    "med_for": "0001308179-26-000249",
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-067467"
   },
   "MUR": {
     "emp": 813,
     "med": 203493,
     "emp_for": "0001628280-26-011709",
-    "med_for": "0001193125-26-127236"
+    "med_for": "0001193125-26-127236",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011709"
   },
   "ALK": {
     "emp": 35951,
@@ -1601,7 +1960,9 @@
     "emp": 2137,
     "med": 92051,
     "emp_for": "0000821026-26-000010",
-    "med_for": "0001104659-26-026341"
+    "med_for": "0001104659-26-026341",
+    "us_status": "not_reported",
+    "us_emp_for": "0000821026-26-000010"
   },
   "MLKN": {
     "emp": 10544,
@@ -1613,13 +1974,20 @@
     "emp": 40028,
     "med": 8960,
     "emp_for": "0001047340-26-000015",
-    "med_for": "0001193125-26-175837"
+    "med_for": "0001193125-26-175837",
+    "us_status": "found",
+    "us_emp_for": "0001047340-26-000015",
+    "us_emp": 1357,
+    "us_quote": "This population consisted of our full-time, part-time, and temporary employees employed with us as of the determination date, of which 1,357 were located in the United States and 39,364 were located in the other 41 countries in which we operate.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1047340/000119312526175837/fdp-20260424.htm"
   },
   "CWK": {
     "emp": 53000,
     "med": 60408,
     "emp_for": "0001628369-26-000008",
-    "med_for": "0001628369-26-000046"
+    "med_for": "0001628369-26-000046",
+    "us_status": "not_reported",
+    "us_emp_for": "0001628369-26-000008"
   },
   "DAN": {
     "emp": 26900,
@@ -1631,7 +1999,12 @@
     "emp": 1355,
     "med": 72335,
     "emp_for": "0001193125-26-386799",
-    "med_for": "0001193125-26-410500"
+    "med_for": "0001193125-26-410500",
+    "us_status": "north_america",
+    "us_emp_for": "0001193125-26-386799",
+    "us_emp": 1246,
+    "us_quote": "As of June 30, 2026, the Company had 1,355 employees, with 1,246 located in North America, 102 located in Asia, and 7 located in Europe;",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm"
   },
   "TPC": {
     "emp": 7400,
@@ -1683,13 +2056,20 @@
     "emp": 13500,
     "med": 45059,
     "emp_for": "0000070866-26-000006",
-    "med_for": "0000070866-26-000010"
+    "med_for": "0000070866-26-000010",
+    "us_status": "found",
+    "us_emp_for": "0000070866-26-000006",
+    "us_emp": 3780,
+    "us_quote": "As of December 31, 2025, we had nearly 13,500 full-time employees worldwide",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/70866/000007086626000006/ncr-20251231.htm"
   },
   "HPE": {
     "emp": 67000,
     "med": 74276,
     "emp_for": "0001645590-25-000130",
-    "med_for": "0001645590-26-000019"
+    "med_for": "0001645590-26-000019",
+    "us_status": "not_reported",
+    "us_emp_for": "0001645590-25-000130"
   },
   "AMRC": {
     "emp": 1601,
@@ -1732,7 +2112,12 @@
     "emp": 16700,
     "med": 17934,
     "emp_for": "0001477294-26-000007",
-    "med_for": "0001477294-26-000022"
+    "med_for": "0001477294-26-000022",
+    "us_status": "found",
+    "us_emp_for": "0001477294-26-000007",
+    "us_emp": 1300,
+    "us_quote": "Employees | 16.7 | 1.3 | 9.2 | 0.2",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1477294/000147729426000007/st-20251231.htm"
   },
   "ELF": {
     "emp": 849,
@@ -1750,7 +2135,12 @@
     "emp": 9687,
     "med": 91980,
     "emp_for": "0001981599-26-000020",
-    "med_for": "0001981599-26-000046"
+    "med_for": "0001981599-26-000046",
+    "us_status": "found",
+    "us_emp_for": "0001981599-26-000020",
+    "us_emp": 9211,
+    "us_quote": "The total number of United States and Canadian employees was 9,687 as of December 28, 2025.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1981599/000198159926000046/ctri-20260406.htm"
   },
   "DXC": {
     "emp": 115000,
@@ -1777,5 +2167,2390 @@
     "med": 87521,
     "med_for": "0001104659-26-135590",
     "med_year": "fiscal 2026"
+  },
+  "AMZN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001018724-26-000004",
+    "us_med": 53211,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+    "us_med_quote": "For 2025, the median annual total compensation for all U.S. full-time Amazon employees was $53,211, up from $47,990 as reported for 2024",
+    "us_med_for": "0001104659-26-041026"
+  },
+  "KR": {
+    "us_status": "all_us",
+    "us_emp_for": "0001104659-26-037723",
+    "us_emp": 403000,
+    "us_quote": "As of January 31, 2026, Kroger employed more than 403,000 full- and part-time employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm"
+  },
+  "BRK-B": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-083899",
+    "us_emp": 310240,
+    "us_quote": "Berkshire and its operating subsidiaries employed approximately 387,800 people worldwide at the end of 2025, of which approximately 80% were in the United States (“U.S.”) and 19% were represented by unions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+  },
+  "CTSH": {
+    "us_status": "north_america",
+    "us_emp_for": "0001058290-26-000008",
+    "us_emp": 41600,
+    "us_quote": "As of December 31, 2025, we had approximately 351,600 employees, with 256,900 in India, 41,600 in North America, 14,600 in Continental Europe, 7,800 in the United Kingdom and 30,700 in various other locations throughout the rest of the world.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1058290/000105829026000008/ctsh-20251231.htm",
+    "us_med": 140739,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1058290/000130817926000290/ctsh014861-def14a.htm",
+    "us_med_quote": "CEO Pay to U.S. Median Employee Pay (Supplemental pay ratio information) $ 140,739 153 : 1",
+    "us_med_for": "0001308179-26-000290"
+  },
+  "PEP": {
+    "us_status": "found",
+    "us_emp_for": "0000077476-26-000007",
+    "us_emp": 125000,
+    "us_quote": "We employed approximately 306,000 people worldwide as of December 27, 2025, including approximately 125,000 people within the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm"
+  },
+  "SBUX": {
+    "us_status": "found",
+    "us_emp_for": "0000829224-26-000162",
+    "us_emp": 221000,
+    "us_quote": "In the U.S., Starbucks employed approximately 221,000 people, with approximately 214,000 in company-operated coffeehouses and the remainder in corporate support, coffeehouse development, roasting, manufacturing, warehousing, and distribution operations.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm"
+  },
+  "YUMC": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-082824"
+  },
+  "DG": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-032325",
+    "us_emp": 185811,
+    "us_quote": "After applying this exemption, the employee population used to identify the median employee consisted of 185,811 temporary, part-time and full-time employees located solely in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/29534/000110465926040394/tm261322-1_def14a.htm"
+  },
+  "BA": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-004357",
+    "us_emp": 156520,
+    "us_quote": "Human Capital As of December 31, 2025, Boeing’s total workforce was approximately 182,000 with 14% located outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
+  },
+  "HLT": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001585689-26-000007"
+  },
+  "RTX": {
+    "us_status": "found",
+    "us_emp_for": "0000101829-26-000006",
+    "us_emp": 124200,
+    "us_quote": "Our employees were located in 52 countries, with 69% of our employees located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
+  },
+  "CMCSA": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-004994",
+    "us_emp": 125300,
+    "us_quote": "Approximately 30% of our employees were located in over 30 countries outside the United States, with larger workforce concentrations in the United Kingdom, Western Europe, East Asia and South Asia.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1166691/000162828026004994/cmcsa-20251231.htm"
+  },
+  "AAPL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000320193-26-000026"
+  },
+  "CCL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000815097-26-000007"
+  },
+  "G": {
+    "us_status": "found",
+    "us_emp_for": "0001398659-26-000004",
+    "us_emp": 4800,
+    "us_quote": "As of that date, we had more than 147,000 active, full-time employees, of which only approximately 4,800 were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1398659/000114036126008973/ny20066229x771_def14a.htm"
+  },
+  "ORCL": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-277521",
+    "us_emp": 49000,
+    "us_quote": "Workforce As of May 31, 2026, we employed approximately 141,000 full-time employees, of which approximately 49,000 were employed in the U.S. and approximately 92,000 were employed internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm"
+  },
+  "TSLA": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-003952",
+    "us_emp": 77310,
+    "us_quote": "We determined that as of December 31, 2025, Tesla and all our subsidiaries had 135,623 individuals qualifying for this analysis (full-time, part-time and temporary employees other than Mr. Musk, subject to the following bullet), of which approximately 43% were based outside of the U.S. and approxima",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm"
+  },
+  "T": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000732717-26-000120"
+  },
+  "CMG": {
+    "us_status": "found",
+    "us_emp_for": "0001058090-26-000009",
+    "us_emp": 127116,
+    "us_quote": "Of our employees, 127,116 worked in the United States, and 3,185 worked internationally across Canada, France, Germany, and the United Kingdom.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm"
+  },
+  "TMO": {
+    "us_status": "found",
+    "us_emp_for": "0000097745-26-000018",
+    "us_emp": 49721,
+    "us_quote": "We identified the median employee after excluding (per the de minimis exemption) 5,461 non-US employees (representing less than 5% of our total global workforce of 124,207 employees (of which 49,721 are U.S. employees) consisting of 3,524 employees in Mexico and 1,937 employees in the Philippines).",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm"
+  },
+  "TSN": {
+    "us_status": "found",
+    "us_emp_for": "0000100493-26-000079",
+    "us_emp": 107000,
+    "us_quote": "Approximately 107,000 team members were employed in the United States, of whom approximately 102,000 were employed at non-corporate sites such as production facilities, warehouses, truck shops, hatcheries and feed mills.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000079/tsn-20261003.htm"
+  },
+  "MELI": {
+    "us_status": "found",
+    "us_emp_for": "0001099590-26-000006",
+    "us_emp": 27,
+    "us_quote": "Country Number of Employees Brazil 61,139 Mexico 34,336 Argentina 16,726 Colombia 5,848 Chile 3,617 Uruguay 1,858 Peru 65 United States 27",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm"
+  },
+  "GD": {
+    "us_status": "found",
+    "us_emp_for": "0000040533-26-000006",
+    "us_emp": 98280,
+    "us_quote": "Approximately 84% of our employees are based in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"
+  },
+  "ABT": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-010185",
+    "us_emp": 35650,
+    "us_quote": "As of December 31, 2025, Abbott employed approximately 115,000 people, 69% of whom were employed outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm"
+  },
+  "SLB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-021017"
+  },
+  "RHI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000315213-26-000006"
+  },
+  "CPNG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001834584-26-000024"
+  },
+  "RCL": {
+    "us_status": "found",
+    "us_emp_for": "0000884887-26-000007",
+    "us_emp": 4450,
+    "us_quote": "Shoreside Operations (1) 4,450 5,450",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm"
+  },
+  "TEL": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-124497",
+    "us_emp": 7735,
+    "us_quote": "As of September 26, 2025, our global workforce consisted of approximately 81,503 employees, including 7,735 in the U.S. and 73,768 outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1385157/000110465926003934/tel-20260311xdef14a.htm"
+  },
+  "DAL": {
+    "us_status": "found",
+    "us_emp_for": "0000027904-26-000013",
+    "us_emp": 100000,
+    "us_quote": "As of December 31, 2025, we had approximately 103,000 full-time employee equivalents, of which approximately 100,000 were based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm"
+  },
+  "UHS": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-071676",
+    "us_emp": 88100,
+    "us_quote": "approximately 88,100 employees located in the U.S., of which approximately 65,000 were employed full-time",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/352915/000119312526071676/uhs-20251231.htm"
+  },
+  "HON": {
+    "us_status": "found",
+    "us_emp_for": "0000773840-26-000013",
+    "us_emp": 36000,
+    "us_quote": "~36,000 1 of whom are in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000013/hon-20251231.htm"
+  },
+  "TXRH": {
+    "us_status": "all_us",
+    "us_emp_for": "0001104659-26-021292",
+    "us_emp": 101000,
+    "us_quote": "As of December 30, 2025, we employed approximately 101,000 people.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1289460/000110465926021292/txrh-20251230x10k.htm"
+  },
+  "ELV": {
+    "us_status": "found",
+    "us_emp_for": "0001156039-26-000013",
+    "us_emp": 71900,
+    "us_quote": "As of December 31, 2025, our employee population, including all full-time, part-time and temporary workers, consisted of approximately 97,100 individuals, 71,900 in the United States and 25,200 internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm"
+  },
+  "DELL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001571996-26-000008"
+  },
+  "ETN": {
+    "us_status": "found",
+    "us_emp_for": "0001551182-26-000007",
+    "us_emp": 30002,
+    "us_quote": "30,002",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+  },
+  "SW": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-012555",
+    "us_emp": 31860,
+    "us_quote": "As of that date, we had approximately 95,797 full-time, part-time, and seasonal or temporary workers, employed by the Company, consisting of 31,860 U.S. employees and 63,937 non-U.S employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/2005951/000110465926026094/sw-20260501xdef14a.htm"
+  },
+  "MRSH": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000062709-26-000022"
+  },
+  "MDLZ": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-005345",
+    "us_emp": 12000,
+    "us_quote": "At December 31, 2025, our workforce was composed of approximately 12,000 U.S. employees and approximately 79,000 employees outside the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm"
+  },
+  "VZ": {
+    "us_status": "found",
+    "us_emp_for": "0000732712-26-000007",
+    "us_emp": 80010,
+    "us_quote": "Verizon has approximately 89,900 employees on a full-time equivalent basis as of December 31, 2025, 89% of whom are based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm"
+  },
+  "EAT": {
+    "us_status": "all_us",
+    "us_emp_for": "0000703351-26-000029",
+    "us_emp": 85003,
+    "us_quote": "Our employee base as of June 24, 2026, consisted of 85,003 team members",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/703351/000070335126000029/eat-20260624.htm"
+  },
+  "PM": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-005939",
+    "us_emp": 3140,
+    "us_quote": "As the majority of our manufacturing and sales activities are outside of the U.S., 96.3% of our employees (or approximately 81,750) are located outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm"
+  },
+  "JCI": {
+    "us_status": "found",
+    "us_emp_for": "0000833444-26-000108",
+    "us_emp": 31000,
+    "us_quote": "As of September 30, 2026, the Company employed approximately 84,000 people worldwide, of which approximately 31,000 were employed in the United States and approximately 53,000 were outside the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm"
+  },
+  "CRM": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001108524-26-000060"
+  },
+  "META": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-003942"
+  },
+  "DVA": {
+    "us_status": "found",
+    "us_emp_for": "0000927066-26-000012",
+    "us_emp": 56160,
+    "us_quote": "As of December 31, 2025, we employed approximately 78,000 teammates, including our international teammates, with approximately 72% of our teammates located within the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm"
+  },
+  "COF": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000927628-26-000024"
+  },
+  "AMCR": {
+    "us_status": "north_america",
+    "us_emp_for": "0001748790-26-000022",
+    "us_emp": 29250,
+    "us_quote": "The regional breakdown is approximately 39% in North America",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1748790/000174879026000022/amcr-20260630.htm"
+  },
+  "GEV": {
+    "us_status": "found",
+    "us_emp_for": "0001996810-26-000015",
+    "us_emp": 21000,
+    "us_quote": "Our footprint is truly global with approximately 24,000 employees in Europe, 21,000 employees in the U.S., 19,000 employees in Asia, and 6,000 employees in Latin America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm"
+  },
+  "MRK": {
+    "us_status": "found",
+    "us_emp_for": "0000310158-26-000063",
+    "us_emp": 30000,
+    "us_quote": "As of December 31, 2025, the Company had approximately 75,000 employees worldwide, including approximately 30,000 people in the U.S., including Puerto Rico, and approximately 15,000 third-party contractors globally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+  },
+  "SYY": {
+    "us_status": "found",
+    "us_emp_for": "0000096021-26-000033",
+    "us_emp": 52000,
+    "us_quote": "As of June 27, 2026, we employed approximately 75,000 employees, including 52,000 U.S. employees and 23,000 employees outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000033/syy-20260627.htm"
+  },
+  "DE": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-25-122321",
+    "us_emp": 27000,
+    "us_quote": "We had 27,000 total employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm"
+  },
+  "LUV": {
+    "us_status": "all_us",
+    "us_emp_for": "0000092380-26-000004",
+    "us_emp": 72790,
+    "us_quote": "As of December 31, 2025, the Company had 72,790 active full-time equivalent Employees",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm"
+  },
+  "AJG": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-008662",
+    "us_emp": 33840,
+    "us_quote": "As of December 31, 2025, we had approximately 72,000 employees, with approximately 47% in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm"
+  },
+  "OTIS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001781335-26-000011"
+  },
+  "EMR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000032604-26-000054"
+  },
+  "PGR": {
+    "us_status": "all_us",
+    "us_emp_for": "0000080661-26-000086",
+    "us_emp": 70000,
+    "us_quote": "As of December 31, 2025, we had about 70,000 employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000086/pgr-20251231.htm"
+  },
+  "USB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000036104-26-000011"
+  },
+  "CI": {
+    "us_status": "found",
+    "us_emp_for": "0001739940-26-000006",
+    "us_emp": 59580,
+    "us_quote": "As of the end of 2025, The Cigna Group employed approximately 67,700 employees worldwide, with about 88% of our employees based in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm"
+  },
+  "ADP": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000008670-26-000030"
+  },
+  "KO": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-010047",
+    "us_emp": 8900,
+    "us_quote": "As of December 31, 2025 and 2024, our Company had approximately 65,900 and 69,700 employees, respectively, of which approximately 8,900 were located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm"
+  },
+  "LIN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011430"
+  },
+  "EXLS": {
+    "us_status": "found",
+    "us_emp_for": "0001297989-26-000008",
+    "us_emp": 2900,
+    "us_quote": "complemented by teams of about 4,100 in South Africa, 2,900 in the United States and 1,500 across other countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000008/exls-20251231.htm",
+    "us_med": 108229,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1297989/000119312526181891/d885936ddef14a.htm",
+    "us_med_quote": "Pay Ratio – United States employees Chief Executive Officer’s annual total compensation $ 16,201,761 Median employee’s annual total compensation $ 108,229",
+    "us_med_for": "0001193125-26-181891"
+  },
+  "GPC": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000040987-26-000003"
+  },
+  "BLMN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001546417-26-000009"
+  },
+  "CAH": {
+    "us_status": "found",
+    "us_emp_for": "0000721371-26-000038",
+    "us_emp": 45800,
+    "us_quote": "As of June 30, 2026, we had approximately 63,900 employees globally, of which approximately: • 18,100 are based outside the United States;",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/721371/000072137126000038/cah-20260630.htm"
+  },
+  "MU": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000723125-26-000023"
+  },
+  "WM": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-012049",
+    "us_emp": 53600,
+    "us_quote": "Approximately 53,600 employees were located within the U.S. and 6,900 employees were located outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm"
+  },
+  "AON": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-008116"
+  },
+  "DHR": {
+    "us_status": "north_america",
+    "us_emp_for": "0000313616-26-000062",
+    "us_emp": 22000,
+    "us_quote": "As of December 31, 2025, the Company had approximately 60,000 employees (whom we refer to as “associates”), of whom approximately 22,000 were employed in North America, 20,000 in Western Europe, 3,000 in other developed markets and 15,000 in high-growth markets.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm"
+  },
+  "PH": {
+    "us_status": "found",
+    "us_emp_for": "0000076334-26-000105",
+    "us_emp": 29020,
+    "us_quote": "As of June 30, 2026, we employed approximately 59,850 persons that we refer to as “team members,” of whom approximately 30,830 were employed by foreign subsidiaries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm"
+  },
+  "GE": {
+    "us_status": "found",
+    "us_emp_for": "0000040545-26-000008",
+    "us_emp": 30000,
+    "us_quote": "At December 31, 2025, GE Aerospace and consolidated affiliates employed approximately 57,000 people, of whom approximately 30,000 were employed in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm"
+  },
+  "QCOM": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000804328-26-000128"
+  },
+  "BKR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001701605-26-000007"
+  },
+  "SYK": {
+    "us_status": "found",
+    "us_emp_for": "0000310764-26-000010",
+    "us_emp": 28000,
+    "us_quote": "On December 31, 2025 we had approximately 56,000 employees globally, with approximately 28,000 employees in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/syk-20251231.htm"
+  },
+  "GEHC": {
+    "us_status": "found",
+    "us_emp_for": "0001932393-26-000007",
+    "us_emp": 17280,
+    "us_quote": "Of our approximately 54,000 colleagues, 32% are located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1932393/000193239326000007/gehc-20251231.htm"
+  },
+  "QSR": {
+    "us_status": "found",
+    "us_emp_for": "0001618756-26-000017",
+    "us_emp": 33700,
+    "us_quote": "Of our total employees as of December 31, 2025, approximately 33,700 were in the United States, approximately 2,100 were in Canada, and approximately 17,700 were based internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1618756/000161875626000017/qsr-20251231.htm"
+  },
+  "ACM": {
+    "us_status": "found",
+    "us_emp_for": "0000868857-26-000026",
+    "us_emp": 18000,
+    "us_quote": "At the end of our fiscal 2026, we employed approximately 52,000 persons, of whom approximately 18,000 were employed in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm"
+  },
+  "R": {
+    "us_status": "north_america",
+    "us_emp_for": "0000085961-26-000007",
+    "us_emp": 51600,
+    "us_quote": "As of December 31, 2025, we had 51,600 total employees in North America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/85961/000008596126000007/r-20251231.htm"
+  },
+  "COHR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000820318-26-000020"
+  },
+  "LLY": {
+    "us_status": "found",
+    "us_emp_for": "0000059478-26-000013",
+    "us_emp": 23000,
+    "us_quote": "At the end of 2025, we employed approximately 50,000 people, including approximately 27,000 employees outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+  },
+  "YUM": {
+    "us_status": "found",
+    "us_emp_for": "0001041061-26-000084",
+    "us_emp": 28000,
+    "us_quote": "As of December 31, 2025, the Company and its subsidiaries employed approximately 49,000 persons (collectively referred to throughout this filing as “our employees” or “YUM employees”), including approximately 28,000 employees in the U.S. and approximately 21,000 employees outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1041061/000104106126000084/yum-20251231.htm"
+  },
+  "CAKE": {
+    "us_status": "north_america",
+    "us_emp_for": "0001104659-26-018643",
+    "us_emp": 48400,
+    "us_quote": "As of December 30, 2025, we employed approximately 48,400 people, with approximately 47,075 in our restaurants and the remainder in our corporate support center, FRC headquarters and bakery facilities.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/887596/000110465926018643/cake-20251230x10k.htm"
+  },
+  "CTAS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000723254-26-000028"
+  },
+  "ECL": {
+    "us_status": "north_america",
+    "us_emp_for": "0001104659-26-018357",
+    "us_emp": 20640,
+    "us_quote": "Approximately 43% of our employees are employed in North America, 21% in Europe, 12% in Latin America, 8% in Asia Pacific, 8% in India, Middle East and Africa, and 8% in Greater China.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/31462/000110465926018357/ecl-20251231x10k.htm"
+  },
+  "CARR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001783180-26-000008"
+  },
+  "ENSG": {
+    "us_status": "all_us",
+    "us_emp_for": "0001125376-26-000007",
+    "us_emp": 46000,
+    "us_quote": "At December 31, 2025, we had approximately 46,000 full-time equivalent employees who were employed by our Service Center and our independent subsidiaries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1125376/000112537626000007/ensg-20251231.htm"
+  },
+  "MET": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001099219-26-000013"
+  },
+  "AEO": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-132097",
+    "us_emp": 39000,
+    "us_quote": "We employed approximately 39,000 associates in the U.S., of whom approximately 31,000 were part-time or seasonal associates.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/919012/000119312526132097/aeo-20260131.htm"
+  },
+  "CB": {
+    "us_status": "north_america",
+    "us_emp_for": "0000896159-26-000005",
+    "us_emp": 16650,
+    "us_quote": "Our workforce is distributed across the following regions: 40 percent in Asia, 37 percent in North America, 13 percent in Latin America, and 10 percent in Europe/Eurasia/Africa.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm"
+  },
+  "LHX": {
+    "us_status": "found",
+    "us_emp_for": "0000202058-26-000015",
+    "us_emp": 40500,
+    "us_quote": "Of our total employees, 90% were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm"
+  },
+  "SPGI": {
+    "us_status": "found",
+    "us_emp_for": "0000064040-26-000013",
+    "us_emp": 11050,
+    "us_quote": "As of December 31, 2025, we had approximately 44,500 permanent employees located worldwide, including around 26,200 in Asia, 11,050 in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm"
+  },
+  "EME": {
+    "us_status": "all_us",
+    "us_emp_for": "0000105634-26-000025",
+    "us_emp": 44000,
+    "us_quote": "At December 31, 2025, we employed approximately 44,000 people, all of whom were located within the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/105634/000010563426000025/eme-20251231.htm"
+  },
+  "FIS": {
+    "us_status": "found",
+    "us_emp_for": "0001136893-26-000013",
+    "us_emp": 17000,
+    "us_quote": "As of December 31, 2025, we had more than 44,000 employees, including over 27,000 employees principally employed outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm"
+  },
+  "LKQ": {
+    "us_status": "north_america",
+    "us_emp_for": "0001065696-26-000012",
+    "us_emp": 17000,
+    "us_quote": "approximately 17,000 are based in North America",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1065696/000106569626000012/lkq-20251231.htm"
+  },
+  "SANM": {
+    "us_status": "found",
+    "us_emp_for": "0000897723-26-000048",
+    "us_emp": 4349,
+    "us_quote": "we had 35,111 full-time, part-time and temporary employees, 4,349 of whom were U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/897723/000130817926000017/sanm-20260123.htm"
+  },
+  "TT": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-005731",
+    "us_emp": 28000,
+    "us_quote": "As of December 31, 2025, we employed approximately, 44,000 people in 62 countries including over 16,000 employees outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm"
+  },
+  "SWK": {
+    "us_status": "found",
+    "us_emp_for": "0000093556-26-000009",
+    "us_emp": 15230,
+    "us_quote": "Approximately 35% of total employees were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/93556/000009355626000009/swk-20260103.htm"
+  },
+  "ANF": {
+    "us_status": "found",
+    "us_emp_for": "0001018840-26-000012",
+    "us_emp": 34800,
+    "us_quote": "As of January 31, 2026, the Company employed approximately 34,800 associates in the U.S., and employed approximately 8,400 associates outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000012/anf-20260131.htm"
+  },
+  "ADM": {
+    "us_status": "north_america",
+    "us_emp_for": "0000007084-26-000011",
+    "us_emp": 18851,
+    "us_quote": "North America 8,802 9,904 145 18,851",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/7084/000000708426000011/adm-20251231.htm",
+    "us_med": 108469,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/7084/000119312526126218/d911479ddef14a.htm",
+    "us_med_quote": "Applying this methodology to our employees located in the United States only (other than our Board Chair and CEO), we determined that our median employee in fiscal year 2025 had annual total compensation in the amount of $108,469.",
+    "us_med_for": "0001193125-26-126218"
+  },
+  "WHR": {
+    "us_status": "found",
+    "us_emp_for": "0000106640-26-000009",
+    "us_emp": 16086,
+    "us_quote": "As of December 31, 2025, we had 40,801 employees, with 16,086 employees based in the United States and 24,715 employees located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/106640/000119312526100387/d41071ddef14a.htm"
+  },
+  "MA": {
+    "us_status": "found",
+    "us_emp_for": "0001141391-26-000013",
+    "us_emp": 11940,
+    "us_quote": "As of December 31, 2025, we employed approximately 39,800 persons globally, of which approximately 70% were employed outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm"
+  },
+  "FISV": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000798354-26-000009"
+  },
+  "PRU": {
+    "us_status": "found",
+    "us_emp_for": "0001137774-26-000048",
+    "us_emp": 13879,
+    "us_quote": "U.S. 13,879 13,687",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1137774/000113777426000048/pru-20251231.htm"
+  },
+  "HCSG": {
+    "us_status": "all_us",
+    "us_emp_for": "0000731012-26-000009",
+    "us_emp": 36000,
+    "us_quote": "At December 31, 2025, we employed approximately 36,000 people",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/731012/000073101226000009/hcsg-20251231.htm"
+  },
+  "KMB": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-007567",
+    "us_emp": 10923,
+    "us_quote": "At that date, we had 36,122 employees, of which 10,923 were U.S. employees and 25,199 were non-U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/55785/000162828026020404/kmb-20260323.htm"
+  },
+  "UHAL": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-241850",
+    "us_emp": 32600,
+    "us_quote": "As of March 31, 2026, we employed approximately 32,600 people in the United States and approximately 2,100 in Canada",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/4457/000119312526241850/uhal-20260331.htm"
+  },
+  "CNH": {
+    "us_status": "found",
+    "us_emp_for": "0001567094-26-000006",
+    "us_emp": 9129,
+    "us_quote": "As of December 31, 2025, CNH had 34,197 employees including 9,129 employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1567094/000156709426000006/cnhi-20251231.htm"
+  },
+  "BG": {
+    "us_status": "north_america",
+    "us_emp_for": "0001628280-26-009842",
+    "us_emp": 6800,
+    "us_quote": "As of December 31, 2025, we employed approximately 34,000 people.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm"
+  },
+  "TXT": {
+    "us_status": "found",
+    "us_emp_for": "0000217346-26-000006",
+    "us_emp": 27200,
+    "us_quote": "At January 3, 2026, we employed approximately 34,000 employees worldwide, with approximately 80% located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/217346/000021734626000006/txt-20260103.htm"
+  },
+  "LAUR": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-009479",
+    "us_emp": 43,
+    "us_quote": "As of such date, our total global workforce was approximately 31,251 employees, comprised of 43 U.S. employees and 31,208 non-U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/912766/000162828026024338/a2026proxystatement.htm"
+  },
+  "BMY": {
+    "us_status": "found",
+    "us_emp_for": "0000014272-26-000004",
+    "us_emp": 17550,
+    "us_quote": "Approximately 54% of our employees are located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm"
+  },
+  "NXPI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001413447-26-000008"
+  },
+  "NOV": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-048350",
+    "us_emp": 10750,
+    "us_quote": "34% percent of NOV employees work in the United States, 21% in Europe, 14% in Latin America, 13% in the Asia Pacific region, 11% in the Middle East and Africa, 4% in Canada and 3% in China.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1021860/000119312526048350/nov-20251231.htm"
+  },
+  "DASH": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001792789-26-000013"
+  },
+  "ADBE": {
+    "us_status": "found",
+    "us_emp_for": "0000796343-26-000003",
+    "us_emp": 15680,
+    "us_quote": "As of November 28, 2025, we employed 31,360 people, of which 50% were in the United States and 50% were in our international locations.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm"
+  },
+  "MAT": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-010716",
+    "us_emp": 5000,
+    "us_quote": "Approximately 26,000 employees (85% of the total workforce) are located outside the United States, with a significant global manufacturing labor workforce of approximately 22,000 employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/mat-20251231.htm"
+  },
+  "URBN": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-137916",
+    "us_emp": 25548,
+    "us_quote": "Including all full-time, part-time, seasonal and temporary employees, as required by SEC rules, we had 25,548 U.S. and 3,179 non-U.S. employees on that date.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/912615/000119312526137990/d42640ddef14a.htm"
+  },
+  "WAB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-008067"
+  },
+  "AMKR": {
+    "us_status": "found",
+    "us_emp_for": "0001047127-26-000014",
+    "us_emp": 310,
+    "us_quote": "As of December 31, 2025, Amkor employed 30,800 employees, of whom approximately 95%, 4% and 1% resided in the Asia-Pacific region, Europe and the United States, respectively.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm"
+  },
+  "KDP": {
+    "us_status": "found",
+    "us_emp_for": "0001418135-26-000016",
+    "us_emp": 23200,
+    "us_quote": "In the U.S., we have approximately 23,200 employees, of which approximately 5,700 employees are covered by union collective bargaining agreements.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1418135/000141813526000016/kdp-20251231.htm"
+  },
+  "LAD": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001023128-26-000015"
+  },
+  "STX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001137789-26-000159"
+  },
+  "FCX": {
+    "us_status": "found",
+    "us_emp_for": "0000831259-26-000012",
+    "us_emp": 13900,
+    "us_quote": "At December 31, 2025, we had approximately 29,000 employees (13,900 in the U.S., 7,300 in South America, 6,600 in Indonesia and 1,200 in Europe and other locations).",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/fcx-20251231.htm"
+  },
+  "SSNC": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-076745",
+    "us_emp": 11000,
+    "us_quote": "As of December 31, 2025, we had approximately 28,800 full-time employees, including approximately 17,800 in our international operations",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526076745/ssnc-20251231.htm"
+  },
+  "SNPS": {
+    "us_status": "found",
+    "us_emp_for": "0000883241-25-000028",
+    "us_emp": 6440,
+    "us_quote": "As of fiscal 2025 year-end, Synopsys had approximately 28,000 employees, with about 23% in the United States and 77% in other locations worldwide.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm"
+  },
+  "CNK": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-056015",
+    "us_emp": 18300,
+    "us_quote": "We currently have approximately 18,300 employees in the U.S., approximately 21% of whom are full-time employees and 79% of whom are part-time employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1385280/000119312526056015/cnk-20251231.htm"
+  },
+  "PAG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-012830"
+  },
+  "SIG": {
+    "us_status": "north_america",
+    "us_emp_for": "0000832988-26-000055",
+    "us_emp": 24166,
+    "us_quote": "Total North America team members 24,166 24,517",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/sig-20260131.htm"
+  },
+  "GPN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001123360-26-000008"
+  },
+  "PVH": {
+    "us_status": "found",
+    "us_emp_for": "0000078239-26-000021",
+    "us_emp": 8840,
+    "us_quote": "Approximately 34% of our associates are employed in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000021/pvh-20260201.htm"
+  },
+  "HWM": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000004281-26-000012"
+  },
+  "SCI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-007695"
+  },
+  "UVV": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-039511",
+    "us_med": 52291,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/102037/000162828026046310/uvv-20260624.htm",
+    "us_med_quote": "This resulted in a total annual compensation of the median U.S. employee for fiscal year 2026 of $52,291.",
+    "us_med_for": "0001628280-26-046310"
+  },
+  "GWW": {
+    "us_status": "north_america",
+    "us_emp_for": "0000277135-26-000011",
+    "us_emp": 22500,
+    "us_quote": "Approximately 90% of these team members are located in North America and 10% in Asia.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm"
+  },
+  "BLK": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-071966"
+  },
+  "ADI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000006281-26-000089"
+  },
+  "FIVE": {
+    "us_status": "all_us",
+    "us_emp_for": "0001177609-26-000010",
+    "us_emp": 24600,
+    "us_quote": "As of January 31, 2026, we employed approximately 7,800 full-time and 16,800 part-time crew.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000010/five-20260131.htm"
+  },
+  "FNF": {
+    "us_status": "found",
+    "us_emp_for": "0001331875-26-000026",
+    "us_emp": 18764,
+    "us_quote": "As of December 31, 2025, out of the 18,764 U.S. based employees under FNF, 69% of the total workforce are women and 31% are men.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000026/fnf-20251231.htm"
+  },
+  "BKNG": {
+    "us_status": "found",
+    "us_emp_for": "0001075531-26-000009",
+    "us_emp": 2900,
+    "us_quote": "As of December 31, 2025, we employed approximately 24,300 employees, of which approximately 2,900 were based in the United States and approximately 21,400 outside the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm"
+  },
+  "WCN": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-013700",
+    "us_emp": 20471,
+    "us_quote": "As of December 31, 2025, Waste Connections employed approximately 24,214 active employees, including 11,347 commercial truck drivers and 2,020 mechanics, with 20,471 employees in the U.S. and 3,743 in Canada.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1318220/000110465926013700/wcn-20251231x10k.htm"
+  },
+  "NTRS": {
+    "us_status": "north_america",
+    "us_emp_for": "0000073124-26-000016",
+    "us_emp": 9760,
+    "us_quote": "The regional breakout of our employee base is 42% Asia-Pacific, 41% North America, and 17% Europe, Middle East, and Africa.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000016/ntrs-20251231.htm"
+  },
+  "PYPL": {
+    "us_status": "found",
+    "us_emp_for": "0001633917-26-000024",
+    "us_emp": 9600,
+    "us_quote": "Our global employees work predominantly full-time and represent 142 nationalities, across 28 countries, including approximately 9,600 located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000024/pypl-20251231.htm"
+  },
+  "RL": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-037074",
+    "us_emp": 9400,
+    "us_quote": "Approximately 9,400 of our employees are located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/rl-20260328.htm"
+  },
+  "BTSG": {
+    "us_status": "all_us",
+    "us_emp_for": "0001193125-26-079454",
+    "us_emp": 23500,
+    "us_quote": "As of December 31, 2025, we had over 23,500 full-time equivalent employees at the Company.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1865782/000119312526079454/btsg-20251231.htm"
+  },
+  "CCK": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-012904"
+  },
+  "GRMN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-056028"
+  },
+  "GPK": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001408075-26-000009"
+  },
+  "MKL": {
+    "us_status": "found",
+    "us_emp_for": "0001096343-26-000020",
+    "us_emp": 18980,
+    "us_quote": "of which approximately 18,980 were U.S. employees and approximately 3,183 were non-U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000033/mkl-20260401.htm"
+  },
+  "BRO": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-046984"
+  },
+  "CLH": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000822818-26-000009"
+  },
+  "HGV": {
+    "us_status": "found",
+    "us_emp_for": "0001674168-26-000017",
+    "us_emp": 20270,
+    "us_quote": "Of our 23,152 employees, 20,270 are U.S. employees and 2,882 are non-U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1674168/000114036126009850/ny20063224x1_def14a.htm"
+  },
+  "ARW": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-012765"
+  },
+  "INGM": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-013588"
+  },
+  "AIG": {
+    "us_status": "north_america",
+    "us_emp_for": "0000005272-26-000023",
+    "us_emp": 5970,
+    "us_quote": "At December 31, 2025, we had approximately 22,100 employees based in approximately 45 countries, of which 27 percent are located in North America, 47 percent are in the Asia Pacific region and the remaining 26 percent are in the European, Middle East and Africa (EMEA region) and Latin America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/5272/000000527226000023/aig-20251231.htm"
+  },
+  "AGCO": {
+    "us_status": "found",
+    "us_emp_for": "0000880266-26-000010",
+    "us_emp": 4000,
+    "us_quote": "Of our worldwide employees, approximately 4,000 are located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/880266/000088026626000010/agco-20251231.htm"
+  },
+  "FCFS": {
+    "us_status": "found",
+    "us_emp_for": "0000840489-26-000032",
+    "us_emp": 8300,
+    "us_quote": "The Company employed approximately 8,300 employees in the U.S. as of December 31, 2025, including approximately 1,200 persons employed in executive, supervisory, administrative and accounting functions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/840489/000084048926000032/fcfs-20251231.htm"
+  },
+  "SON": {
+    "us_status": "found",
+    "us_emp_for": "0000091767-26-000008",
+    "us_emp": 7700,
+    "us_quote": "Sonoco had approximately 22,000 full-time equivalent employees as of December 31, 2025, of which approximately 35% are located in the United States, 42% in Europe, and 23% in other geographies.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/91767/000009176726000008/son-20251231.htm"
+  },
+  "XYL": {
+    "us_status": "found",
+    "us_emp_for": "0001524472-26-000012",
+    "us_emp": 9000,
+    "us_quote": "We have approximately 9,000 employees in the U.S., 7,000 in western Europe, and 5,000 in the emerging markets, with the remaining 1,000 in other geographies in which we operate.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1524472/000152447226000012/xyl-20251231.htm"
+  },
+  "PANW": {
+    "us_status": "found",
+    "us_emp_for": "0001327567-26-000023",
+    "us_emp": 10726,
+    "us_quote": "As of that date, we (including our consolidated subsidiaries) had approximately 21,173 full-time, part-time and intern employees, of whom approximately 10,726 were located in the United States and approximately 10,447 were located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1327567/000130817926000432/panw-20261027.htm"
+  },
+  "NWSA": {
+    "us_status": "found",
+    "us_emp_for": "0001564708-26-000175",
+    "us_emp": 7900,
+    "us_quote": "As of June 30, 2026, the Company had approximately 21,700 employees, of whom approximately 7,900 were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000175/nws-20260630.htm"
+  },
+  "CTVA": {
+    "us_status": "north_america",
+    "us_emp_for": "0001755672-26-000004",
+    "us_emp": 10110,
+    "us_quote": "In order to address regional specific customer needs within its global business, the company has a geographically diverse employee base with 47 percent, 21 percent, 20 percent, and 12 percent located in the North America, Latin America, EMEA, and Asia-Pacific regions, respectively.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm"
+  },
+  "IR": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-008617",
+    "us_emp": 6100,
+    "us_quote": "As of December 31, 2025, we had over 21,000 employees, with approximately 6,100 of them working in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm"
+  },
+  "TPR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001116132-26-000018"
+  },
+  "BHC": {
+    "us_status": "found",
+    "us_emp_for": "0000885590-26-000023",
+    "us_emp": 6770,
+    "us_quote": "We determined that, as of December 31, 2025, our employee population consisted of approximately 20,500 individuals (of which 13,250 were B+L employees and of which approximately 33% were located in the United States and 67% were located in jurisdictions outside the United States).",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/885590/000114036126013816/ny20055690x1_def14a.htm"
+  },
+  "ALGN": {
+    "us_status": "found",
+    "us_emp_for": "0001097149-26-000014",
+    "us_emp": 1858,
+    "us_quote": "We determined that, as of December 31, 2025, we had 20,383 total employees worldwide, of which 1,858 were employed in the United States;",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1097149/000109714926000023/algn-20260407.htm"
+  },
+  "IT": {
+    "us_status": "found",
+    "us_emp_for": "0000749251-26-000112",
+    "us_emp": 10250,
+    "us_quote": "At December 31, 2025, we had 20,244 employees globally, 9,994 of which were outside of the U.S., and the overwhelming majority of our employees were full time.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/749251/000074925126000112/it-20251231.htm"
+  },
+  "DBD": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000028823-26-000008"
+  },
+  "EXPD": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-071569",
+    "us_emp": 6800,
+    "us_quote": "United States 6,800",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/746515/000119312526071569/expd-20251231.htm"
+  },
+  "GME": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001326380-26-000013"
+  },
+  "NATL": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-012576",
+    "us_emp": 3600,
+    "us_quote": "14% in the Americas, excluding the United States; and 18% in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1974138/000162828026012576/ncr-20251231.htm"
+  },
+  "RJF": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000720005-26-000086"
+  },
+  "GHC": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-011405",
+    "us_emp": 11930,
+    "us_quote": "The Company employs approximately 19,920 people worldwide, of which approximately 11,930 are employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/104889/000162828026011405/ghc-20251231.htm"
+  },
+  "PFG": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-017031",
+    "us_emp": 11600,
+    "us_quote": "As of December 31, 2025, we employed approximately 19,700 people across the globe, including approximately 11,600 employees who work in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926017031/pfg-20251231x10k.htm"
+  },
+  "HSY": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-008586"
+  },
+  "HNI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000048287-26-000084"
+  },
+  "THO": {
+    "us_status": "found",
+    "us_emp_for": "0000730263-26-000027",
+    "us_emp": 11900,
+    "us_quote": "At July 31, 2026, we employed approximately 19,500 full-time employees worldwide, including approximately 11,900 full-time employees in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000027/tho-20260731.htm"
+  },
+  "ROP": {
+    "us_status": "found",
+    "us_emp_for": "0000882835-26-000009",
+    "us_emp": 13100,
+    "us_quote": "As of December 31, 2025, we employed approximately 19,400 people worldwide on a consolidated basis, of which approximately 13,100 were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/882835/000088283526000009/rop-20251231.htm"
+  },
+  "TNL": {
+    "us_status": "found",
+    "us_emp_for": "0001361658-26-000009",
+    "us_emp": 14500,
+    "us_quote": "As of December 31, 2025, our global team was comprised of 19,300 associates, 4,800 of whom work outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1361658/000136165826000009/tnl-20251231.htm"
+  },
+  "FAF": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-055516",
+    "us_emp": 12143,
+    "us_quote": "As of December 31, 2025, the Company employed 19,102 employees, with 12,143 of them located in the United States and 6,959 outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1472787/000119312526055516/faf-20251231.htm"
+  },
+  "LEVI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000094845-26-000008"
+  },
+  "SGI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001206264-26-000015"
+  },
+  "INTU": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000896878-26-000037"
+  },
+  "TTMI": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-051976",
+    "us_emp": 5900,
+    "us_quote": "Of our 5,900 U.S. employees, 50 are represented by unions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526051976/ttmi-20251229.htm"
+  },
+  "GEO": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-071747",
+    "us_emp": 16020,
+    "us_quote": "Approximately 89% of our total employees are located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/923796/000119312526116014/d923546ddef14a.htm"
+  },
+  "MAS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000062996-26-000005"
+  },
+  "MCHP": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000827054-26-000016",
+    "us_med": 117751,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/827054/000082705426000026/mchp-20260701.htm",
+    "us_med_quote": "The estimated median of the annual total compensation of all our U.S. based employees, excluding our CEO, was $117,751.",
+    "us_med_for": "0000827054-26-000026"
+  },
+  "PAYX": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-307785",
+    "us_emp": 15050,
+    "us_quote": "Approximately 87% of our employees are located in the U.S. and 13% are located in jurisdictions outside the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/723531/000119312526382805/d111983ddef14a.htm"
+  },
+  "COKE": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-009057",
+    "us_emp": 17000,
+    "us_quote": "As of December 31, 2025, we employed approximately 17,000 employees which we refer to as “teammates,”",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/317540/000162828026009057/coke-20251231.htm"
+  },
+  "ZBH": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-059853",
+    "us_emp": 7000,
+    "us_quote": "Approximately 7,000 employees are located within the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1136869/000119312526059853/zbh-20251231.htm"
+  },
+  "KEYS": {
+    "us_status": "found",
+    "us_emp_for": "0001601046-25-000127",
+    "us_emp": 5500,
+    "us_quote": "Of these, 5,800 were based in the Americas (including 5,500 in the United States), 3,600 in Europe, and 7,400 in the Asia Pacific region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1601046/000160104625000127/keys-20251031.htm"
+  },
+  "VVX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001601548-26-000015"
+  },
+  "MCO": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-009136",
+    "us_emp": 5043,
+    "us_quote": "Total MCO U.S. 5,043",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026009136/mco-20251231.htm"
+  },
+  "BR": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-052243",
+    "us_emp": 6591,
+    "us_quote": "Our calculation was comprised of a population of 15,108 employees globally (after excluding the 764 non-U.S. employees described above), of which 6,591 employees were in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126037937/ny20075597x1_def14a.htm"
+  },
+  "EW": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001099800-26-000009"
+  },
+  "FLS": {
+    "us_status": "north_america",
+    "us_emp_for": "0000030625-26-000003",
+    "us_emp": 4900,
+    "us_quote": "Regionally, approximately 4,900 of our associates are in North America, approximately 1,600 of our associates are in Latin America, approximately 5,500 of our associates are in Europe, the Middle East and Africa, and approximately 4,000 of our associates are in Asia Pacific.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm"
+  },
+  "TDY": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001094285-26-000017"
+  },
+  "RS": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-020651",
+    "us_emp": 14100,
+    "us_quote": "As of December 31, 2025, we had 15,700 employees worldwide, of which approximately 14,100 were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/861884/000110465926020651/rs-20251231x10k.htm"
+  },
+  "REGN": {
+    "us_status": "found",
+    "us_emp_for": "0000872589-26-000008",
+    "us_emp": 11961,
+    "us_quote": "As of December 31, 2025, we had 15,410 full-time employees, consisting of 11,961 employed in the United States, 2,149 employed in Ireland, and 1,300 employed in other countries (primarily in the United Kingdom, Japan, and Germany).",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm"
+  },
+  "D": {
+    "us_status": "all_us",
+    "us_emp_for": "0001193125-26-063120",
+    "us_emp": 15200,
+    "us_quote": "At December 31, 2025 , Dominion Energy had approximately 15,200 full-time employees, of which approximately 3,400 are subject to collective bargaining agreements, including approximately 6,700 full-time employees at Virginia Power, of which approximately 2,700 are subject to collective bargaining ag",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/715957/000119312526063120/d-20251231.htm"
+  },
+  "FTNT": {
+    "us_status": "found",
+    "us_emp_for": "0001262039-26-000007",
+    "us_emp": 4530,
+    "us_quote": "approximately 30% of whom were employed in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm"
+  },
+  "AVT": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-096346"
+  },
+  "DAR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000916540-26-000008"
+  },
+  "EFX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000033185-26-000010"
+  },
+  "AA": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-077167"
+  },
+  "WEN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000030697-26-000009"
+  },
+  "AIZ": {
+    "us_status": "north_america",
+    "us_emp_for": "0001267238-26-000010",
+    "us_emp": 10660,
+    "us_quote": "While 72% of our employee base was located in North America",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm"
+  },
+  "CDW": {
+    "us_status": "found",
+    "us_emp_for": "0001402057-26-000011",
+    "us_emp": 11200,
+    "us_quote": "We have approximately 14,800 coworkers across the globe, with 11,200 coworkers in the US and 3,600 coworkers in international locations.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1402057/000140205726000011/cdw-20251231.htm"
+  },
+  "NSIT": {
+    "us_status": "north_america",
+    "us_emp_for": "0000932696-26-000007",
+    "us_emp": 11017,
+    "us_quote": "As of December 31, 2025, we employed 14,505 teammates.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000007/nsit-20251231.htm"
+  },
+  "ZTS": {
+    "us_status": "found",
+    "us_emp_for": "0001555280-26-000011",
+    "us_emp": 6800,
+    "us_quote": "As of December 31, 2025, we had approximately 14,500 employees worldwide, which included approximately 6,800 employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000011/zts-20251231.htm"
+  },
+  "ADSK": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000769397-26-000015"
+  },
+  "ARCB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-019699"
+  },
+  "AYI": {
+    "us_status": "found",
+    "us_emp_for": "0001144215-26-000052",
+    "us_emp": 4300,
+    "us_quote": "We employed approximately 13,900 employees at August 31, 2026, of which approximately 4,300 were employed in the United States and approximately 8,200 were employed in Mexico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1144215/000114421526000052/ayi-20260831.htm",
+    "us_med": 90533,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1144215/000114421526000066/ayi-20261210.htm",
+    "us_med_quote": "For fiscal 2026 , the median of total annual compensation of all of the Company’s U.S. associates, other than Mr. Ashe, was $90,533 .",
+    "us_med_for": "0001144215-26-000066"
+  },
+  "NBR": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-014997",
+    "us_emp": 4100,
+    "us_quote": "Of the 2025 workforce, approximately 9,800 employees were located outside the United States, compared to approximately 8,800 in the prior year.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1163739/000110465926014997/nbr-20251231x10k.htm"
+  },
+  "EIX": {
+    "us_status": "all_us",
+    "us_emp_for": "0000827052-26-000012",
+    "us_emp": 13725,
+    "us_quote": "At December 31, 2025, Edison International had an aggregate of 13,725 employees (excluding interns and employees on leaves of absence), of which 13,235 were full-time employees of SCE or its subsidiaries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm"
+  },
+  "FND": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-009770",
+    "us_emp": 13713,
+    "us_quote": "our employee population consisted of approximately 13,723 individuals with 13,713 of these employees located in the United States and 10 located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1507079/000162828026020341/fnd-20260323.htm"
+  },
+  "AMP": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000820027-26-000011"
+  },
+  "AEIS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-014731"
+  },
+  "EMN": {
+    "us_status": "north_america",
+    "us_emp_for": "0000915389-26-000013",
+    "us_emp": 9360,
+    "us_quote": "The table below shows the percentage of the Company's global employee population by region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm"
+  },
+  "PSMT": {
+    "us_status": "found",
+    "us_emp_for": "0001041803-26-000039",
+    "us_emp": 520,
+    "us_quote": "Approximately 96% of our employees were employed outside of the United States, and about 1,800 employees were represented by labor unions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1041803/000104180326000039/psmt-20260831.htm"
+  },
+  "SNA": {
+    "us_status": "found",
+    "us_emp_for": "0000091440-26-000045",
+    "us_emp": 7300,
+    "us_quote": "As of January 3, 2026, Snap-on employed approximately 13,000 people worldwide, of which approximately 7,300 were employed in the United States and approximately 5,700 were outside the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/91440/000009144026000045/sna-20260103.htm"
+  },
+  "ICE": {
+    "us_status": "found",
+    "us_emp_for": "0001571949-26-000004",
+    "us_emp": 7551,
+    "us_quote": "In the U.S., we had a total of 7,551 employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1571949/000157194926000004/ice-20251231.htm"
+  },
+  "BOOT": {
+    "us_status": "all_us",
+    "us_emp_for": "0001104659-26-061346",
+    "us_emp": 12700,
+    "us_quote": "As of March 28, 2026, we employed approximately 3,800 full-time and 8,900 part-time Partners",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1610250/000110465926061346/boot-20260328x10k.htm"
+  },
+  "IESC": {
+    "us_status": "all_us",
+    "us_emp_for": "0001048268-26-000175",
+    "us_emp": 12661,
+    "us_quote": "At September 30, 2026, we had 12,661 employees, of which 12,583 were full-time employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000175/iesc-20260930.htm"
+  },
+  "STGW": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000876883-26-000010"
+  },
+  "PRMB": {
+    "us_status": "north_america",
+    "us_emp_for": "0001628280-26-012779",
+    "us_emp": 12600,
+    "us_quote": "As of December 31, 2025, we had over 12,600 associates.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/2042694/000162828026012779/prmb-20251231.htm"
+  },
+  "LCII": {
+    "us_status": "north_america",
+    "us_emp_for": "0000763744-26-000011",
+    "us_emp": 10900,
+    "us_quote": "As of December 31, 2025, Lippert had approximately 12,300 full-time team members, including 10,900 in North America and 1,400 internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000011/lcii-20251231.htm"
+  },
+  "EBAY": {
+    "us_status": "found",
+    "us_emp_for": "0001065088-26-000027",
+    "us_emp": 7200,
+    "us_quote": "As of December 31, 2025, we employed approximately 12,300 people globally, of which, approximately 7,200 were located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm"
+  },
+  "ADT": {
+    "us_status": "all_us",
+    "us_emp_for": "0001703056-26-000022",
+    "us_emp": 12200,
+    "us_quote": "As of December 31, 2025, we employed approximately 12,200 people.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1703056/000170305626000022/adt-20251231.htm"
+  },
+  "UPBD": {
+    "us_status": "found",
+    "us_emp_for": "0000933036-26-000008",
+    "us_emp": 11000,
+    "us_quote": "of which approximately 11,000 (91%) were located in the United States and approximately 1,050 (9%) were located in Mexico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/933036/000110465926045736/tm261520-1_def14a.htm"
+  },
+  "ONC": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-011946",
+    "us_emp": 1900,
+    "us_quote": "we had nearly 12,000 full-time employees worldwide, across six continents, with approximately 1,900 employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+  },
+  "FRHC": {
+    "us_status": "found",
+    "us_emp_for": "0000924805-26-000012",
+    "us_emp": 55,
+    "us_quote": "the United States - 55",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/924805/000092480526000041/fre-20260729.htm"
+  },
+  "BHE": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-064849",
+    "us_emp": 2840,
+    "us_quote": "the global employee population consisted of approximately 11,840 individuals, with approximately 24% of these individuals located in the United States, 50% in Asia, 11% in Europe and the remaining 15% in Mexico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/863436/000119312526161703/bhe-20260417.htm"
+  },
+  "CPAY": {
+    "us_status": "found",
+    "us_emp_for": "0001175454-26-000018",
+    "us_emp": 4300,
+    "us_quote": "As of December 31, 2025, Corpay employed approximately 11,800 associates located in 34 countries around the world, with approximately 4,300 of those associates based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000018/flt-20251231.htm",
+    "us_med": 84222,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1175454/000117545426000022/cpay-20260410.htm",
+    "us_med_quote": "We determined that the annual total compensation of the median compensated U.S.-based employee, other than our CEO, was $84,222.",
+    "us_med_for": "0001175454-26-000022"
+  },
+  "NTAP": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-259683"
+  },
+  "CSTM": {
+    "us_status": "found",
+    "us_emp_for": "0001563411-26-000057",
+    "us_emp": 2990,
+    "us_quote": "Approximately 26% of our employees were employed in the United States, 35% in France, 20% in Germany, 5% in Switzerland, and 14% in Eastern Europe and other regions.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1563411/000156341126000057/cstm-20251231.htm"
+  },
+  "TRMB": {
+    "us_status": "north_america",
+    "us_emp_for": "0000864749-26-000015",
+    "us_emp": 4720,
+    "us_quote": "Approximately 41%, 35%, 21%, and 3% of employees reside in North America, Europe, Asia-Pacific, and the rest of the world.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/864749/000086474926000015/trmb-20260102.htm"
+  },
+  "RMD": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000943819-26-000047"
+  },
+  "CPRI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001530721-26-000047"
+  },
+  "WWD": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-468267",
+    "us_emp": 7840,
+    "us_quote": "As of October 31, 2026, we employed approximately 11,200 full-time members, of which approximately 30% were located outside of the United States, with the majority of such members located in Germany and Poland.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm"
+  },
+  "DXCM": {
+    "us_status": "found",
+    "us_emp_for": "0001093557-26-000027",
+    "us_emp": 5300,
+    "us_quote": "United States 2,400 2,900 5,300 3,100",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000027/dxcm-20251231.htm"
+  },
+  "RVTY": {
+    "us_status": "found",
+    "us_emp_for": "0000031791-26-000012",
+    "us_emp": 2200,
+    "us_quote": "Roughly 80% of our workforce is based outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/31791/000003179126000012/revv-20251228.htm"
+  },
+  "SAH": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-010570",
+    "us_emp": 11000,
+    "us_quote": "As of December 31, 2025, we had approximately 11,000 employees, which we refer to as associates or teammates, and with whom we strive to maintain good relationships, which benefit both our Company and our teammates.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1043509/000162828026010570/sah-20251231.htm"
+  },
+  "VOYA": {
+    "us_status": "found",
+    "us_emp_for": "0001535929-26-000043",
+    "us_emp": 7810,
+    "us_quote": "As of December 31, 2025, we had approximately 11,000 employees, 71% of whom are U.S.-based and 29% of whom are India-based.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1535929/000153592926000043/voya-20251231.htm"
+  },
+  "UNM": {
+    "us_status": "found",
+    "us_emp_for": "0000005513-26-000008",
+    "us_emp": 9160,
+    "us_quote": "Approximately 84 percent of our employees are in the United States, and the remaining 16 percent are international.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/5513/000000551326000008/unm-20251231.htm"
+  },
+  "WST": {
+    "us_status": "north_america",
+    "us_emp_for": "0000105770-26-000010",
+    "us_emp": 4640,
+    "us_quote": "North America 43% Europe 42% Asia Pacific 12% South America 3% Total 100%",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm"
+  },
+  "TEX": {
+    "us_status": "found",
+    "us_emp_for": "0000097216-26-000035",
+    "us_emp": 5700,
+    "us_quote": "As of December 31, 2025, we had approximately 10,700 team members, including approximately 5,700 team members in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/97216/000009721626000035/tex-20251231.htm"
+  },
+  "ZBRA": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-007668",
+    "us_emp": 4710,
+    "us_quote": "44% of our employee population residing in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/877212/000162828026007668/zbra-20251231.htm"
+  },
+  "KTB": {
+    "us_status": "found",
+    "us_emp_for": "0001760965-26-000014",
+    "us_emp": 2900,
+    "us_quote": "Geographically, approximately 1,200 employees are located in APAC, approximately 1,500 are located in EMEA, approximately 5,000 are located in Latin America and Mexico, primarily supporting our manufacturing facilities, and approximately 2,900 are located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1760965/000176096526000014/ktb-20260103.htm"
+  },
+  "BWXT": {
+    "us_status": "found",
+    "us_emp_for": "0001486957-26-000007",
+    "us_emp": 6700,
+    "us_quote": "(6,700 employees) and Canada (3,500 employees) with approximately 200 additional employees resident in Denmark, Germany, India, Poland, Romania, and the United Kingdom.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000007/bwxt-20251231.htm"
+  },
+  "ESAB": {
+    "us_status": "found",
+    "us_emp_for": "0001877322-26-000007",
+    "us_emp": 1100,
+    "us_quote": "of whom approximately 1,100 were employed in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1877322/000187732226000007/esab-20251231.htm"
+  },
+  "XYZ": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-012254",
+    "us_emp": 7733,
+    "us_quote": "As of December 31, 2025, we had 10,205 full-time employees worldwide with 2,472 full-time employees outside the US.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm"
+  },
+  "DPZ": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-062321",
+    "us_emp": 9562,
+    "us_quote": "As of December 1, 2025, we had 9,562 U.S.-based full-time, part-time, seasonal and temporary employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000012/dpz-20260309.htm"
+  },
+  "LZB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000057131-26-000019"
+  },
+  "GBX": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-431954",
+    "us_emp": 1911,
+    "us_quote": "approximately 9,641 full-time and part-time employees, including interns, of which approximately 1,911 were U.S. employees",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/923120/000119312526463448/d228055ddef14a.htm"
+  },
+  "LW": {
+    "us_status": "found",
+    "us_emp_for": "0001679273-26-000026",
+    "us_emp": 7000,
+    "us_quote": "As of July 17, 2026, we had approximately 10,000 employees, of which approximately 3,000 employees work outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000026/lw-20260531.htm"
+  },
+  "OGN": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-011125",
+    "us_emp": 1500,
+    "us_quote": "As of December 31, 2025, we had over 10,000 employees worldwide with approximately 1,500 (15%) employees in the United States, including Puerto Rico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1821825/000162828026011125/ogn-20251231.htm"
+  },
+  "BEN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000038777-26-000289"
+  },
+  "STZ": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000016918-26-000011"
+  },
+  "PZZA": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011965",
+    "us_med": 9947,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/901491/000162828026021204/pzza-20260325.htm",
+    "us_med_quote": "we excluded all of our non-United States based employees, as they represented less than five percent of our total workforce.",
+    "us_med_for": "0001628280-26-021204"
+  },
+  "RUN": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-012289",
+    "us_emp": 9059,
+    "us_quote": "As of December 31, 2025, we had approximately 9,059 full-time employees, inclusive of our active direct-to-home salesforce.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1469367/000162828026012289/run-20251231.htm"
+  },
+  "AVNT": {
+    "us_status": "north_america",
+    "us_emp_for": "0001122976-26-000039",
+    "us_emp": 2970,
+    "us_quote": "As of December 31, 2025, Avient employed approximately 9,000 people, 33% of which were located in the U.S. and Canada, 33% were located in EMEA, 26% were located in Asia, and 8% were located in Latin America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1122976/000112297626000039/avnt-20251231.htm"
+  },
+  "MYRG": {
+    "us_status": "north_america",
+    "us_emp_for": "0000700923-26-000007",
+    "us_emp": 9000,
+    "us_quote": "As of December 31, 2025, we had approximately 9,000 employees, consisting of approximately 7,200 craft employees",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/700923/000070092326000007/myrg-20251231.htm"
+  },
+  "SF": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-067130"
+  },
+  "UGI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000884614-26-000070"
+  },
+  "HUBS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-046646"
+  },
+  "WRB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000011544-26-000005"
+  },
+  "NMRK": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-013160"
+  },
+  "HURN": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011093"
+  },
+  "RJET": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-019614",
+    "us_emp": 8400,
+    "us_quote": "As of December 31, 2025, the Company employed approximately 8,400 employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/810332/000162828026019614/rjet-20251231.htm"
+  },
+  "NTNX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-394793"
+  },
+  "ABNB": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001559720-26-000004"
+  },
+  "SITE": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001650729-26-000005",
+    "us_med": 72424,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1650729/000110465926038879/tm261496-1_def14a.htm",
+    "us_med_quote": "In Fiscal 2024, we identified our median employee using our total employee population located in the United States as of December 29, 2024, which consisted of approximately 7,400 individuals.",
+    "us_med_for": "0001104659-26-038879"
+  },
+  "KMT": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-056143",
+    "us_emp": 2500,
+    "us_quote": "Approximately 2,500 employees were located in the U.S. and 5,600 were located in other parts of the world, principally Germany, India and China.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/55242/000162828026056143/kmt-20260630.htm"
+  },
+  "ACGL": {
+    "us_status": "north_america",
+    "us_emp_for": "0000947484-26-000017",
+    "us_emp": 4300,
+    "us_quote": "We have approximately 4,300 employees in North America (U.S., Canada and Bermuda), 1,700 employees in Europe and the U.K. and 2,000 employees in the Philippines, India, Australia and the rest of the world.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/947484/000094748426000017/acgl-20251231.htm"
+  },
+  "BDC": {
+    "us_status": "found",
+    "us_emp_for": "0000913142-26-000009",
+    "us_emp": 2080,
+    "us_quote": "As of December 31, 2025, our global team members totaled approximately 8,000 employees of which 26% are in the United States, 3% in Canada, 10% in China, 4% in India, 25% in Mexico, and 30% in the EMEA region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/913142/000091314226000009/bdc-20251231.htm"
+  },
+  "VEEV": {
+    "us_status": "found",
+    "us_emp_for": "0001393052-26-000014",
+    "us_emp": 4194,
+    "us_quote": "which consisted of 7,839 part-time and full-time employees, of which 4,194 employees were employed in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1393052/000114036126018796/ny20062821x1_def14a.htm"
+  },
+  "FSLR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001274494-26-000021"
+  },
+  "STC": {
+    "us_status": "found",
+    "us_emp_for": "0000094344-26-000007",
+    "us_emp": 6000,
+    "us_quote": "As of December 31, 2025, we employed approximately 7,800 people, with approximately 6,000 employees located in the U. S. and approximately 1,800 employees located internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/94344/000009434426000007/stc-20251231.htm"
+  },
+  "TYL": {
+    "us_status": "found",
+    "us_emp_for": "0000860731-26-000016",
+    "us_emp": 7250,
+    "us_quote": "Approximately 93% of our team members work in one of our 63 U.S. offices or remotely in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm"
+  },
+  "TROW": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-008002"
+  },
+  "ENTG": {
+    "us_status": "north_america",
+    "us_emp_for": "0001101302-26-000012",
+    "us_emp": 3930,
+    "us_quote": "As of December 31, 2025, we had approximately 7,700 employees, of whom approximately 51%, 15%, 11%, 9%, 7%, 5% and 2% are located in North America, Southeast Asia, Taiwan, Japan, South Korea, China and Europe, respectively.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm"
+  },
+  "ATI": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-010140",
+    "us_emp": 6460,
+    "us_quote": "As of December 28, 2025, we employed approximately 7,600 active employees, 15% of whom are located outside the U.S. across 15 countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026010140/ati-20251228.htm"
+  },
+  "BIIB": {
+    "us_status": "found",
+    "us_emp_for": "0000875045-26-000013",
+    "us_emp": 4200,
+    "us_quote": "Approximately 4,200 employees were employed in the U.S. and approximately 3,300 employees were employed in foreign countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm"
+  },
+  "JHX": {
+    "us_status": "found",
+    "us_emp_for": "0001159152-26-000045",
+    "us_emp": 5480,
+    "us_quote": "As of March 31, 2026, the Company employed approximately 7,500 people, of which approximately 27% were located outside the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1159152/000115915226000045/jhx-20260331.htm"
+  },
+  "MRVL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001835632-26-000011"
+  },
+  "BIO": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000012208-26-000010"
+  },
+  "LOGI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001032975-26-000021"
+  },
+  "ZG": {
+    "us_status": "found",
+    "us_emp_for": "0001617640-26-000015",
+    "us_emp": 6463,
+    "us_quote": "After excluding these employees and our CEO, we determined the median employee for 2025 from an employee population of 6,821, consisting of 6,463 individuals located in the United States and 358 individuals located in Mexico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1617640/000161764026000031/z-20260415.htm"
+  },
+  "WSO": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-082486",
+    "us_emp": 6490,
+    "us_quote": "Of these employees, approximately 8% were located in Canada and Mexico.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/105016/000119312526082486/wso-20251231.htm"
+  },
+  "MSM": {
+    "us_status": "found",
+    "us_emp_for": "0001003078-26-000110",
+    "us_emp": 6180,
+    "us_quote": "Approximately 88% of our workforce is based in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000110/msm-20260829.htm"
+  },
+  "SMCI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001375365-26-000022"
+  },
+  "LNWO": {
+    "us_status": "found",
+    "us_emp_for": "0000750004-26-000012",
+    "us_emp": 2800,
+    "us_quote": "As of December 31, 2025, we employed approximately 6,800 persons worldwide, with approximately 2,800 employed domestically and 4,000 employed internationally.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/750004/000075000426000012/lnw-20251231.htm"
+  },
+  "GTX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001735707-26-000009"
+  },
+  "FFIV": {
+    "us_status": "found",
+    "us_emp_for": "0001048695-26-000077",
+    "us_emp": 3060,
+    "us_quote": "Our employees are based in 48 countries with 46% of employees based in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm"
+  },
+  "CNA": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000021175-26-000011"
+  },
+  "FELE": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000038725-26-000009"
+  },
+  "P": {
+    "us_status": "found",
+    "us_emp_for": "0001474432-26-000027",
+    "us_emp": 3700,
+    "us_quote": "We employ approximately 6,400 employees globally - approximately 3,700 in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000027/pstg-20260201.htm"
+  },
+  "VRTX": {
+    "us_status": "found",
+    "us_emp_for": "0000875320-26-000056",
+    "us_emp": 5200,
+    "us_quote": "Of these employees, approximately 5,200 were based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+  },
+  "PKOH": {
+    "us_status": "found",
+    "us_emp_for": "0000076282-26-000007",
+    "us_emp": 2400,
+    "us_quote": "Approximately 2,400 of these employees are in the United States, while the remaining 3,900 are employed in other countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/76282/000007628226000007/pkoh-20251231.htm"
+  },
+  "FOUR": {
+    "us_status": "found",
+    "us_emp_for": "0001794669-26-000010",
+    "us_emp": 2080,
+    "us_quote": "Approximately 33% of our employees are based in the United States, and 67% are based internationally across 59 countries",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1794669/000179466926000010/four-20251231.htm"
+  },
+  "MEDP": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001668397-26-000006"
+  },
+  "TRN": {
+    "us_status": "found",
+    "us_emp_for": "0000099780-26-000014",
+    "us_emp": 2650,
+    "us_quote": "As of December 31, 2025, approximately 2,650 employees were employed in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/99780/000009978026000014/trn-20251231.htm"
+  },
+  "DECK": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-037664",
+    "us_emp": 3517,
+    "us_quote": "Without taking into account the impact of this exemption, we had 3,517 U.S. employees and 2,695 non-U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/910521/000091052126000018/deck-20260724.htm"
+  },
+  "NYT": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000071691-26-000011"
+  },
+  "POOL": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-074833",
+    "us_emp": 5400,
+    "us_quote": "We employed approximately 6,000 people at December 31, 2025 and approximately 90% of our employees were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/945841/000119312526074833/pool-20251231.htm"
+  },
+  "REYN": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-005284",
+    "us_emp": 6000,
+    "us_quote": "We identified our median employee as of December 31, 2025, at which time we had approximately 6,000 employees, all of whom are U.S. employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1786431/000162828026019380/reyn-20260318.htm"
+  },
+  "MO": {
+    "us_status": "found",
+    "us_emp_for": "0000764180-26-000017",
+    "us_emp": 5741,
+    "us_quote": "As permitted by the de minimis exemption under applicable SEC rules, we then excluded all non-U.S. employees (141) located in Canada (39), Sweden (89), Malaysia (8) and the United Kingdom (5)",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/764180/000110465926038900/tmb-20260514xdef14a.htm"
+  },
+  "GDDY": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001609711-26-000010"
+  },
+  "FSS": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-011576",
+    "us_emp": 5000,
+    "us_quote": "In identifying our median employee, we included approximately 5,000 employees in the United States and approximately 800 employees located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/277509/000162828026015646/ffs-20260306.htm"
+  },
+  "PAYC": {
+    "us_status": "all_us",
+    "us_emp_for": "0001193125-26-059372",
+    "us_emp": 5770,
+    "us_quote": "As of December 31, 2025, we employed 5,770 people, substantially all of whom are full-time employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1590955/000119312526059372/payc-20251231.htm"
+  },
+  "SMP": {
+    "us_status": "found",
+    "us_emp_for": "0000093389-26-000012",
+    "us_emp": 1900,
+    "us_quote": "As of December 31, 2025, we employed approximately 5,700 people, with 1,900 people in the United States and 3,800 people in Mexico, Canada, Denmark, France, Germany, Hungary, Italy, Netherlands, Poland, Slovakia, Spain, the United Kingdom, China and Hong Kong.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/93389/000009338926000012/smp-20251231.htm"
+  },
+  "WTS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001104659-26-018541"
+  },
+  "DT": {
+    "us_status": "found",
+    "us_emp_for": "0001773383-26-000019",
+    "us_emp": 1680,
+    "us_quote": "As of March 31, 2026, we had approximately 5,600 employees, approximately 30% of whom were located in the United States, and approximately 28% of whom were located in Austria.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1773383/000177338326000019/dt-20260331.htm"
+  },
+  "TWLO": {
+    "us_status": "found",
+    "us_emp_for": "0001447669-26-000021",
+    "us_emp": 2849,
+    "us_quote": "As of December 31, 2025, we had a total of 5,587 employees, including 2,738 employees located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1447669/000144766926000021/twlo-20251231.htm"
+  },
+  "HXL": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-046377",
+    "us_emp": 3050,
+    "us_quote": "As of December 31, 2025, we employed 5,563 full-time employees and contract workers: 3,050 in the United States and 2,513 in other countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/717605/000119312526046377/hxl-20251231.htm"
+  },
+  "ENR": {
+    "us_status": "north_america",
+    "us_emp_for": "0001632790-26-000113",
+    "us_emp": 1415,
+    "us_quote": "As of September 30, 2026, we had approximately 5,560 employees located across 34 countries, including approximately 1,415 employees based in North America;",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1632790/000163279026000113/enr-20260930.htm"
+  },
+  "PODD": {
+    "us_status": "found",
+    "us_emp_for": "0001145197-26-000028",
+    "us_emp": 3240,
+    "us_quote": "Approximately 60% of our employees are located in the United States and the remainder are located in 17 other countries.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1145197/000114519726000028/podd-20251231.htm"
+  },
+  "MSA": {
+    "us_status": "found",
+    "us_emp_for": "0000066570-26-000005",
+    "us_emp": 2200,
+    "us_quote": "the Company employed approximately 5,300 people worldwide, of which approximately 2,200 were employed in the United States and 3,100 were employed outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/66570/000006657026000005/msa-20251231.htm"
+  },
+  "KEX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-054016"
+  },
+  "CENT": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000887733-26-000027"
+  },
+  "ESI": {
+    "us_status": "found",
+    "us_emp_for": "0001590714-26-000018",
+    "us_emp": 1040,
+    "us_quote": "Our full-time employees are based throughout the world, with approximately 80% employed outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1590714/000159071426000018/esi-20251231.htm"
+  },
+  "ANET": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001596532-26-000013"
+  },
+  "AXON": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011360"
+  },
+  "SMG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000825542-26-000066"
+  },
+  "TDC": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-012671",
+    "us_emp": 1530,
+    "us_quote": "As of December 31, 2025, we had approximately 5,100 employees globally, with approximately 30% employed in the United States and 70% across the rest of the world.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/816761/000162828026012671/tdc-20251231.htm"
+  },
+  "WGO": {
+    "us_status": "all_us",
+    "us_emp_for": "0001628280-26-066701",
+    "us_emp": 5000,
+    "us_quote": "our employee population including all full-time, part-time and temporary workers, consisted of approximately 4,980 individuals, all of whom worked in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/107687/000114036126041701/ny20077222x2_def14a.htm"
+  },
+  "ITRI": {
+    "us_status": "north_america",
+    "us_emp_for": "0000780571-26-000033",
+    "us_emp": 2613,
+    "us_quote": "The table below provides the number of our employees by region and self-identified gender:",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/780571/000078057126000033/itri-20251231.htm"
+  },
+  "BF-B": {
+    "us_status": "found",
+    "us_emp_for": "0000014693-26-000024",
+    "us_emp": 1900,
+    "us_quote": "including approximately 1,900 people in the United States (approximately 7% of whom are represented by a union)",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/bfb-20260430.htm"
+  },
+  "MLI": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000089439-26-000008"
+  },
+  "OPLN": {
+    "us_status": "found",
+    "us_emp_for": "0001395942-26-000006",
+    "us_emp": 2000,
+    "us_quote": "At December 31, 2025, we had approximately 4,800 employees, of which approximately 2,000 were located in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1395942/000139594226000006/opln-20251231.htm"
+  },
+  "MTW": {
+    "us_status": "north_america",
+    "us_emp_for": "0001193125-26-057356",
+    "us_emp": 1750,
+    "us_quote": "As of December 31, 2025, we employed approximately 4,700 people; 1,750 in the Americas segment, 2,500 in the EURAF segment, and 450 in the MEAP segment.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/61986/000119312526057356/mtw-20251231.htm"
+  },
+  "SPXC": {
+    "us_status": "found",
+    "us_emp_for": "0000088205-26-000008",
+    "us_emp": 3500,
+    "us_quote": "At December 31, 2025, we had approximately 4,700 employees, with approximately 3,500 employed in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/88205/000008820526000008/spxc-20251231.htm"
+  },
+  "SABR": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-008800",
+    "us_emp": 1073,
+    "us_quote": "As of December 31, 2025, we had 4,650 employees worldwide , consisting of the following:",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1597033/000162828026008800/sabr-20251231.htm"
+  },
+  "DLX": {
+    "us_status": "found",
+    "us_emp_for": "0000027996-26-000037",
+    "us_emp": 4376,
+    "us_quote": "As of December 31, 2025, we employed a total of 4,571 employees, with 4,376 based in the United States, 182 in Canada, and 13 in India.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/27996/000002799626000037/dlx-20251231.htm"
+  },
+  "BGC": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-013162"
+  },
+  "MPWR": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001437749-26-006113"
+  },
+  "ATMU": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001921963-26-000015"
+  },
+  "CRS": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000017843-26-000034"
+  },
+  "VISN": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-072523",
+    "us_emp": 1700,
+    "us_quote": "Our U.S. workforce includes approximately 1,700 employees, comprised of mostly non-manufacturing employees.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1517228/000119312526072523/visn-20251231.htm",
+    "us_med": 127161,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1517228/000119312526119884/visn-20260321.htm",
+    "us_med_quote": "Using this methodology, the median U.S. employee identified had a pay of $127,161 in 2025, resulting in a pay ratio calculation of 121:1.",
+    "us_med_for": "0001193125-26-119884"
+  },
+  "LPX": {
+    "us_status": "found",
+    "us_emp_for": "0000060519-26-000012",
+    "us_emp": 2800,
+    "us_quote": "As of December 31, 2025, we employed approximately 4,300 employees, comprising approximately 2,800 in the United States, 800 in Canada, and 800 in South America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/60519/000006051926000012/lpx-20251231.htm"
+  },
+  "MCY": {
+    "us_status": "found",
+    "us_emp_for": "0000064996-26-000005",
+    "us_emp": 4220,
+    "us_quote": "In addition, Mercury's technology subsidiary, Mercury Shanghai, has approximately 80 employees working at a leased office space in Shanghai, China.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/64996/000006499626000005/mcy-20251231.htm"
+  },
+  "DLR": {
+    "us_status": "north_america",
+    "us_emp_for": "0001104659-26-015365",
+    "us_emp": 1948,
+    "us_quote": "The geographic distribution of our global employee base as of December 31, 2025 is summarized in the following table.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm"
+  },
+  "ARES": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001628280-26-011413"
+  },
+  "MATX": {
+    "us_status": "found",
+    "us_emp_for": "0001104659-26-020944",
+    "us_emp": 4009,
+    "us_quote": "As of December 31, 2025, Matson had 4,170 employees worldwide, of which 161 employees were based in international locations",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/3453/000110465926020944/matx-20251231x10k.htm"
+  },
+  "SXT": {
+    "us_status": "found",
+    "us_emp_for": "0001140361-26-005311",
+    "us_emp": 1830,
+    "us_quote": "Approximately 45% of our employees were employed in the United States, and approximately 55% were employed outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/310142/000114036126005311/ef20060630_10k.htm"
+  },
+  "CBT": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-469897",
+    "us_emp": 950,
+    "us_quote": "we had 4,032 employees across our global network of office and manufacturing locations, with 40% of our employees located in the Americas (59% of whom are in the United States)",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/16040/000119312526469897/cbt-20260930.htm"
+  },
+  "ESTC": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001707753-26-000018"
+  },
+  "ALSN": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-065627",
+    "us_emp": 3480,
+    "us_quote": "employees, with 87 % of those employees in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1411207/000119312526065627/alsn-20251231.htm"
+  },
+  "CCI": {
+    "us_status": "all_us",
+    "us_emp_for": "0001051470-26-000016",
+    "us_emp": 4000,
+    "us_quote": "All of our employees are based in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1051470/000105147026000016/cci-20251231.htm"
+  },
+  "TKO": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-071651"
+  },
+  "GEN": {
+    "us_status": "found",
+    "us_emp_for": "0000849399-26-000017",
+    "us_emp": 1400,
+    "us_quote": "we have over 1,400 active employees located in the United States and nearly 800 active employees in the Czech Republic",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/849399/000084939926000017/gen-20260403.htm"
+  },
+  "CME": {
+    "us_status": "found",
+    "us_emp_for": "0001156375-26-000009",
+    "us_emp": 2230,
+    "us_quote": "As of December 31, 2025, our global employee population consisted of approximately 3,875 employees, with 58% (approximately 2,230) working in the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000009/cme-20251231.htm"
+  },
+  "DORM": {
+    "us_status": "found",
+    "us_emp_for": "0000868780-26-000014",
+    "us_emp": 3503,
+    "us_quote": "Total Employees 3,503 368 3,871",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/868780/000086878026000014/dorm-20251231.htm"
+  },
+  "ALG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000897077-26-000016"
+  },
+  "VAL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000314808-26-000029"
+  },
+  "FICO": {
+    "us_status": "found",
+    "us_emp_for": "0000814547-26-000042",
+    "us_emp": 1386,
+    "us_quote": "Of these, our largest representation included 1,386 (37%) based in the U.S., 1,400 (37%) based in India and 247 (7%) based in the U.K.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/814547/000081454726000042/fico-20260930.htm"
+  },
+  "TNET": {
+    "us_status": "found",
+    "us_emp_for": "0000937098-26-000010",
+    "us_emp": 2993,
+    "us_quote": "As of December 31, 2025, other than the employees in India, we did not have any other employees located outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/937098/000093709826000018/tnet-20260413.htm"
+  },
+  "GFF": {
+    "us_status": "north_america",
+    "us_emp_for": "0001628280-26-074580",
+    "us_emp": 3355,
+    "us_quote": "As of September 30, 2026, Griffon and its subsidiaries employed approximately 3,355 employees located primarily throughout North America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/50725/000162828026074580/gff-20260930.htm"
+  },
+  "LAZ": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001311370-26-000008"
+  },
+  "CNO": {
+    "us_status": "all_us",
+    "us_emp_for": "0001224608-26-000017",
+    "us_emp": 3300,
+    "us_quote": "As of December 31, 2025, we employed approximately 3,300 full-time associates, nearly all of whom are located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1224608/000122460826000017/cno-20251231.htm"
+  },
+  "DXPE": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-012382",
+    "us_emp": 3038,
+    "us_quote": "Headcount by segment and country are as follows: Business Segment Employees Country Employees Service Centers 1,945 United States 3,038",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1020710/000162828026012382/dxpe-20251231.htm"
+  },
+  "BMRN": {
+    "us_status": "north_america",
+    "us_emp_for": "0001048477-26-000004",
+    "us_emp": 2026,
+    "us_quote": "Of the 3,221 employees as of December 31, 2025, 2,026 employees were in the U.S. and Canada",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm"
+  },
+  "ACIW": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000935036-26-000011"
+  },
+  "CENX": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-013788",
+    "us_emp": 1324,
+    "us_quote": "Of these, 1,324 were domiciled in the United States, 857 in Jamaica, 636 in Iceland and 89 in the Netherlands.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/949157/000162828026013788/cenx-20251231.htm"
+  },
+  "HOOD": {
+    "us_status": "north_america",
+    "us_emp_for": "0001783879-26-000023",
+    "us_emp": 2606,
+    "us_quote": "2,606 of our employees were in North America, 337 were in Europe, and 15 were in Asia.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm"
+  },
+  "INCY": {
+    "us_status": "north_america",
+    "us_emp_for": "0000879169-26-000010",
+    "us_emp": 2000,
+    "us_quote": "Meury, with 2,000 based in North America, 757 based in Europe and 86 based in Asia.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000031/incy-20260428.htm"
+  },
+  "CDE": {
+    "us_status": "found",
+    "us_emp_for": "0000215466-26-000004",
+    "us_emp": 1289,
+    "us_quote": "At December 31, 2025, we had approximately 2,620 employees (1,289 in the U.S., 1,235 in Mexico and 96 in Canada)",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/215466/000021546626000004/cde-20251231.htm"
+  },
+  "ZWS": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-006372",
+    "us_emp": 2000,
+    "us_quote": "approximately 2,600 employees, of whom approximately 2,000 were employed in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1439288/000162828026006372/zws-20251231.htm"
+  },
+  "EVR": {
+    "us_status": "found",
+    "us_emp_for": "0001628280-26-010273",
+    "us_emp": 1900,
+    "us_quote": "Approximately 1,900 of our employees were employed in the United States",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1360901/000162828026010273/evr-20251231.htm"
+  },
+  "CG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001527166-26-000009"
+  },
+  "GATX": {
+    "us_status": "not_reported",
+    "us_emp_for": "0000040211-26-000018"
+  },
+  "SCL": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001193125-26-074976"
+  },
+  "PTRN": {
+    "us_status": "found",
+    "us_emp_for": "0001811935-26-000013",
+    "us_emp": 878,
+    "us_quote": "Employees on October 1, 2025 United States 878 India 809 China 179",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1811935/000181193526000024/ptrn-20260331.htm"
+  },
+  "SCSC": {
+    "us_status": "found",
+    "us_emp_for": "0000918965-26-000044",
+    "us_emp": 1400,
+    "us_quote": "As of June 30, 2026, we have approximately 2,100 employees, including approximately 1,400 are in the United States, with most of our international employees located in Brazil.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/918965/000091896526000044/scsc-20260630.htm"
+  },
+  "NEU": {
+    "us_status": "found",
+    "us_emp_for": "0001282637-26-000005",
+    "us_emp": 1150,
+    "us_quote": "Approximately 1,150 were located in the United States, 400 were in the Europe/Middle East/Africa/India region",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1282637/000128263726000005/neu-20251231.htm"
+  },
+  "NXT": {
+    "us_status": "found",
+    "us_emp_for": "0001852131-26-000017",
+    "us_emp": 960,
+    "us_quote": "As of March 31, 2026, approximately 48% of our employees were based in the U.S., approximately 27% of our employees were based in India and the remainder of our employees were based in other international offices.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1852131/000185213126000017/nxt-20260331.htm"
+  },
+  "TPG": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001880661-26-000011"
+  },
+  "SBAC": {
+    "us_status": "found",
+    "us_emp_for": "0001034054-26-000002",
+    "us_emp": 1181,
+    "us_quote": "As of December 31, 2025, we had 1,844 employees of which 663 were based outside of the U.S.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1034054/000103405426000002/sbac-20251231x10k.htm"
+  },
+  "ENVA": {
+    "us_status": "found",
+    "us_emp_for": "0001193125-26-060461",
+    "us_emp": 1794,
+    "us_quote": "As of December 31, 2025, we had 1,836 employees, with 1,794 of our employees located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526060461/enva-20251231.htm",
+    "us_med": 85212,
+    "us_med_src": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526138937/enva-20260330.htm",
+    "us_med_quote": "Based on this methodology, for 2025, the total annual compensation was $11,703,176 for our CEO and $85,212 for our median employee, a contact center section manager, resulting in a ratio of CEO pay to our median employee pay of 137 to 1.",
+    "us_med_for": "0001193125-26-138937"
+  },
+  "CRUS": {
+    "us_status": "found",
+    "us_emp_for": "0000772406-26-000018",
+    "us_emp": 1070,
+    "us_quote": "As of March 28, 2026, 14 percent of our employees worldwide were foreign nationals and 64 percent of our total workforce reside in the U.S., with 36 percent residing offshore.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm"
+  },
+  "TW": {
+    "us_status": "found",
+    "us_emp_for": "0001758730-26-000015",
+    "us_emp": 1061,
+    "us_quote": "As of December 31, 2025, we had 1,569 employees, 1,061 of whom were based in the United States and 508 of whom were based outside of the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1758730/000175873026000015/tw-20251231.htm"
+  },
+  "CELH": {
+    "us_status": "found",
+    "us_emp_for": "0001341766-26-000024",
+    "us_emp": 1322,
+    "us_quote": "This total includes 1,335 in North America (comprising 1,322 in the U.S. and 13 in Canada), 158 in the EMEA region and 4 in the Asia-Pacific region.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1341766/000134176626000024/celh-20251231.htm"
+  },
+  "YETI": {
+    "us_status": "found",
+    "us_emp_for": "0001670592-26-000013",
+    "us_emp": 1150,
+    "us_quote": "Of these, approximately 83% of our workforce was located in the United States.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1670592/000167059226000013/yeti-20260103.htm"
+  },
+  "SPNT": {
+    "us_status": "north_america",
+    "us_emp_for": "0001576018-26-000032",
+    "us_emp": 551,
+    "us_quote": "Our workforce remains globally distributed, with 50% (548 employees) located outside North America.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/1576018/000157601826000032/spnt-20251231.htm"
+  },
+  "EXEL": {
+    "us_status": "all_us",
+    "us_emp_for": "0000939767-26-000021",
+    "us_emp": 1077,
+    "us_quote": "As of December 31, 2025, we had 1,077 employees, representing a 6.10% decrease in our employee workforce as compared to December 31, 2024.",
+    "us_src": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm"
+  },
+  "VIRT": {
+    "us_status": "not_reported",
+    "us_emp_for": "0001592386-26-000009"
   }
 }

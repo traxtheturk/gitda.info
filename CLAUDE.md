@@ -8,14 +8,15 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - `scripts/build_companies.py` — pulls net income (SEC XBRL frames), employee counts (latest 10-K) and median employee pay (latest proxy) for the largest profitable U.S. filers. Needs internet access to sec.gov.
 - `scripts/ai_extract.py` — Claude (Haiku) reads the 10-K workforce passage and proxy pay-ratio passage; a figure is used only if its quote is found in the filing and contains the number. Needs the `ANTHROPIC_API_KEY` repo secret; results are cached so only new filings cost anything.
 - `scripts/extract.py` — text extractors; `scripts/test_extract.py` tests them on real filing wording (`python3 scripts/test_extract.py`).
-- `data/overrides.json` — hand corrections keyed by ticker (name, emp, med, med_src, med_year, team, extra, contact, committee, unionized, exclude).
+- `data/overrides.json` — hand corrections keyed by ticker (name, emp, emp_for, med, med_for, med_src, med_year, us_emp, us_status, us_emp_for, us_src, us_quote, us_med, us_med_for, us_med_src, us_med_quote, team, extra, contact, committee, unionized, exclude).
 - `data/verified.json` — hand checks keyed by ticker (date, ni, emp, med, quotes). A company shows "✓ verified" only while its published numbers still match what was checked; otherwise "not yet verified".
 - `data/cache.json` — filing cache so monthly runs only download new filings.
+- `data/us_headcount_missing.json` — companies with no U.S.-only headcount (worldwide or U.S.-and-Canada used); not shown on the site. Check new filings for a U.S. figure.
 - `data/review.json` — companies left out because something wasn't found; check these by hand and add overrides.
 - `.github/workflows/update-data.yml` — runs the pipeline every Saturday, on manual dispatch, and when scripts or overrides change; commits the results.
 
 ## The formula (keep site text and code in sync)
-- Hours = employees × 1,500
+- Hours = U.S. employees × 1,500 (full profit, U.S. headcount; ceiling uses the U.S. median where reported, else the all-employee median)
 - Full raise/hr = (net income × 2/3) ÷ (hours × 1.08 × 0.76)
 - Ceiling = median annual pay ÷ 1,500; base raise = min(full raise, ceiling)
 - Quarterly bonus per employee = (full raise − ceiling) × 1,500 ÷ 4 (the leftover pool split equally)

@@ -321,12 +321,19 @@ def main():
             problems = [p for p in problems if "(check headcount)" not in p]
         if vchk and vchk.get("emp") == emp and vchk.get("med") == med and abs(vchk.get("ni", -1) - ni_m) < 0.6:
             problems = [p for p in problems if "older than" in p]  # figures confirmed by hand; staleness still counts
+        # U.S. employees only: the raise is spread over the company's U.S. workforce
+        us_ok = ov.get("us_emp_for") in (None, c.get("tenk_acc"))
+        us_status = ov.get("us_status") if us_ok else None
+        emp_us = ov.get("us_emp") if us_ok and ov.get("us_emp") else emp
+        med_us = ov.get("us_med") if ov.get("us_med_for") in (None, c.get("proxy_acc"), c.get("tenk_acc")) else None
         rec = {
             "id": slug(name), "name": name, "ticker": ticker, "cik": cik,
-            "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp,
+            "fy": fy_label(ni[cik]["end"]), "ni": ni_m, "emp": emp_us,
+            "empScope": "all" if us_status in ("not_reported", "north_america") else "U.S.",
             "team": ov.get("team") or (c.get("ai_team") or "").lower() or c.get("team") or "employees",
             "how": {"emp": emp_how, "med": med_how},
-            "med": med, "medYear": ov.get("med_year") or (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
+            "med": med_us or med, "medScope": "U.S." if med_us else "all",
+            "medYear": ov.get("med_year") or (str(int(c["proxy_date"][:4]) - 1) if c.get("proxy_date") else ""),
             "medSrc": ov.get("med_src") or c.get("proxy_url", ""),
             "sources": [[f"SEC financial data: net income ${ni_m:,.0f} million ({fy_label(ni[cik]['end'])})",
                          (c["tenk_url"] if c.get("tenk_url") and ni[cik].get("accn", "").replace("-", "") in c["tenk_url"].replace("-", "")
@@ -339,6 +346,13 @@ def main():
             if x and x["val"] > 0:
                 rec[key] = round(x["val"] / 1e6, 1)
                 rec["sources"].append([f"SEC financial data: {label} ${rec[key]:,.0f} million ({fy_label(ni[cik]['end'])})", ni_url])
+        if emp and emp_us != emp:
+            rec["empAll"] = emp
+            rec["sources"].append([f"Annual report (10-K): about {emp_us:,} employees in the "
+                                   + ("U.S. and Canada" if us_status == "north_america" else "U.S."), ov.get("us_src") or c.get("tenk_url", "")])
+        if med_us:
+            rec["medSrc"] = ov.get("us_med_src") or rec["medSrc"]
+            rec["sources"].append([f"Median pay of U.S. employees: ${med_us:,}", ov.get("us_med_src") or rec["medSrc"]])
         if c.get("tenk_url"):
             rec["sources"].append([f"Annual report (10-K, filed {c['tenk_date']}): about {emp:,} {rec['team']}" if emp
                                    else f"Annual report (10-K, filed {c['tenk_date']})", c["tenk_url"]])
@@ -346,7 +360,7 @@ def main():
         v = verified.get(ticker)
         if v and v.get("emp") == emp and v.get("med") == med and abs(v.get("ni", -1) - ni_m) < 0.6:
             rec["verified"] = v["date"]
-            rec["checks"] = [q for q in (v.get("emp_quote"), v.get("med_quote")) if q]
+            rec["checks"] = [q for q in (v.get("emp_quote"), ov.get("us_quote") if us_ok else None, v.get("med_quote"), ov.get("us_med_quote") if med_us else None) if q]
         for k in ("extra", "contact", "committee", "unionized"):
             if k in ov:
                 rec[k] = ov[k]
