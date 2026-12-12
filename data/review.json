@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "count": 72,
+ "updated": "2026-12-12",
+ "count": 73,
  "companies": [
   {
    "ticker": "BABA",
@@ -89,6 +89,23 @@
    "med_debug": [],
    "tenk": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/2046386/000110465926047092/tm263945-7_def14a.htm"
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": "median compensated employee (other than the CEO) was $89,744",
+   "emp_debug": [
+    "lue creation, we believe we must continue to attract, hire, develop and retain a world-class global workforce. We invest in our employees by providing quality training and learning opportunities, a compelling career path, building a connected and highly engaged culture, and upholding a high standard of ethics and respect for human rights. As of October 25, 2026, we employed approximately 41,500 regular full-time employees spanning 25 countries, of whom approximately 49%, 40% and 11% resided in the Asia-Pacific region, North America, and Europe/Middle East, respectively. Connected and Colla",
+    "must continue to attract, hire, develop and retain a world-class global workforce. We invest in our employees by providing quality training and learning opportunities, a compelling career path, building a connected and highly engaged culture, and upholding a high standard of ethics and respect for human rights. As of October 25, 2026, we employed approximately 41,500 regular full-time employees spanning 25 countries, of whom approximately 49%, 40% and 11% resided in the Asia-Pacific region, North America, and Europe/Middle East, respectively. Connected and Collaborative Culture 8 Table",
+    "pect for human rights. As of October 25, 2026, we employed approximately 41,500 regular full-time employees spanning 25 countries, of whom approximately 49%, 40% and 11% resided in the Asia-Pacific region, North America, and Europe/Middle East, respectively. Connected and Collaborative Culture 8 Table of Contents We value great talent and having employees with a broad mix of perspectives, skills and experiences. We therefore strive to provide fair and equal opportunity for career development and advancement to all our employees and to build a connected and highly engaged culture wher"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027307/d71992ddef14a.htm"
   },
   {
    "ticker": "FLEX",
