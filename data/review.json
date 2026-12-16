@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 73,
+ "updated": "2026-12-16",
+ "count": 76,
  "companies": [
   {
    "ticker": "BABA",
@@ -16,6 +16,28 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "nfringing products, develop non-infringing technology, or acquire a license on unfavorable terms. Employees Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market. As the source of our technological and product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Sal",
+    "rms. Employees Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market. As the source of our technological and product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Salary Increase and Turnover Study \u2014 Second Edition, September 2026). We also track the portio",
+    "product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Salary Increase and Turnover Study \u2014 Second Edition, September 2026). We also track the portion of our workforce in research and development roles. As of November 1, 2026, we had approximately 31,000 employees worldwide, with approximately 58% in research and development roles. By"
+   ],
+   "med_debug": [
+    "(base salary and short-term incentives) for our executive officers is significantly lower than the median of the competitive market. However, in combination with long-term incentives, the total compensation for our executive officers can exceed the median of the competitive market upon achieving or exceeding performance goals. 28 Table of Contents Our annual total compensation for our executive officers consists of three principal components: Component Purpose & Description Base Salary \u2022 Provide a level of fixed annual cash for stability and retention \u2022 Reflect scope, resp",
+    "ination with long-term incentives, the total compensation for our executive officers can exceed the median of the competitive market upon achieving or exceeding performance goals. 28 Table of Contents Our annual total compensation for our executive officers consists of three principal components: Component Purpose & Description Base Salary \u2022 Provide a level of fixed annual cash for stability and retention \u2022 Reflect scope, responsibilities and sustained individual performance \u2022 Amount set considerably lower than the competitive market median Short-Term Incentives (\u201cSTI",
+    "tion-related risks with stock ownership guidelines \u2022 Value awarded above the competitive market median to incentivize outperformance and achievement of challenging and rigorous performance goals aligned with stockholder interests \u2022 Actual pay delivered linked to stockholder outcomes with corresponding performance leverage and risk Fiscal 2025 Total Compensation Components Target total compensation consists of (i) base salary, (ii) target STI under the Annual Performance Bonus Plan (\u201cAPB Plan\u201d) and (iii) target LTI in the form of RSU and PSU awards based on the fair market value on",
+    "tion rate of approximately 4.1% in fiscal 2025, which continues to be below the technology industry median of 10.1% (AON, 2025 Salary Increase and Turnover Study \u2014 First Edition, May 2025). This low global voluntary attrition rate has helped Broadcom become a leading technology company, achieve record financial results and deliver significant stockholder value. *Excludes employees who joined as a result of the VMware acquisition. 30 Table of Contents Executive Compensation Governance The table below highlights our key executive compensation program governance practices. Practices W"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
   },
   {
    "ticker": "PDD",
@@ -46,6 +68,28 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "on a worldwide basis for our customers, draws on business and technical expertise from a worldwide workforce, provides stability to our operations, provides revenue streams that may offset geographic economic trends, and offers us an opportunity to access new markets for maturing products. A summary of our domestic and international results is set forth in Note 2, \u201cSegment Information,\u201d to our Consolidated Financial Statements in Item 8 of Part II. Approximately 62% of our overall net revenue in fiscal 2026 came from sales outside the United States. For a discussion of certain risks atten",
+    "mpetitive industry, and competitive pressures could harm our business and financial performance.\u201d Human Capital Resources At HPE we are united by our purpose, which is to advance the way people live and work. We believe technology\u2019s greatest promise lies in its potential for positive change. This is the guidepost for each decision we make at HPE. We believe it not only helps guide our contribution to society, but also makes good business sense. Our company strives to be an engine of innovation, and our approximately 65,000 employees as of October 31, 2026, are proud of the ways our technol",
+    "ood business sense. Our company strives to be an engine of innovation, and our approximately 65,000 employees as of October 31, 2026, are proud of the ways our technology enables our customers to achieve meaningful outcomes like curing disease, modernizing farming, addressing world-hunger, and democratizing transportation through autonomous vehicles. Our Culture - Our people and culture are fundamental to HPE\u2019s business strategy and long-term success. Our Culture Blueprint, anchored in the principles of Innovate Boldly, Win Together, and Force for Good, provides a framework for how we operat"
+   ],
+   "med_debug": [
+    "The HRC Committee positioned executive base salaries to be within a competitive range of the market median for comparable positions at our peer companies, and to generally comprise less than 10% of the NEOs\u2019 overall target total direct compensation. The NEOs are paid an amount of base salary sufficient to attract qualified executive talent and maintain a stable management team. Mr. Neri\u2019s base salary was increased to $1,350,000 effective at the beginning of fiscal 2025 to reflect proficiency in role and maintain our competitive position to market. No other NEOs received a base salary increas",
+    "comparable industry space. \u2022 Size \u2014 companies that would position HPE in a range around the peer median on size characteristics mainly focused on revenue and market cap. HPE is positioned within a reasonable range around peer median on several size characteristics (e.g., revenue, operating income, and market cap). At the time the fiscal 2025 peer group was approved, the Company was between the median and 75 th percentile for revenue and between the 25 th percentile and median for market capitalization. In reviewing comparative pay data from these companies against pay for our Section 16",
+    "mainly focused on revenue and market cap. HPE is positioned within a reasonable range around peer median on several size characteristics (e.g., revenue, operating income, and market cap). At the time the fiscal 2025 peer group was approved, the Company was between the median and 75 th percentile for revenue and between the 25 th percentile and median for market capitalization. In reviewing comparative pay data from these companies against pay for our Section 16 officers (including our NEOs), the HRC Committee also evaluated survey data provided by Aon encompassing a broader set of technolo",
+    ", and market cap). At the time the fiscal 2025 peer group was approved, the Company was between the median and 75 th percentile for revenue and between the 25 th percentile and median for market capitalization. In reviewing comparative pay data from these companies against pay for our Section 16 officers (including our NEOs), the HRC Committee also evaluated survey data provided by Aon encompassing a broader set of technology companies, using regression analysis where necessary to adjust for size differences between HPE and the expanded set of companies included in the analysis. The HRC Comm"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
   },
   {
    "ticker": "FERG",
@@ -851,11 +895,11 @@
     "net income is older than the latest 10-K"
    ],
    "emp_snip": "Human Capital Resources As of September 30, 2026 , Spire had 3,784 employees, including 2,033 for Spire Missouri and",
-   "med_snip": "median employee of the Company. For fiscal year 2025, the annual total compensation of the median employee of the Company and its subsidiaries (other than the president and chief executive officer) was $107,562",
+   "med_snip": "median employee of the Company. For fiscal year 2026, the annual total compensation of the median employee of the Company and its subsidiaries (other than the president and chief executive officer) was $114,432",
    "emp_debug": null,
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526465248/sr-20260930.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1126956/000130817925000657/sr014590-def14a.htm"
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526497597/sr-20261215.htm"
   },
   {
    "ticker": "AQN",
@@ -1148,6 +1192,23 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526071592/hesm-20251231.htm",
    "proxy": null
+  },
+  {
+   "ticker": "CHH",
+   "name": "Choice Hotels International",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": "median employee for 2025 was $99,658",
+   "emp_debug": [
+    "ing system, gasoline shortages, severe weather, and the risks described in Item 1A. Risk Factors. Human Capital Management As a franchisor and hotel management company, one of our greatest assets is our associates. We seek to attract and retain the best talent in the hospitality, franchising, and technology industries and to provide an open and welcoming environment for all of our associates. The quality of our talent delivers a high performing organization that drives positive business outcomes for the Company, our shareholders, our franchisees, and hotel owners. Our Board of Directors",
+    "nchising, and technology industries and to provide an open and welcoming environment for all of our associates. The quality of our talent delivers a high performing organization that drives positive business outcomes for the Company, our shareholders, our franchisees, and hotel owners. Our Board of Directors provides oversight on certain human capital matters through two committees. \u2022 Human Capital and Compensation Committee - Providing a broad scope of oversight on talent, including: (1) overall associate wellbeing, (2) succession planning for the top 60 leadership roles, (3) talent manag",
+    "eholders, our franchisees, and hotel owners. Our Board of Directors provides oversight on certain human capital matters through two committees. \u2022 Human Capital and Compensation Committee - Providing a broad scope of oversight on talent, including: (1) overall associate wellbeing, (2) succession planning for the top 60 leadership roles, (3) talent management and leadership development oversight for the top 150 leadership roles, (4) oversight of pay goals, and (5) overall organizational engagement. \u2022 Diversity Committee - Overseeing our efforts to develop and sustain a welcoming culture fo"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000008/chh-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000013/chh-20260422.htm"
   }
  ]
 }
