@@ -619,7 +619,7 @@ function showCompany(){
     <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
     <h3>Sources</h3>
     <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
-  ["r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
+  ["r-name","r-mgr","r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
   drawRaise(c);
   box.scrollIntoView({behavior:"smooth"});
 }
@@ -635,11 +635,13 @@ function srcFor(c,re){const s=(c.sources||[]).find(([t])=>re.test(t));return s?s
 function raiseForm(c){
   return `<p class="note">A letter from you alone, asking your manager for a raise. Lead with your work; the company's own numbers show it can afford it. Fill in what you like. What you type stays on your device.</p>
     <div class="rform">
+      <label>Your name<input id="r-name" type="text" placeholder="e.g. Sam Rivera" autocomplete="off"></label>
+      <label>Your manager's name<input id="r-mgr" type="text" placeholder="e.g. Ms. Lopez" autocomplete="off"></label>
       <label>Your job title<input id="r-title" type="text" placeholder="e.g. Cashier"></label>
       <label>Time at ${esc(c.name)}<input id="r-years" type="text" placeholder="e.g. 3 years"></label>
       <label>Your pay now ($ per hour)<input id="r-cur" type="number" min="0" step="0.25" placeholder="e.g. 16.50"></label>
       <label>Raise to ask for ($ per hour)<input id="r-ask" type="number" min="0" step="0.25" value="${c.base.toFixed(2)}"></label>
-      <label class="wide">What you've done this year<textarea id="r-did" placeholder="e.g. trained four new hires and covered extra shifts during the holidays"></textarea></label>
+      <label class="wide">What you've done since you started, or this year<textarea id="r-did" placeholder="e.g. trained four new hires and covered extra shifts during the holidays"></textarea></label>
     </div>
     <div class="share">
       <button class="btn sm" onclick="copyText(raiseText(cur()),this,'Letter copied')">Copy letter</button>
@@ -652,13 +654,15 @@ function cur(){return ranked.find(x=>x.id===location.hash.slice(1));}
 function rvals(c){
   const v=id=>(document.getElementById(id)||{}).value||"";
   const n=x=>{const f=parseFloat(x);return isFinite(f)&&f>0?f:0;};
-  return {title:v("r-title").trim(), years:v("r-years").trim(), cur:n(v("r-cur")), ask:n(v("r-ask"))||c.base, did:v("r-did").trim().replace(/\.$/,"")};
+  return {name:v("r-name").trim(), mgr:v("r-mgr").trim(), title:v("r-title").trim(), years:v("r-years").trim(), cur:n(v("r-cur")), ask:n(v("r-ask"))||c.base, did:v("r-did").trim().replace(/\.$/,"")};
 }
 function raiseParts(c,v,link,fill){
   const fy=c.fy.split(" (")[0], a=/^[aeiou]/i.test(v.title)?"an":"a";
   const ask=hr(v.ask);
   const intro=`I've worked at ${esc(c.name)} ${v.years?"for "+esc(v.years):fill("[how long]")} as ${v.title?a+" "+esc(v.title):fill("[your job title]")}, and I care about doing this job well.`;
-  const did=v.did?`This year, I ${esc(v.did.replace(/^i\s+/i,""))}.`:fill("[One or two things you did well this year: a goal you hit, work you took on, a problem you solved.]");
+  const y=v.years.toLowerCase(), yn=parseFloat(y);
+  const newHire=(/day|week|month/.test(y)&&!/year/.test(y)) || (/year/.test(y)&&isFinite(yn)&&yn<1);
+  const did=v.did?`${newHire?"Since I started":"This year"}, I ${esc(v.did.replace(/^i\s+/i,""))}.`:fill(newHire?"[One or two things you've done well since you started: what you learned, work you took on, a problem you solved.]":"[One or two things you did well this year: a goal you hit, work you took on, a problem you solved.]");
   const askLine=`I'm asking for a raise of ${ask} per hour${v.cur?`, from ${hr(v.cur)} to ${hr(v.cur+v.ask)}`:""}.`;
   const facts=[
     `${esc(c.name)} earned ${link(big(c.ni),srcFor(c,/net income/i))} in net income in its ${esc(fy)}.`,
@@ -674,7 +678,7 @@ function drawRaise(c){
   const p=raiseParts(c,v,L,f);
   box.innerHTML=`<article class="letter">
     <p><strong>Subject:</strong> Time to talk about my pay</p>
-    <p>Dear ${f("[Manager's name]")},</p>
+    <p>Dear ${v.mgr?esc(v.mgr):f("[Manager's name]")},</p>
     <p>I'd like to set up a time to talk about my pay.</p>
     <p>${p.intro} ${p.did}</p>
     <p><strong>${p.askLine}</strong></p>
@@ -682,7 +686,7 @@ function drawRaise(c){
     <ul>${p.facts.map(x=>`<li>${x}</li>`).join("")}</ul>
     <p>${p.cost}</p>
     <p>Could we find 20 minutes in the next two weeks to talk about it?</p>
-    <p>Thank you,<br>${f("[Your name]")}</p>
+    <p>Thank you,<br>${v.name?esc(v.name):f("[Your name]")}</p>
     <p class="note"><em>Figures are from ${esc(c.name)}'s own reports to the SEC; each one links to its source.</em></p>
   </article>`;
   const e=encodeURIComponent;
@@ -693,7 +697,7 @@ function raiseText(c){
   const p=raiseParts(c,v,t=>t,t=>t);
   const srcs=[...new Set([srcFor(c,/net income/i),srcFor(c,/annual report/i),c.payout?srcFor(c,/dividends|buybacks/i):"",c.medSrc].filter(Boolean))];
   return plain([
-    "Dear [Manager's name],","",
+    `Dear ${v.mgr||"[Manager's name]"},`,"",
     "I'd like to set up a time to talk about my pay.","",
     p.intro+" "+p.did,"",
     p.askLine,"",
@@ -701,7 +705,7 @@ function raiseText(c){
     ...p.facts.map(x=>"- "+x),"",
     p.cost,"",
     "Could we find 20 minutes in the next two weeks to talk about it?","",
-    "Thank you,","[Your name]","",
+    "Thank you,",v.name||"[Your name]","",
     "Sources ("+c.name+"'s reports to the SEC):",...srcs].join("\n"));
 }
 function printLetter(){document.querySelectorAll(".letter").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
