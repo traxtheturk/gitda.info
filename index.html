@@ -113,7 +113,7 @@
     body{background:#fff;color:#000;font-size:12pt}
     body::before{display:none}
     body.printing-letter header.top, body.printing-letter main > *:not(#company), body.printing-letter footer,
-    body.printing-letter #company > *:not(.letter){display:none!important}
+    body.printing-letter #company > *:not(.tabpanel.on), body.printing-letter .tabpanel.on > *:not(.printme){display:none!important}
     body.printing-letter .letter{box-shadow:none;padding:0;background:#fff}
     .fill{background:none;border-bottom:1px solid #999}
   }
@@ -150,8 +150,8 @@
   @media (max-width:640px){.calc{grid-template-columns:1fr}nav a{margin:0 12px 0 0}}
   @media print{
     body.printing-letter *{visibility:hidden}
-    body.printing-letter .letter, body.printing-letter .letter *{visibility:visible}
-    body.printing-letter .letter{position:absolute;left:0;top:0;width:100%}
+    body.printing-letter .printme, body.printing-letter .printme *{visibility:visible}
+    body.printing-letter .printme{position:absolute;left:0;top:0;width:100%}
   }
   /* ---------- stage (hero) ---------- */
   header.top{position:fixed;left:0;right:0;background:transparent;border-bottom-color:transparent;transition:background .3s,border-color .3s}
@@ -204,6 +204,18 @@
   }
   @media (prefers-reduced-motion:reduce){.word span,.glasscap,.cue{animation:none;opacity:1;transform:none}.cue span{animation:none}}
   .share{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+  .tabs{display:flex;gap:6px;margin:34px 0 4px;border-bottom:1px solid var(--line)}
+  .tab{font:700 16px system-ui,sans-serif;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 14px 12px;cursor:pointer;margin-bottom:-1px}
+  .tab:hover{color:var(--ink)}
+  .tab.on{color:var(--accent2);border-bottom-color:var(--accent)}
+  .tabpanel{display:none}.tabpanel.on{display:block}
+  .rform{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 16px;font:14px system-ui,sans-serif;margin:16px 0 18px}
+  .rform label.wide{grid-column:1/-1}
+  .rform input,.rform textarea{width:100%;font:16px system-ui,sans-serif;padding:9px 10px;border-radius:8px;margin-top:4px;box-sizing:border-box}
+  .rform textarea{background:rgba(255,255,255,.05);color:var(--ink);border:1px solid var(--line);outline:none;min-height:76px;resize:vertical}
+  .rform textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(235,169,78,.25)}
+  .letter a{color:#1d1f1c}
+  @media (max-width:640px){.rform{grid-template-columns:1fr}.tab{font-size:15px;padding:10px 8px 12px}}
   .share .btn{box-shadow:none}
 </style>
 </head>
@@ -216,6 +228,7 @@
       <a href="#why"><span class="navnum">1</span><span class="navtxt">Company</span></a>
       <a href="#math"><span class="navnum">2</span><span class="navtxt">Math</span></a>
       <a href="#letter"><span class="navnum">3</span><span class="navtxt">Letters to Unionize</span></a>
+      <a href="#raise"><span class="navnum">4</span><span class="navtxt">Ask for a Raise</span></a>
     </nav>
   </div>
 </header>
@@ -351,6 +364,18 @@
     <p><a class="btn" href="#why">Find your company's letter</a></p>
   </section>
 
+  <!-- 4. ASK FOR A RAISE -->
+  <section id="raise" class="part reveal">
+    <div class="partlabel"><span class="stepnum">4</span> Ask for a raise</div>
+    <h2>Or make the case for yourself.</h2>
+    <div class="pillars three">
+      <div class="card"><b>Find your company</b>Search for it in step 1, tap its name, then open "Ask for a raise".</div>
+      <div class="card"><b>Add your part</b>Your role, your pay and what you've done. The company's numbers are already filled in.</div>
+      <div class="card"><b>Send it or bring it</b>Email it to your manager, or bring it to a meeting as your notes.</div>
+    </div>
+    <p><a class="btn" href="#why">Find your company</a></p>
+  </section>
+
   <p class="sign">git da <span>info</span></p>
   <section id="faq" class="faqs">
     <p class="sign sub">git da <span>faq's</span></p>
@@ -448,6 +473,7 @@ function renderTable(filter=""){
 document.getElementById("q").addEventListener("input",e=>renderTable(e.target.value));
 function init(list){
   ranked=rank(list); setSort(sortKey,sortDir);
+  if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
   }
 /* Full list lives in companies.json (built by the data pipeline). Falls back to the built-in list. */
 fetch("companies.json").then(r=>r.ok?r.json():null).catch(()=>null)
@@ -577,19 +603,108 @@ function showCompany(){
         <tr><td><strong>Profit the company keeps</strong></td><td class="num"><strong>${big(c.kept)}</strong></td></tr>
       </table>
     </div>
-    <h3>The letter</h3>
+    <div class="tabs" role="tablist">
+      <button class="tab${tab==="coworkers"?" on":""}" role="tab" aria-selected="${tab==="coworkers"}" onclick="setTab('coworkers')">Letter to coworkers</button>
+      <button class="tab${tab==="raise"?" on":""}" role="tab" aria-selected="${tab==="raise"}" onclick="setTab('raise')">Ask for a raise</button>
+    </div>
+    <div class="tabpanel${tab==="coworkers"?" on":""}" id="tp-coworkers">
     <p class="note">${template
       ? "This is a template for "+esc(c.name)+" employees. Fill in the highlighted parts with your own committee name and contact before sharing."
       : "Ready to share."}
       Hand it out only when you and your coworker are both off the clock, in a break room or parking lot.</p>
     ${shareBar(c)}
     ${letterHTML(c)}
+    </div>
+    <div class="tabpanel${tab==="raise"?" on":""}" id="tp-raise">${raiseForm(c)}</div>
     <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
     <h3>Sources</h3>
     <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
+  ["r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
+  drawRaise(c);
   box.scrollIntoView({behavior:"smooth"});
 }
-function printLetter(){document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
+/* ---- Ask for a raise: one person's letter to their manager ---- */
+let tab="coworkers";
+function setTab(t){
+  tab=t;
+  document.querySelectorAll("#company .tab").forEach(b=>{const on=b.textContent.startsWith(t==="raise"?"Ask":"Letter");b.classList.toggle("on",on);b.setAttribute("aria-selected",on);});
+  document.getElementById("tp-coworkers").classList.toggle("on",t==="coworkers");
+  document.getElementById("tp-raise").classList.toggle("on",t==="raise");
+}
+function srcFor(c,re){const s=(c.sources||[]).find(([t])=>re.test(t));return s?s[1]:(c.sources&&c.sources[0]?c.sources[0][1]:"");}
+function raiseForm(c){
+  return `<p class="note">A letter from you alone, asking your manager for a raise. Lead with your work; the company's own numbers show it can afford it. Fill in what you like. What you type stays on your device.</p>
+    <div class="rform">
+      <label>Your job title<input id="r-title" type="text" placeholder="e.g. Cashier"></label>
+      <label>Time at ${esc(c.name)}<input id="r-years" type="text" placeholder="e.g. 3 years"></label>
+      <label>Your pay now ($ per hour)<input id="r-cur" type="number" min="0" step="0.25" placeholder="e.g. 16.50"></label>
+      <label>Raise to ask for ($ per hour)<input id="r-ask" type="number" min="0" step="0.25" value="${c.base.toFixed(2)}"></label>
+      <label class="wide">What you've done this year<textarea id="r-did" placeholder="e.g. trained four new hires and covered extra shifts during the holidays"></textarea></label>
+    </div>
+    <div class="share">
+      <button class="btn sm" onclick="copyText(raiseText(cur()),this,'Letter copied')">Copy letter</button>
+      <a class="btn ghost sm" id="r-mail" href="#">Email</a>
+      <button class="btn ghost sm" onclick="printLetter()">Print</button>
+    </div>
+    <div id="r-letter"></div>`;
+}
+function cur(){return ranked.find(x=>x.id===location.hash.slice(1));}
+function rvals(c){
+  const v=id=>(document.getElementById(id)||{}).value||"";
+  const n=x=>{const f=parseFloat(x);return isFinite(f)&&f>0?f:0;};
+  return {title:v("r-title").trim(), years:v("r-years").trim(), cur:n(v("r-cur")), ask:n(v("r-ask"))||c.base, did:v("r-did").trim().replace(/\.$/,"")};
+}
+function raiseParts(c,v,link,fill){
+  const fy=c.fy.split(" (")[0], a=/^[aeiou]/i.test(v.title)?"an":"a";
+  const ask=hr(v.ask);
+  const intro=`I've worked at ${esc(c.name)} ${v.years?"for "+esc(v.years):fill("[how long]")} as ${v.title?a+" "+esc(v.title):fill("[your job title]")}, and I care about doing this job well.`;
+  const did=v.did?`This year, I ${esc(v.did.replace(/^i\s+/i,""))}.`:fill("[One or two things you did well this year: a goal you hit, work you took on, a problem you solved.]");
+  const askLine=`I'm asking for a raise of ${ask} per hour${v.cur?`, from ${hr(v.cur)} to ${hr(v.cur+v.ask)}`:""}.`;
+  const facts=[
+    `${esc(c.name)} earned ${link(big(c.ni),srcFor(c,/net income/i))} in net income in its ${esc(fy)}.`,
+    `That's about ${money(c.perEmp)} in profit for each of its about ${link(c.emp.toLocaleString(),srcFor(c,/annual report/i))} ${us(c)}employees.`];
+  if(c.payout) facts.push(`It paid ${link(big(c.payout),srcFor(c,/dividends|buybacks/i))} to shareholders that year.`);
+  if(v.cur && v.cur*2000<c.med) facts.push(`At ${hr(v.cur)} an hour, a full-time year comes to about ${money(v.cur*2000)}, below the ${link(money(c.med),c.medSrc)} the company reported as its median employee's pay for ${esc(c.medYear)}.`);
+  const cost=`By my math from the same reports, if every ${us(c)}employee got a raise of ${hr(c.base)} an hour, ${esc(c.name)} would still keep about ${big(c.kept)} a year in profit.`;
+  return {intro,did,askLine,facts,cost};
+}
+function drawRaise(c){
+  const box=document.getElementById("r-letter"); if(!box) return;
+  const v=rvals(c), f=t=>`<span class="fill">${t}</span>`, L=(t,u)=>u?`<a href="${u}" rel="noopener">${t}</a>`:t;
+  const p=raiseParts(c,v,L,f);
+  box.innerHTML=`<article class="letter">
+    <p><strong>Subject:</strong> Time to talk about my pay</p>
+    <p>Dear ${f("[Manager's name]")},</p>
+    <p>I'd like to set up a time to talk about my pay.</p>
+    <p>${p.intro} ${p.did}</p>
+    <p><strong>${p.askLine}</strong></p>
+    <p>I believe the company can afford it.</p>
+    <ul>${p.facts.map(x=>`<li>${x}</li>`).join("")}</ul>
+    <p>${p.cost}</p>
+    <p>Could we find 20 minutes in the next two weeks to talk about it?</p>
+    <p>Thank you,<br>${f("[Your name]")}</p>
+    <p class="note"><em>Figures are from ${esc(c.name)}'s own reports to the SEC; each one links to its source.</em></p>
+  </article>`;
+  const e=encodeURIComponent;
+  document.getElementById("r-mail").href=`mailto:?subject=${e("Time to talk about my pay")}&body=${e(raiseText(c))}`;
+}
+function raiseText(c){
+  const v=rvals(c), plain=t=>t.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"');
+  const p=raiseParts(c,v,t=>t,t=>t);
+  const srcs=[...new Set([srcFor(c,/net income/i),srcFor(c,/annual report/i),c.payout?srcFor(c,/dividends|buybacks/i):"",c.medSrc].filter(Boolean))];
+  return plain([
+    "Dear [Manager's name],","",
+    "I'd like to set up a time to talk about my pay.","",
+    p.intro+" "+p.did,"",
+    p.askLine,"",
+    "I believe the company can afford it.",
+    ...p.facts.map(x=>"- "+x),"",
+    p.cost,"",
+    "Could we find 20 minutes in the next two weeks to talk about it?","",
+    "Thank you,","[Your name]","",
+    "Sources ("+c.name+"'s reports to the SEC):",...srcs].join("\n"));
+}
+function printLetter(){document.querySelectorAll(".letter").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
 window.addEventListener("afterprint",()=>document.body.classList.remove("printing-letter"));
 window.addEventListener("hashchange",showCompany);
 if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
