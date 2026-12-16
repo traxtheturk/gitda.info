@@ -23,6 +23,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from extract import debug_snippets, find_employees, find_median_pay, html_to_text  # noqa: E402
 from ai_extract import payratio_excerpt, read_with_ai, workforce_excerpt  # noqa: E402
+from exhibits import EXH_VER, proxy_exhibits, tenk_exhibits  # noqa: E402
 
 USE_AI = bool(os.environ.get("ANTHROPIC_API_KEY"))
 NI_VER = 2  # bump to re-read net income for every company
@@ -31,6 +32,7 @@ AI_VER = 1  # bump to re-ask Claude for every company
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 OUT = os.path.join(ROOT, os.environ.get("OUTPUT", "companies.json"))
+EXHIBITS = os.path.join(ROOT, "exhibits.json")  # where each figure appears in the filings (page, section, line)
 VER = 6  # bump when the extractors change, so cached filings are re-read
 CACHE = os.path.join(DATA, "cache.json")
 REVIEW = os.path.join(DATA, "review.json")
@@ -198,6 +200,19 @@ def annual_value(cik, concepts, end):
     return None
 
 
+def sentence_with(snip, num):
+    """The whole sentence of a pattern snippet that holds the number (snippets are cut mid-word)."""
+    if not snip:
+        return None
+    parts = [p.strip() for p in re.split(r"(?<=[.;])\s+", snip) if p.strip()]
+    hit = next((p for p in parts if num and f"{num:,}" in p), None) or max(parts, key=len)
+    if parts and hit == parts[0] and not re.match(r"[A-Z0-9(\"']", hit):
+        hit = hit.split(" ", 1)[-1]
+    if parts and hit == parts[-1] and not hit.endswith((".", ";")):
+        hit = hit.rsplit(" ", 1)[0]
+    return hit
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     cache = load(CACHE, {})
@@ -226,6 +241,7 @@ def main():
     print(f"2) {len(pool)} largest profitable companies selected", flush=True)
 
     fetched, out, review, ai_cost, ai_calls = 0, [], [], 0.0, 0
+    exhibits = {}
     for i, cik in enumerate(pool, 1):
         title, ticker = names[cik]
         key = str(cik)
@@ -237,8 +253,9 @@ def main():
         tenk = latest_filing(sub, ("10-K", "10-K405", "10-KT"))
         proxy = latest_filing(sub, ("DEF 14A",))
 
+        raw_10k = raw_px = None
         if tenk and (c.get("tenk_acc") != tenk["acc"] or c.get("ver") != VER) and fetched < MAX_FETCH:
-            raw = get(doc_url(cik, tenk), max_bytes=25_000_000)
+            raw = raw_10k = get(doc_url(cik, tenk), max_bytes=25_000_000)
             fetched += 1
             txt = html_to_text(raw) if raw else ""
             hit = find_employees(txt) if txt else None
@@ -248,7 +265,7 @@ def main():
             c.update(tenk_acc=tenk["acc"], tenk_url=doc_url(cik, tenk), tenk_date=tenk["date"],
                      emp=hit[0] if hit else None, team=hit[1] if hit else None, emp_snip=hit[2] if hit else None)
         if proxy and (c.get("proxy_acc") != proxy["acc"] or c.get("ver") != VER) and fetched < MAX_FETCH:
-            raw = get(doc_url(cik, proxy), max_bytes=25_000_000)
+            raw = raw_px = get(doc_url(cik, proxy), max_bytes=25_000_000)
             fetched += 1
             txt = html_to_text(raw) if raw else ""
             hit = find_median_pay(txt) if txt else None
@@ -364,6 +381,50 @@ def main():
         for k in ("extra", "contact", "committee", "unionized"):
             if k in ov:
                 rec[k] = ov[k]
+        # where each figure appears: page, section and the exact line or sentence
+        if not problems:
+            vq = verified.get(ticker) if rec.get("verified") else {}
+            if emp_us != emp:
+                emp_q, emp_src = (ov.get("us_quote") if us_ok else None), (ov.get("us_src") or c.get("tenk_url"))
+            else:
+                emp_q = (vq or {}).get("emp_quote") or (c.get("ai_emp_quote") if c.get("ai_emp_ok") and c.get("ai_emp") == emp else None) \
+                        or sentence_with(c.get("emp_snip"), emp)
+                emp_src = c.get("tenk_url")
+            if med_us:
+                med_q, med_src = ov.get("us_med_quote"), rec["medSrc"]
+            else:
+                med_q = (vq or {}).get("med_quote") or (c.get("ai_med_quote") if c.get("ai_med_ok") and c.get("ai_med") == med else None) \
+                        or sentence_with(c.get("med_snip"), med)
+                med_src = rec["medSrc"]
+            pay = {k: c.get(k) for k in ("div", "buy")} if c.get("pay_for") == ni[cik]["end"] else {}
+            ni_fact = c.get("ni_10k") if c.get("ni_10k") and rec["sources"][0][1] == c.get("tenk_url") else None
+            ekey = json.dumps([EXH_VER, c.get("tenk_acc"), c.get("proxy_acc"), ni_fact, pay, emp_q, emp_src, med_q, med_src], sort_keys=True)
+            if c.get("exh_key") != ekey and fetched < MAX_FETCH:
+                ex = {}
+                try:
+                    if c.get("tenk_url"):
+                        if raw_10k is None:
+                            raw_10k = get(c["tenk_url"], max_bytes=25_000_000)
+                            fetched += 1
+                        if raw_10k:
+                            ex.update(tenk_exhibits(raw_10k, c["tenk_url"], ni=ni_fact, div=pay.get("div"), buy=pay.get("buy"),
+                                                    emp_quote=emp_q if emp_src == c.get("tenk_url") else None))
+                    if med_q and med_src == c.get("proxy_url"):
+                        if raw_px is None:
+                            raw_px = get(c["proxy_url"], max_bytes=25_000_000)
+                            fetched += 1
+                        if raw_px:
+                            ex.update(proxy_exhibits(raw_px, c["proxy_url"], med_q))
+                except Exception as e:  # never let a passage lookup stop the build
+                    print(f"   exhibit error for {ticker}: {e}", flush=True)
+                from exhibits import frag_link
+                if emp_q and "emp" not in ex and emp_src:
+                    ex["emp"] = {"page": None, "sec": None, "quote": emp_q, "link": frag_link(emp_src, emp_q)}
+                if med_q and "med" not in ex and med_src:
+                    ex["med"] = {"page": None, "sec": None, "quote": med_q, "link": frag_link(med_src, med_q)}
+                c.update(exh=ex, exh_key=ekey)
+            if c.get("exh"):
+                exhibits[rec["id"]] = c["exh"]
         if problems:
             review.append({"ticker": ticker, "name": name, "problems": problems,
                            "emp_snip": c.get("emp_snip"), "med_snip": c.get("med_snip"),
@@ -379,6 +440,8 @@ def main():
     out.sort(key=lambda r: r["name"])
     with open(OUT, "w") as f:
         json.dump(out, f, separators=(",", ":"))
+    with open(EXHIBITS, "w") as f:
+        json.dump(exhibits, f, separators=(",", ":"))
     with open(CACHE, "w") as f:
         json.dump(cache, f)
     with open(REVIEW, "w") as f:

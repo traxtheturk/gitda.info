@@ -221,6 +221,7 @@
   .exhibits .ex{border-top:1px solid #ddd8c8;padding-top:10px;margin-top:14px}
   .exhibits .ex h3{font-size:17px;margin:0 0 6px}
   .exhibits blockquote{margin:8px 0 4px;padding:8px 14px;border-left:3px solid #c9b46a;background:#f4f0e2}
+  .exhibits .exnote{display:block;font-size:13px;color:#5b5f57;margin-top:2px}
   .exhibits .exlink{font:13px system-ui,sans-serif;word-break:break-all;margin:4px 0 0}
   @media (max-width:640px){.rform{grid-template-columns:1fr}.tab{font-size:15px;padding:10px 8px 12px}}
   .share .btn{box-shadow:none}
@@ -627,7 +628,7 @@ function showCompany(){
     <h3>Sources</h3>
     <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
   ["r-name","r-mgr","r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
-  drawRaise(c);
+  drawRaise(c); loadEx().then(()=>drawRaise(c));
   box.scrollIntoView({behavior:"smooth"});
 }
 /* ---- Ask for a raise: one person's letter to their manager ---- */
@@ -698,6 +699,11 @@ function drawRaise(c){
   ${sourcesHTML(c,v)}`;
 }
 /* ---- Sources page: where each figure appears in the company's own filings ---- */
+let EXH=null;  // exhibits.json: page, section and exact line for each figure (built weekly from the filings)
+function loadEx(){ return EXH?Promise.resolve(EXH):fetch("exhibits.json").then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>EXH=d||{}); }
+const tcase=t=>t&&t===t.toUpperCase()?t.toLowerCase().replace(/\b\w/g,m=>m.toUpperCase()).replace(/\b(Of|And|In|The)\b/g,m=>m.toLowerCase()).replace(/^./,m=>m.toUpperCase()):t;
+function where(x){ if(!x) return ""; const p=[]; if(x.page) p.push("page "+esc(x.page)); if(x.sec) p.push("“"+esc(tcase(x.sec))+"”"); return p.length?", "+p.join(", "):""; }
+function rowQuote(x){ const r=esc(x.row||""), n=esc(x.num||""); return r.includes(n)&&n?r.replace(n,`<mark>${n}</mark>`):`${r} <mark>${n}</mark>`; }
 function keepAfter(c){return c.ni - c.base*c.hours*COST/1e6;}
 function filed(c){const s=(c.sources||[]).map(x=>x[0]).join(" ").match(/filed (\d{4}-\d{2}-\d{2})/);return s?new Date(s[1]+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}):"";}
 function quotes(c){
@@ -718,23 +724,30 @@ function markIn(q,forms){  // highlight the figure inside the quote, or the whol
   return `<mark>${e}</mark>`;
 }
 function sourcesHTML(c,v){
-  const fy=esc(c.fy.split(" (")[0]), fd=filed(c), tenk=srcFor(c,/annual report/i)||srcFor(c,/net income/i), q=quotes(c);
+  const fy=esc(c.fy.split(" (")[0]), fd=filed(c), tenk=srcFor(c,/annual report/i)||srcFor(c,/net income/i), q=quotes(c), X=(EXH&&EXH[c.id])||{};
+  if(X.emp&&X.emp.quote) q.emp=X.emp.quote; if(X.med&&X.med.quote) q.med=X.med.quote;
+  const unitNote=x=>x&&x.unit?`<span class="exnote">Dollars in ${esc(x.unit)}. The highlighted figure is the ${fy}; the others are earlier years.</span>`:"";
   const ar=`${esc(c.name)} annual report (Form 10-K) for the ${fy}${fd?", filed "+fd:""}`;
   const M=m=>"$"+m.toLocaleString("en-US",{minimumFractionDigits:1,maximumFractionDigits:1})+" million";
   const ex=[];
-  ex.push(["Net income: "+big(c.ni), `${ar}. Income statement, "Net income" line: <mark>${M(c.ni)}</mark>.`, tenk]);
+  ex.push(["Net income: "+big(c.ni), X.ni
+    ? `${ar}${where(X.ni)}:<blockquote>${rowQuote(X.ni)}</blockquote>${unitNote(X.ni)}`
+    : `${ar}. Income statement, "Net income" line: <mark>${M(c.ni)}</mark>.`, X.ni?X.ni.link:tenk]);
   const millions=c.emp>=1e6?(c.emp/1e6).toFixed(1)+" million":"";
   ex.push([`${us(c)?"U.S. employees":"Employees"}: about ${c.emp.toLocaleString()}`,
-    q.emp?`${ar}:<blockquote>“${markIn(q.emp,[c.emp.toLocaleString(),millions])}”</blockquote>`:`${ar}.`,
-    q.emp?frag(tenk,q.emp):tenk]);
+    q.emp?`${ar}${where(X.emp)}:<blockquote>“${markIn(q.emp,[c.emp.toLocaleString(),millions])}”</blockquote>`:`${ar}.`,
+    X.emp?X.emp.link:(q.emp?frag(tenk,q.emp):tenk)]);
   ex.push(["Profit per employee: about "+money(c.perEmp), `Worked out: ${M(c.ni)} net income ÷ ${c.emp.toLocaleString()} employees.`, ""]);
   if(c.payout){
     const parts=[]; if(c.div) parts.push(`dividends paid <mark>${M(c.div)}</mark>`); if(c.buy) parts.push(`stock bought back <mark>${M(c.buy)}</mark>`);
-    ex.push(["Paid to shareholders: "+big(c.payout), `${ar}. Cash flow statement: ${parts.join(" and ")}.`, srcFor(c,/dividends|buybacks/i)]);
+    const xs=[X.div&&c.div?X.div:null, X.buy&&c.buy?X.buy:null].filter(Boolean);
+    ex.push(["Paid to shareholders: "+big(c.payout), xs.length
+      ? `${ar}${where(xs[0])}:${xs.map(x=>`<blockquote>${rowQuote(x)}</blockquote>`).join("")}${unitNote(xs[0])}${xs.length<parts.length?` Also: ${parts.join(" and ")}.`:""}`
+      : `${ar}. Cash flow statement: ${parts.join(" and ")}.`, xs.length?xs[0].link:srcFor(c,/dividends|buybacks/i)]);
   }
   if(v.cur && v.cur*2000<c.med) ex.push(["Median employee pay: "+money(c.med),
-    q.med?`${esc(c.name)} proxy statement, CEO pay ratio disclosure:<blockquote>“${markIn(q.med,[money(c.med),"$ "+c.med.toLocaleString()])}”</blockquote>`:`${esc(c.name)} proxy statement, CEO pay ratio disclosure: <mark>${money(c.med)}</mark>.`,
-    q.med?frag(c.medSrc,q.med):c.medSrc]);
+    q.med?`${esc(c.name)} proxy statement${where(X.med)||", CEO pay ratio disclosure"}:<blockquote>“${markIn(q.med,[money(c.med),"$ "+c.med.toLocaleString()])}”</blockquote>`:`${esc(c.name)} proxy statement, CEO pay ratio disclosure: <mark>${money(c.med)}</mark>.`,
+    X.med?X.med.link:(q.med?frag(c.medSrc,q.med):c.medSrc)]);
   const cost=c.base*c.hours*COST/1e6;
   ex.push(["Profit kept after the raise: about "+big(keepAfter(c)),
     `Worked out: ${hr(c.base)} an hour × ${c.emp.toLocaleString()} employees × 1,500 hours a year (a mix of full- and part-time), times 0.82 because the company pays about 8% payroll tax on raises but saves 24% in income tax on them. That costs about ${big(cost)}, leaving about ${big(keepAfter(c))} of ${big(c.ni)}.`, ""]);

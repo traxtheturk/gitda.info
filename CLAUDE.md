@@ -8,6 +8,8 @@ A one-page site (GitHub Pages, custom domain via `CNAME`) that shows workers at 
 - `scripts/build_companies.py` — pulls net income (SEC XBRL frames), employee counts (latest 10-K) and median employee pay (latest proxy) for the largest profitable U.S. filers. Needs internet access to sec.gov.
 - `scripts/ai_extract.py` — Claude (Haiku) reads the 10-K workforce passage and proxy pay-ratio passage; a figure is used only if its quote is found in the filing and contains the number. Needs the `ANTHROPIC_API_KEY` repo secret; results are cached so only new filings cost anything.
 - `scripts/extract.py` — text extractors; `scripts/test_extract.py` tests them on real filing wording (`python3 scripts/test_extract.py`).
+- `scripts/exhibits.py` — finds where each figure sits in its filing (printed page number, section title, the exact statement line or sentence) for the raise letter's sources page; writes `exhibits.json`. Test on downloaded filings: `python3 scripts/test_exhibits.py <folder>` (files named `TICKER-10k.htm`, `TICKER-proxy.htm`).
+- `exhibits.json` — generated with companies.json; loaded by the site only when someone opens "Ask for a raise".
 - `data/overrides.json` — hand corrections keyed by ticker (name, emp, emp_for, med, med_for, med_src, med_year, us_emp, us_status, us_emp_for, us_src, us_quote, us_med, us_med_for, us_med_src, us_med_quote, team, extra, contact, committee, unionized, exclude).
 - `data/verified.json` — hand checks keyed by ticker (date, ni, emp, med, quotes). A company shows "✓ verified" only while its published numbers still match what was checked; otherwise "not yet verified".
 - `data/cache.json` — filing cache so monthly runs only download new filings.
