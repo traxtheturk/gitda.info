@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "count": 76,
+ "updated": "2026-12-19",
+ "count": 77,
  "companies": [
   {
    "ticker": "BABA",
@@ -1209,6 +1209,30 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000008/chh-20251231.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000013/chh-20260422.htm"
+  },
+  {
+   "ticker": "GLPI",
+   "name": "Gaming & Leisure Properties",
+   "problems": [
+    "profit per employee over $3M (check headcount)",
+    "revenue per employee over $5M (check headcount)",
+    "fewer than 500 employees (check headcount)"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "e owned by the Company, which also included a comprehensive ESG and climate assessment component. Human Capital Management As of December 31, 2025, we had 20 full-time employees. We strive to maintain a corporate environment that fosters a sense of community and well-being and that encourages our employees to focus on their long-term success along with the long term success of the Company. Our employees are a valued asset and integral to the success of the Company. We strive to prioritize our employees\u2019 education, development, growth, and well-being. We are passionate about developing our",
+    "ate assessment component. Human Capital Management As of December 31, 2025, we had 20 full-time employees. We strive to maintain a corporate environment that fosters a sense of community and well-being and that encourages our employees to focus on their long-term success along with the long term success of the Company. Our employees are a valued asset and integral to the success of the Company. We strive to prioritize our employees\u2019 education, development, growth, and well-being. We are passionate about developing our talent. We provide tuition reimbursement, professional development reimb",
+    "mployees are a valued asset and integral to the success of the Company. We strive to prioritize our employees\u2019 education, development, growth, and well-being. We are passionate about developing our talent. We provide tuition reimbursement, professional development reimbursement, and performance appraisals. We are committed to continuing to develop strategies focused on employee growth, development and well-being. Senior management holds employee meetings and social events at a regular cadence to create an open forum for learning and to foster feedback. 28 Table of Contents Every employ"
+   ],
+   "med_debug": [
+    "eer group) \u25cf Our implied equity market capitalization and total enterprise value were above the median of the peer group In establishing the 2025 compensation program, the Committee utilized peer group compensation data to understand the Company\u2019s pay levels and structure as compared to the market. Although the Committee does not target a certain percentile of 34 | 2026 Proxy Statement Gaming and Leisure Properties, Inc. Table of Contents Proxy Summary Board of Directors Executive Compensation Audit Committee Matters Voting Proposals Other Matters compensati",
+    "io In 2025, the compensation of Mr. Carlino, our Chairman and CEO, was approximately 39 times the median pay of our employees resulting in a 39:1 pay ratio. We identified our median employee by examining 2025 federal taxable wages for all employees, excluding Mr. Carlino, who were employed by the Company as of December 31, 2025, the last day of our payroll year. We included all of our employees in this process, whether employed on a full-time or part-time basis. We did not make any assumptions or estimates with respect to total compensation. After identifying the median employee based on",
+    "imately 39 times the median pay of our employees resulting in a 39:1 pay ratio. We identified our median employee by examining 2025 federal taxable wages for all employees, excluding Mr. Carlino, who were employed by the Company as of December 31, 2025, the last day of our payroll year. We included all of our employees in this process, whether employed on a full-time or part-time basis. We did not make any assumptions or estimates with respect to total compensation. After identifying the median employee based on federal taxable wages, we calculated total compensation in 2025 for such emplo",
+    "d not make any assumptions or estimates with respect to total compensation. After identifying the median employee based on federal taxable wages, we calculated total compensation in 2025 for such employee using the same methodology we use for our NEOs as set forth above in the Summary Compensation Table for 2025. Peter M. Carlino Median Employee Total compensation $ 14,054,918 $ 359,967 Pay Ratio 39.1 We believe that the ratio of the CEO compensation to that of the median employee is a reasonable estimate calculated in a manner consistent with Item 402(u) of Regulation S-K"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000032/glpi-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1575965/000119312526177324/d61837ddef14a.htm"
   }
  ]
 }
