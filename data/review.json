@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "count": 76,
  "companies": [
   {
@@ -18,45 +18,8 @@
    "proxy": null
   },
   {
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": null,
-   "emp_debug": [
-    "nfringing products, develop non-infringing technology, or acquire a license on unfavorable terms. Employees Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market. As the source of our technological and product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Sal",
-    "rms. Employees Our continued success depends on our ability to attract, motivate and retain our workforce in a highly competitive labor market. As the source of our technological and product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Salary Increase and Turnover Study \u2014 Second Edition, September 2026). We also track the portio",
-    "product innovations, our engineering and technical personnel are a critical asset. We measure our employees\u2019 engagement by our voluntary attrition rate and employee feedback. Our global voluntary attrition rate in fiscal year 2026 was approximately 2.9%, which is below the technology industry benchmark (AON, 2026 Salary Increase and Turnover Study \u2014 Second Edition, September 2026). We also track the portion of our workforce in research and development roles. As of November 1, 2026, we had approximately 31,000 employees worldwide, with approximately 58% in research and development roles. By"
-   ],
-   "med_debug": [
-    "(base salary and short-term incentives) for our executive officers is significantly lower than the median of the competitive market. However, in combination with long-term incentives, the total compensation for our executive officers can exceed the median of the competitive market upon achieving or exceeding performance goals. 28 Table of Contents Our annual total compensation for our executive officers consists of three principal components: Component Purpose & Description Base Salary \u2022 Provide a level of fixed annual cash for stability and retention \u2022 Reflect scope, resp",
-    "ination with long-term incentives, the total compensation for our executive officers can exceed the median of the competitive market upon achieving or exceeding performance goals. 28 Table of Contents Our annual total compensation for our executive officers consists of three principal components: Component Purpose & Description Base Salary \u2022 Provide a level of fixed annual cash for stability and retention \u2022 Reflect scope, responsibilities and sustained individual performance \u2022 Amount set considerably lower than the competitive market median Short-Term Incentives (\u201cSTI",
-    "tion-related risks with stock ownership guidelines \u2022 Value awarded above the competitive market median to incentivize outperformance and achievement of challenging and rigorous performance goals aligned with stockholder interests \u2022 Actual pay delivered linked to stockholder outcomes with corresponding performance leverage and risk Fiscal 2025 Total Compensation Components Target total compensation consists of (i) base salary, (ii) target STI under the Annual Performance Bonus Plan (\u201cAPB Plan\u201d) and (iii) target LTI in the form of RSU and PSU awards based on the fair market value on",
-    "tion rate of approximately 4.1% in fiscal 2025, which continues to be below the technology industry median of 10.1% (AON, 2025 Salary Increase and Turnover Study \u2014 First Edition, May 2025). This low global voluntary attrition rate has helped Broadcom become a leading technology company, achieve record financial results and deliver significant stockholder value. *Excludes employees who joined as a result of the VMware acquisition. 30 Table of Contents Executive Compensation Governance The table below highlights our key executive compensation program governance practices. Practices W"
-   ],
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
-  },
-  {
    "ticker": "PDD",
    "name": "PDD",
-   "problems": [
-    "employee count not found in 10-K",
-    "median pay not found in proxy",
-    "net income not found in the 10-K's own data"
-   ],
-   "emp_snip": null,
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": null,
-   "tenk": null,
-   "proxy": null
-  },
-  {
-   "ticker": "MGA",
-   "name": "Magna International",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy",
@@ -92,17 +55,19 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
   },
   {
-   "ticker": "FERG",
-   "name": "Ferguson Enterprises",
+   "ticker": "MGA",
+   "name": "Magna International",
    "problems": [
-    "net income is older than the latest 10-K"
+    "employee count not found in 10-K",
+    "median pay not found in proxy",
+    "net income not found in the 10-K's own data"
    ],
-   "emp_snip": "h new talent through acquisitions. As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on",
-   "med_snip": "median associate, other than our CEO, was $32,046",
+   "emp_snip": null,
+   "med_snip": null,
    "emp_debug": null,
    "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/ferg-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000016/ferg-20260315.htm"
+   "tenk": null,
+   "proxy": null
   },
   {
    "ticker": "JBL",
@@ -122,19 +87,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/898293/000162828026078411/jbl-20261209.htm"
   },
   {
-   "ticker": "MDLN",
-   "name": "Medline",
-   "problems": [
-    "median pay not found in proxy"
-   ],
-   "emp_snip": "its and a safe, inclusive workplace. 9 As of December 31, 2025, we employed over 45,000 employees worldwide, with over 26,000 located in",
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": [],
-   "tenk": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/2046386/000110465926047092/tm263945-7_def14a.htm"
-  },
-  {
    "ticker": "AMAT",
    "name": "Applied Materials",
    "problems": [
@@ -150,6 +102,32 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027307/d71992ddef14a.htm"
+  },
+  {
+   "ticker": "FERG",
+   "name": "Ferguson Enterprises",
+   "problems": [
+    "net income is older than the latest 10-K"
+   ],
+   "emp_snip": "h new talent through acquisitions. As of December 31, 2025, Ferguson employed approximately 35,000 associates worldwide, including those employed on",
+   "med_snip": "median associate, other than our CEO, was $32,046",
+   "emp_debug": null,
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000006/ferg-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2011641/000201164126000016/ferg-20260315.htm"
+  },
+  {
+   "ticker": "MDLN",
+   "name": "Medline",
+   "problems": [
+    "median pay not found in proxy"
+   ],
+   "emp_snip": "its and a safe, inclusive workplace. 9 As of December 31, 2025, we employed over 45,000 employees worldwide, with over 26,000 located in",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2046386/000204638626000009/mdln-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2046386/000110465926047092/tm263945-7_def14a.htm"
   },
   {
    "ticker": "FLEX",
@@ -198,6 +176,23 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": "Median Compensated Employee was calculated as $56,823",
+   "emp_debug": [
+    "ta of the Notes to Consolidated Financial Statements included in this Annual Report on Form 10-K. Human Capital Management Our People Data drives how we move, create, and discover. It enables our teams to unlock potential, power breakthrough technologies for our customers, and deliver meaningful impact for our stakeholders. We believe data should inspire every person to move, create, discover, share, and unlock their potential. Our investment in our people seeks to empower our employees to develop breakthrough Flash memory solutions for our customers and drive meaningful impact for our",
+    "ate, discover, share, and unlock their potential. Our investment in our people seeks to empower our employees to develop breakthrough Flash memory solutions for our customers and drive meaningful impact for our stakeholders. As of July 2026, our global team includes approximately 11,100 employees across 33 countries\u2014 74% in Asia Pacific, 19% in the Americas, and 7% in Europe, the Middle East, and Africa. We believe our global presence allows us to access a broad range of perspectives, remain agile, and stay culturally attuned to the markets we serve. Belonging To attract and retain top tal",
+    "ningful impact for our stakeholders. As of July 2026, our global team includes approximately 11,100 employees across 33 countries\u2014 74% in Asia Pacific, 19% in the Americas, and 7% in Europe, the Middle East, and Africa. We believe our global presence allows us to access a broad range of perspectives, remain agile, and stay culturally attuned to the markets we serve. Belonging To attract and retain top talent, we are committed to building a culture where every voice matters and every individual feels a sense of belonging, respect, and collaboration. Through our BE@Sandisk program, we fost"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm"
   },
   {
    "ticker": "BIDU",
@@ -482,6 +477,28 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/2067876/000206787626000019/vsnt-20260422.htm"
   },
   {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "iven by people. Our technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of execu",
+    "technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our busines",
+    "lobal workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our business plans. Our executive 10 Table of Contents leadership regularly shar"
+   ],
+   "med_debug": [
+    "omparison 36 2026 Proxy Statement The Committee noted that Ciena was generally aligned with the medians of the Peer Group for the revenue criterion (42%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also",
+    "%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also considered the criteria used by ISS and the degree of overlap between Ciena\u2019s existing Peer Group and ISS\u2019s recommended peer group of companies. Market D",
+    "nt Market Stock Units MSU equity awards earned based on Ciena TSR relative to an identified median company from a comparison index over a three-year performance period, and vest in full at end of that period We also provide market-aligned severance and change in control related payments and benefits for our NEOs, and other benefits such as a 401(k) plan, health and wellness benefits including an annual physical examination, and financial planning and tax preparation services. In addition, our NEOs participate in the Deferred Compensation Plan available to other senior management empl",
+    "ry In determining base salaries for fiscal 2025, the Committee considered the Market Data, market medians of equivalent positions, anticipated merit increases by peer companies, and the ongoing criticality of the NEOs' respective roles, as described in \"Qualitative Factors\" above. Accordingly, for fiscal 2025, the Committee determined to increase the base salaries of Messrs. Smith, Moylan, DiPerna, Phipps, and Rothenstein, as set forth below (in Canadian dollars for Mr. DiPerna). As set forth in \u201cAppointment of Mr. Graff\u201d below, the Committee established Mr. Graff's compensation at the time"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/936395/000119312526047977/cien-20260212.htm"
+  },
+  {
    "ticker": "EDU",
    "name": "New Oriental Education & Technology",
    "problems": [
@@ -557,28 +574,6 @@
    "proxy": null
   },
   {
-   "ticker": "CIEN",
-   "name": "Ciena",
-   "problems": [
-    "employee count not found in 10-K"
-   ],
-   "emp_snip": null,
-   "med_snip": null,
-   "emp_debug": [
-    "iven by people. Our technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of execu",
-    "technology solutions are developed, marketed, sold, and supported by our global workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our busines",
-    "lobal workforce of 9,377 employees as of October 31, 2026, approximately 98% of whom were full-time employees. We have a broad base of talent in 39 countries, with approximately 55% in the Americas, 37% in APAC, and 8% in EMEA, the majority of whom are in engineering, operations, or sales roles. Competition for qualified personnel in the technology space is intense, and our success depends in large part on our ability to recruit, develop and retain a productive and engaged workforce capable of executing on our business plans. Our executive 10 Table of Contents leadership regularly shar"
-   ],
-   "med_debug": [
-    "omparison 36 2026 Proxy Statement The Committee noted that Ciena was generally aligned with the medians of the Peer Group for the revenue criterion (42%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also",
-    "%), the operating income criterion (40%), and the headcount criterion (41%), and slightly below the median of the Peer Group for the market capitalization criterion (37%). The Committee believed that this represented a reasonable and appropriate balance among the key quantitative criteria, particularly given its view that revenue has the highest relevance in selecting peer companies for purposes of comparing compensation. The Committee also considered the criteria used by ISS and the degree of overlap between Ciena\u2019s existing Peer Group and ISS\u2019s recommended peer group of companies. Market D",
-    "nt Market Stock Units MSU equity awards earned based on Ciena TSR relative to an identified median company from a comparison index over a three-year performance period, and vest in full at end of that period We also provide market-aligned severance and change in control related payments and benefits for our NEOs, and other benefits such as a 401(k) plan, health and wellness benefits including an annual physical examination, and financial planning and tax preparation services. In addition, our NEOs participate in the Deferred Compensation Plan available to other senior management empl",
-    "ry In determining base salaries for fiscal 2025, the Committee considered the Market Data, market medians of equivalent positions, anticipated merit increases by peer companies, and the ongoing criticality of the NEOs' respective roles, as described in \"Qualitative Factors\" above. Accordingly, for fiscal 2025, the Committee determined to increase the base salaries of Messrs. Smith, Moylan, DiPerna, Phipps, and Rothenstein, as set forth below (in Canadian dollars for Mr. DiPerna). As set forth in \u201cAppointment of Mr. Graff\u201d below, the Committee established Mr. Graff's compensation at the time"
-   ],
-   "tenk": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/936395/000119312526047977/cien-20260212.htm"
-  },
-  {
    "ticker": "Q",
    "name": "Qnity Electronics",
    "problems": [
@@ -598,8 +593,8 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/2058873/000162828026024259/q-20260408.htm"
   },
   {
-   "ticker": "ARCO",
-   "name": "Arcos Dorados",
+   "ticker": "DOX",
+   "name": "Amdocs",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy",
@@ -613,8 +608,8 @@
    "proxy": null
   },
   {
-   "ticker": "DOX",
-   "name": "Amdocs",
+   "ticker": "ARCO",
+   "name": "Arcos Dorados",
    "problems": [
     "employee count not found in 10-K",
     "median pay not found in proxy",
@@ -656,39 +651,6 @@
    "proxy": null
   },
   {
-   "ticker": "HUBG",
-   "name": "Hub Group",
-   "problems": [
-    "median pay is older than the latest proxy cycle"
-   ],
-   "emp_snip": "ide their services in our warehouse operations. As of December 31, 2024, we had approximately 6,500 employees, which included approximately 3,200 dri",
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": [
-    "hodology described below. \u2022 In 2024, the annual total compensation of the employee identified at median of our company (other than our CEO), was $73,745; and \u2022 the annual total compensation of the CEO during 2023 for purposes of determining the CEO Pay Ratio was $3,964,450, as set forth in the Summary Compensation Table. Based on this information, for 2024, the ratio of the annual total compensation of our CEO to the median of the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees,",
-    "Based on this information, for 2024, the ratio of the annual total compensation of our CEO to the median of the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after",
-    "the annual total compensation of all employees was estimated to be 54 to 1. When identifying the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after excluding, pursuant to SEC rules, 90 employees who work in Canada, Mexico or India, and employees who work fo",
-    "al compensation of all our employees, as well as to determine the annual total compensation of the \u201cmedian employee,\u201d we examined our employee population as of December 31, 2024, utilizing the methodology and the material assumptions, adjustments, and estimates below: \u2022 our employee population for purposes of calculating the pay ratio disclosure was 5,898 after excluding, pursuant to SEC rules, 90 employees who work in Canada, Mexico or India, and employees who work for the EASO joint venture business, which the Company formed in 2024; and \u2022 the median employee\u2019s annual total compensatio"
-   ],
-   "tenk": "https://www.sec.gov/Archives/edgar/data/940942/000095017025026866/hubg-20241231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/940942/000114036125012045/ny20037326x1_def14a.htm"
-  },
-  {
-   "ticker": "SOLS",
-   "name": "Solstice Advanced Materials",
-   "problems": [
-    "median pay not found in proxy"
-   ],
-   "emp_snip": "Human Capital As of December 31, 2025, we had approximately 4,100 employees, over 300 of whom are technologists and",
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": [
-    "Employees at End of Last Fiscal Year (#) (3) 75th percentile 6,294 6,676 345 7,735 10,217 Median 5,117 3,506 82 7,015 7,100 25th percentile 3,079 2,072 (335) 5,142 5,450 Solstice Advanced Materials 3,886 7,711 237 5,673 4,100 Percentile Rank 44 % 86 % 67 % 33 % 15 % Source: Standard & Poor\u2019s Capital IQ database 1. Based on the most recently reported four quarters for each company as of December 31, 2025, exclusive of noncontrolling interest. 2. As of December 31, 2025. 3. Based on each company\u2019s most recent fiscal year end as of December 31, 2025. The Compensa"
-   ],
-   "tenk": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000008/sols-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000034/sols-20260402.htm"
-  },
-  {
    "ticker": "HRB",
    "name": "H&R Block",
    "problems": [
@@ -704,6 +666,21 @@
    "med_debug": null,
    "tenk": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
    "proxy": "https://www.sec.gov/Archives/edgar/data/12659/000110465926111942/tm2617324-4_def14a.htm"
+  },
+  {
+   "ticker": "SOLS",
+   "name": "Solstice Advanced Materials",
+   "problems": [
+    "median pay not found in proxy"
+   ],
+   "emp_snip": "Human Capital As of December 31, 2025, we had approximately 4,100 employees, over 300 of whom are technologists and",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [
+    "Employees at End of Last Fiscal Year (#) (3) 75th percentile 6,294 6,676 345 7,735 10,217 Median 5,117 3,506 82 7,015 7,100 25th percentile 3,079 2,072 (335) 5,142 5,450 Solstice Advanced Materials 3,886 7,711 237 5,673 4,100 Percentile Rank 44 % 86 % 67 % 33 % 15 % Source: Standard & Poor\u2019s Capital IQ database 1. Based on the most recently reported four quarters for each company as of December 31, 2025, exclusive of noncontrolling interest. 2. As of December 31, 2025. 3. Based on each company\u2019s most recent fiscal year end as of December 31, 2025. The Compensa"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000008/sols-20251231.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000034/sols-20260402.htm"
   },
   {
    "ticker": "HTHT",
@@ -874,21 +851,6 @@
    "proxy": null
   },
   {
-   "ticker": "PLGO",
-   "name": "Pelagos Insurance Capital",
-   "problems": [
-    "employee count not found in 10-K",
-    "median pay not found in proxy",
-    "net income not found in the 10-K's own data"
-   ],
-   "emp_snip": null,
-   "med_snip": null,
-   "emp_debug": null,
-   "med_debug": null,
-   "tenk": null,
-   "proxy": null
-  },
-  {
    "ticker": "SR",
    "name": "Spire",
    "problems": [
@@ -1030,6 +992,24 @@
    "proxy": null
   },
   {
+   "ticker": "FGPR",
+   "name": "Ferrellgas Partners L P",
+   "problems": [
+    "employee count not found in 10-K",
+    "median pay not found in proxy"
+   ],
+   "emp_snip": null,
+   "med_snip": null,
+   "emp_debug": [
+    "s have a vested interest in our performance through serving our customers. 13 Table of Contents Employees At July 31, 2026, our general partner had 3,934 full-time employees in the following areas: \u200b \u200b \u200b Propane field operations \u200b \u200b \u200b 3,560 Centralized corporate functions 374 Total 3,934 \u200b Less than one percent of these employees are represented by an aggregate of four different local labor unions, which are all affiliated with the International Brotherhood of Teamsters. Our general partner has not experienced any significant work stoppages or other labor problems. Di",
+    "ers. 13 Table of Contents Employees At July 31, 2026, our general partner had 3,934 full-time employees in the following areas: \u200b \u200b \u200b Propane field operations \u200b \u200b \u200b 3,560 Centralized corporate functions 374 Total 3,934 \u200b Less than one percent of these employees are represented by an aggregate of four different local labor unions, which are all affiliated with the International Brotherhood of Teamsters. Our general partner has not experienced any significant work stoppages or other labor problems. Diversity and Inclusion We treat each other with respect and value eac",
+    "\u200b 3,560 Centralized corporate functions 374 Total 3,934 \u200b Less than one percent of these employees are represented by an aggregate of four different local labor unions, which are all affiliated with the International Brotherhood of Teamsters. Our general partner has not experienced any significant work stoppages or other labor problems. Diversity and Inclusion We treat each other with respect and value each individual\u2019s unique perspective and background. We are committed to a culture where everyone belongs and diversity and inclusion drives business results. Diversity of manageme"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/922358/000110465926110592/fgp-20260731x10k.htm",
+   "proxy": null
+  },
+  {
    "ticker": "CHA",
    "name": "Chagee",
    "problems": [
@@ -1079,19 +1059,6 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1002590/000119312517285783/d421777ddef14a.htm"
   },
   {
-   "ticker": "AMRC",
-   "name": "Ameresco",
-   "problems": [
-    "net income is older than the latest 10-K"
-   ],
-   "emp_snip": "l communities through education and training. As of December 31, 2025, we had a total of 1,601 employees based in 45 U.S. states, including the",
-   "med_snip": "median employee was $111,589",
-   "emp_debug": null,
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026013574/amrc_20251231x10-k.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1488139/000162828026026695/a2026noticeanddefinitivepr.htm"
-  },
-  {
    "ticker": "MBGL",
    "name": "Mobility Global",
    "problems": [
@@ -1105,6 +1072,23 @@
    "med_debug": null,
    "tenk": null,
    "proxy": null
+  },
+  {
+   "ticker": "PENG",
+   "name": "Penguin Solutions",
+   "problems": [
+    "employee count not found in 10-K"
+   ],
+   "emp_snip": null,
+   "med_snip": "median employee (excluding our President and CEO) was $44,527",
+   "emp_debug": [
+    "eir AI investments. As of the end of fiscal 2026, Penguin Solutions employed approximatel y 2,800 employees worldwide, with most located in the United States, China, and Malaysia. We believe that our employee s are the cornerstone of our success. To support their efforts, we aim to provide inclusive and equitable workplaces maintained through ongoing intentional actions. On October 15, 2024, we changed our corporate name from \u201cSMART Global Holdings, Inc.\u201d to \u201cPenguin Solutions, Inc.\u201d and changed our Nasdaq Global Select Market ticker symbol from \u201cSGH\u201d to \u201cPENG.\u201d The changes to the corporat",
+    "the risk of our proprietary intellectual property being inadvertently pulled under such licenses. Human Capital At Penguin Solutions, we aim to put people first by nurturing a culture that supports creativity and growth. We value our employees and understand the importance of their contributions as well as personal development. We believe that at the best workplaces, employees feel inspired, engaged, valued and included. As part of our \u201cpeople 14 first\u201d mindset, we are dedicated to advancing our people strategy by developing our talent, maintaining an engaged workforce and offering pro",
+    "we aim to put people first by nurturing a culture that supports creativity and growth. We value our employees and understand the importance of their contributions as well as personal development. We believe that at the best workplaces, employees feel inspired, engaged, valued and included. As part of our \u201cpeople 14 first\u201d mindset, we are dedicated to advancing our people strategy by developing our talent, maintaining an engaged workforce and offering programs and rewards that attract and retain the best talent. At the core of our people strategy is a commitment to maintaining a safe and in"
+   ],
+   "med_debug": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000050/peng-20260828.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000065/peng-20261221.htm"
   },
   {
    "ticker": "IMMR",
@@ -1161,18 +1145,30 @@
    "proxy": "https://www.sec.gov/Archives/edgar/data/1317685/000162828026027533/all-20260427.htm"
   },
   {
-   "ticker": "PSFE",
-   "name": "Paysafe",
+   "ticker": "EZPW",
+   "name": "Ezcorp",
    "problems": [
-    "employee count not found in 10-K",
     "median pay not found in proxy",
-    "net income not found in the 10-K's own data"
+    "median pay is older than the latest proxy cycle"
    ],
-   "emp_snip": null,
+   "emp_snip": "usiness and Team Member impact. Talent Management and Development We employ approximately 9,800 Team Members across the Company, including approxima",
+   "med_snip": null,
+   "emp_debug": null,
+   "med_debug": [],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000076/ezpw-20260930.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/876523/000087652314000027/a2014definitiveproxystatem.htm"
+  },
+  {
+   "ticker": "BRC",
+   "name": "Brady",
+   "problems": [
+    "median pay not found in proxy"
+   ],
+   "emp_snip": "o substant Human Capital Management As of July 31, 2026, the Company employed approximately 6,325 individuals worldwide, of which approximately 1,750",
    "med_snip": null,
    "emp_debug": null,
    "med_debug": null,
-   "tenk": null,
+   "tenk": "https://www.sec.gov/Archives/edgar/data/746598/000074659826000044/brc-20260731.htm",
    "proxy": null
   },
   {
@@ -1194,21 +1190,25 @@
    "proxy": null
   },
   {
-   "ticker": "CHH",
-   "name": "Choice Hotels International",
+   "ticker": "SLQT",
+   "name": "SelectQuote",
    "problems": [
-    "employee count not found in 10-K"
+    "employee count not found in 10-K",
+    "median pay not found in proxy"
    ],
    "emp_snip": null,
-   "med_snip": "median employee for 2025 was $99,658",
+   "med_snip": null,
    "emp_debug": [
-    "ing system, gasoline shortages, severe weather, and the risks described in Item 1A. Risk Factors. Human Capital Management As a franchisor and hotel management company, one of our greatest assets is our associates. We seek to attract and retain the best talent in the hospitality, franchising, and technology industries and to provide an open and welcoming environment for all of our associates. The quality of our talent delivers a high performing organization that drives positive business outcomes for the Company, our shareholders, our franchisees, and hotel owners. Our Board of Directors",
-    "nchising, and technology industries and to provide an open and welcoming environment for all of our associates. The quality of our talent delivers a high performing organization that drives positive business outcomes for the Company, our shareholders, our franchisees, and hotel owners. Our Board of Directors provides oversight on certain human capital matters through two committees. \u2022 Human Capital and Compensation Committee - Providing a broad scope of oversight on talent, including: (1) overall associate wellbeing, (2) succession planning for the top 60 leadership roles, (3) talent manag",
-    "eholders, our franchisees, and hotel owners. Our Board of Directors provides oversight on certain human capital matters through two committees. \u2022 Human Capital and Compensation Committee - Providing a broad scope of oversight on talent, including: (1) overall associate wellbeing, (2) succession planning for the top 60 leadership roles, (3) talent management and leadership development oversight for the top 150 leadership roles, (4) oversight of pay goals, and (5) overall organizational engagement. \u2022 Diversity Committee - Overseeing our efforts to develop and sustain a welcoming culture fo"
+    "e, which we believe gives SelectQuote a sustainable competitive advantage in the recruitment of new associates. Diverse product offering. At our inception, we specialized in the distribution of term life insurance products. Since then, in addition to introducing a range of other life insurance products, SelectQuote expanded into the fast-growing senior health insurance market and auto & home insurance market. Today we provide consumers with access to over 50 insurance products. Our unique platform then further enabled us to expand our business again in recent years to include Healthcare Serv",
+    "harmacies such as Walgreens and Caremark CVS that primarily sell directly to customers in person. Employees 15 Table of Contents We are united by our mission to provide solutions that help consumers with their overall financial well-being and protect their most valued assets: their families, their health and their property, and our associates are vital to achieving this mission. In order to continue to provide consumers with effective and convenient innovative experiences and products, and compete and succeed in our highly competitive and rapidly evolving market, it is crucial that we",
+    "itive and rapidly evolving market, it is crucial that we continue to attract and retain experienced employees and agents. As part of these efforts, we strive to offer a competitive compensation and benefits program, foster a performance-based, meritocratic organization where everyone feels empowered to do their best work, and give employees the opportunity to give back to their communities and make a social impact. As of June 30, 2026, we employed a total of 1,098 agents and 2,941 non-agent full-time equivalent employees. During AEP, we typically hire additional full-time employees to capita"
    ],
-   "med_debug": null,
-   "tenk": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000008/chh-20251231.htm",
-   "proxy": "https://www.sec.gov/Archives/edgar/data/1046311/000104631126000013/chh-20260422.htm"
+   "med_debug": [
+    "ue of the RSU Retainers, which had not changed since the 2023 fiscal year, was below the peer group median. Based on this review, the Compensation Committee increased the target value of each RSU Retainer from $130,000 to $170,000, beginning with the awards granted at our 2025 Annual Meeting. Accordingly, on November 11, 2025, each non-employee director received an RSU Retainer of 106,250 RSUs. We anticipate that each of our non-employee directors will receive an RSU Retainer on the date of the 2026 Annual Meeting. Non-Employee Director Compensation Table The following table provides infor",
+    "sed by 4.7% and 3.3%, respectively. To move Mr. Danker\u2019s cash compensation closer to the peer group median, and in recognition of his leadership in achieving certain key strategic objectives during the 2025 fiscal year, the Compensation Committee increased Mr. Danker\u2019s base salary by 16.7%, from $556,973 to $650,000. Base salaries for our named executive officers for the 2026 fiscal year are set forth in the \u201cSalary\u201d column of the Summary Compensation Table. Annual Cash Incentive Annual cash bonuses for our named executive officers and other executives are determined under our annual incen"
+   ],
+   "tenk": "https://www.sec.gov/Archives/edgar/data/1794783/000179478326000057/slqt-20260630.htm",
+   "proxy": "https://www.sec.gov/Archives/edgar/data/1794783/000179478326000065/slqt-20260930.htm"
   }
  ]
 }
