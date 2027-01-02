@@ -168,7 +168,6 @@
   #company:empty{display:none}
   @media (max-width:640px){.calc{grid-template-columns:1fr}nav a{margin:0 12px 0 0}}
   @media print{
-    body.printing-letter .exhibits{break-before:page;page-break-before:always;margin-top:0}
     .letter mark{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   }
   /* ---------- stage (hero) ---------- */
@@ -227,20 +226,9 @@
   .tab:hover{color:var(--ink)}
   .tab.on{color:var(--accent2);border-bottom-color:var(--accent)}
   .tabpanel{display:none}.tabpanel.on{display:block}
-  .rform{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 16px;font:14px system-ui,sans-serif;margin:16px 0 18px}
-  .rform label.wide{grid-column:1/-1}
-  .rform input,.rform textarea{width:100%;font:16px system-ui,sans-serif;padding:9px 10px;border-radius:8px;margin-top:4px;box-sizing:border-box}
-  .rform textarea{background:rgba(255,255,255,.05);color:var(--ink);border:1px solid var(--line);outline:none;min-height:76px;resize:vertical}
-  .rform textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(235,169,78,.25)}
   .letter a{color:#1d1f1c}
   .letter mark{background:#ffe066;color:inherit;padding:0 2px}
-  .exhibits{margin-top:22px}
-  .exhibits .ex{border-top:1px solid #ddd8c8;padding-top:10px;margin-top:14px}
-  .exhibits .ex h3{font-size:17px;margin:0 0 6px}
-  .exhibits blockquote{margin:8px 0 4px;padding:8px 14px;border-left:3px solid #c9b46a;background:#f4f0e2}
-  .exhibits .exnote{display:block;font-size:13px;color:#5b5f57;margin-top:2px}
-  .exhibits .exlink{font:13px system-ui,sans-serif;word-break:break-all;margin:4px 0 0}
-  @media (max-width:640px){.rform{grid-template-columns:1fr}.tab{font-size:15px;padding:10px 8px 12px}}
+  @media (max-width:640px){.tab{font-size:15px;padding:10px 8px 12px}}
   .share .btn{box-shadow:none}
 </style>
 </head>
@@ -253,7 +241,6 @@
       <a href="#why"><span class="navnum">1</span><span class="navtxt">Company</span></a>
       <a href="#math"><span class="navnum">2</span><span class="navtxt">Math</span></a>
       <a href="#letter"><span class="navnum">3</span><span class="navtxt">Letters to Unionize</span></a>
-      <a href="#raise"><span class="navnum">4</span><span class="navtxt">Ask for a Raise</span></a>
     </nav>
   </div>
 </header>
@@ -387,18 +374,6 @@
       Under federal law, your employer can't fire, punish, threaten or question you for supporting a union, even before one exists. Use your own phone and time, not company email or printers. <a href="https://www.nlrb.gov/about-nlrb/rights-we-protect/the-law/employees/your-rights-during-union-organizing" rel="noopener">Read your rights.</a>
     </div>
     <p><a class="btn" href="#why">Find your company's letter</a></p>
-  </section>
-
-  <!-- 4. ASK FOR A RAISE -->
-  <section id="raise" class="part reveal">
-    <div class="partlabel"><span class="stepnum">4</span> Ask for a raise</div>
-    <h2>Or make the case for yourself.</h2>
-    <div class="pillars three">
-      <div class="card"><b>Find your company</b>Search for it in step 1, tap its name, then open "Ask for a raise".</div>
-      <div class="card"><b>Add your part</b>Your role, your pay and what you've done. The company's numbers are already filled in.</div>
-      <div class="card"><b>Send it or bring it</b>Email it to your manager, or bring it to a meeting as your notes.</div>
-    </div>
-    <p><a class="btn" href="#why">Find your company</a></p>
   </section>
 
   <p class="sign">git da <span>info</span></p>
@@ -629,7 +604,7 @@ function showCompany(){
       </table>
     </div>
     <div class="tabs" role="tablist">
-      ${[["info","The info"],["coworkers","Letter to coworkers"],["raise","Ask for a raise"]].map(([k,l])=>`<button class="tab${tab===k?" on":""}" data-t="${k}" role="tab" aria-selected="${tab===k}" onclick="setTab('${k}')">${l}</button>`).join("")}
+      ${[["info","The info"],["coworkers","Letter to coworkers"]].map(([k,l])=>`<button class="tab${tab===k?" on":""}" data-t="${k}" role="tab" aria-selected="${tab===k}" onclick="setTab('${k}')">${l}</button>`).join("")}
     </div>
     <div class="tabpanel${tab==="info"?" on":""}" id="tp-info">
       <p class="note">One page of facts from ${esc(c.name)}'s own reports. No ask, no sign-up. Print it for the break room, or send the link from your phone, when you're both off the clock.</p>
@@ -648,20 +623,17 @@ function showCompany(){
     ${shareBar(c)}
     ${letterHTML(c)}
     </div>
-    <div class="tabpanel${tab==="raise"?" on":""}" id="tp-raise">${raiseForm(c)}</div>
     <p style="margin-top:18px"><a class="btn ghost sm" href="#why">Back to the list</a></p>
     <h3>Sources</h3>
     <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
-  ["r-name","r-mgr","r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
-  drawRaise(c); drawInfo(c); loadEx().then(()=>{drawRaise(c);drawInfo(c);});
+  drawInfo(c); loadEx().then(()=>drawInfo(c));
   box.scrollIntoView({behavior:"smooth"});
 }
-/* ---- Ask for a raise: one person's letter to their manager ---- */
 let tab="info";
 function setTab(t){
   tab=t;
   document.querySelectorAll("#company .tab").forEach(b=>{const on=b.dataset.t===t;b.classList.toggle("on",on);b.setAttribute("aria-selected",on);});
-  ["info","coworkers","raise"].forEach(k=>document.getElementById("tp-"+k).classList.toggle("on",t===k));
+  ["info","coworkers"].forEach(k=>document.getElementById("tp-"+k).classList.toggle("on",t===k));
 }
 /* ---- The info: a one-page fact sheet for the break room ---- */
 function siteUrl(c){return "https://gitda.info/#"+c.id;}
@@ -711,157 +683,11 @@ function drawInfo(c){
   loadQR().then(q=>{const el=document.getElementById("i-qr"); if(!q||!el) return; const g=q(0,"M"); g.addData(siteUrl(c)); g.make(); el.innerHTML=g.createSvgTag({cellSize:4,margin:0,scalable:true});});
 }
 function srcFor(c,re){const s=(c.sources||[]).find(([t])=>re.test(t));return s?s[1]:(c.sources&&c.sources[0]?c.sources[0][1]:"");}
-function raiseForm(c){
-  return `<p class="note">A letter from you alone, asking your manager for a raise. Lead with your work; the company's own numbers show it can afford it. Fill in what you like. What you type stays on your device.</p>
-    <div class="rform">
-      <label>Your name<input id="r-name" type="text" placeholder="e.g. Sam Rivera" autocomplete="off"></label>
-      <label>Your manager's name<input id="r-mgr" type="text" placeholder="e.g. Ms. Lopez" autocomplete="off"></label>
-      <label>Your job title<input id="r-title" type="text" placeholder="e.g. Cashier"></label>
-      <label>Time at ${esc(c.name)}<input id="r-years" type="text" placeholder="e.g. 3 years"></label>
-      <label>Your pay now ($ per hour)<input id="r-cur" type="number" min="0" step="0.25" placeholder="e.g. 16.50"></label>
-      <label>Raise to ask for ($ per hour)<input id="r-ask" type="number" min="0" step="0.25" value="${c.base.toFixed(2)}"></label>
-      <label class="wide">What you've done since you started, or this year<textarea id="r-did" placeholder="e.g. trained four new hires and covered extra shifts during the holidays"></textarea></label>
-    </div>
-    <div class="share">
-      <button class="btn sm" onclick="copyRaise(this)">Copy letter and sources</button>
-      <button class="btn ghost sm" onclick="printLetter()">Print or save as PDF</button>
-    </div>
-    <div id="r-letter"></div>`;
-}
 function cur(){return ranked.find(x=>x.id===location.hash.slice(1));}
-function rvals(c){
-  const v=id=>(document.getElementById(id)||{}).value||"";
-  const n=x=>{const f=parseFloat(x);return isFinite(f)&&f>0?f:0;};
-  return {name:v("r-name").trim(), mgr:v("r-mgr").trim(), title:v("r-title").trim(), years:v("r-years").trim(), cur:n(v("r-cur")), ask:n(v("r-ask"))||c.base, did:v("r-did").trim().replace(/\.$/,"")};
-}
-function raiseParts(c,v,link,fill){
-  const fy=c.fy.split(" (")[0], a=/^[aeiou]/i.test(v.title)?"an":"a";
-  const ask=hr(v.ask);
-  const intro=`I've worked at ${esc(c.name)} ${v.years?"for "+esc(v.years):fill("[how long]")} as ${v.title?a+" "+esc(v.title):fill("[your job title]")}, and I care about doing this job well.`;
-  const y=v.years.toLowerCase(), yn=parseFloat(y);
-  const newHire=(/day|week|month/.test(y)&&!/year/.test(y)) || (/year/.test(y)&&isFinite(yn)&&yn<1);
-  const did=v.did?`${newHire?"Since I started":"This year"}, I ${esc(v.did.replace(/^i\s+/i,""))}.`:fill(newHire?"[One or two things you've done well since you started: what you learned, work you took on, a problem you solved.]":"[One or two things you did well this year: a goal you hit, work you took on, a problem you solved.]");
-  const askLine=`I'm asking for a raise of ${ask} per hour${v.cur?`, from ${hr(v.cur)} to ${hr(v.cur+v.ask)}`:""}.`;
-  const facts=[
-    `${esc(c.name)} earned ${link(big(c.ni),srcFor(c,/net income/i))} in net income in its ${esc(fy)}.`,
-    `That's about ${money(c.perEmp)} in profit for each of its about ${link(c.emp.toLocaleString(),srcFor(c,/annual report/i))} ${us(c)}employees.`];
-  if(c.payout) facts.push(`It paid ${link(big(c.payout),srcFor(c,/dividends|buybacks/i))} to shareholders that year.`);
-  if(v.cur && v.cur*2000<c.med) facts.push(`At ${hr(v.cur)} an hour, a full-time year comes to about ${money(v.cur*2000)}, below the ${link(money(c.med),c.medSrc)} the company reported as its median employee's pay for ${esc(c.medYear)}.`);
-  const cost=`By my math from the same reports, if every ${us(c)}employee got a raise of ${hr(c.base)} an hour, ${esc(c.name)} would still keep about ${big(keepAfter(c))} a year in profit.`;
-  return {intro,did,askLine,facts,cost};
-}
-function drawRaise(c){
-  const box=document.getElementById("r-letter"); if(!box) return;
-  const v=rvals(c), f=t=>`<span class="fill">${t}</span>`, L=(t,u)=>u?`<a href="${u}" rel="noopener">${t}</a>`:t;
-  const p=raiseParts(c,v,L,f);
-  box.innerHTML=`<article class="letter">
-    <p><strong>Subject:</strong> Time to talk about my pay</p>
-    <p>Dear ${v.mgr?esc(v.mgr):f("[Manager's name]")},</p>
-    <p>I'd like to set up a time to talk about my pay.</p>
-    <p>${p.intro} ${p.did}</p>
-    <p><strong>${p.askLine}</strong></p>
-    <p>I believe the company can afford it.</p>
-    <ul>${p.facts.map(x=>`<li>${x}</li>`).join("")}</ul>
-    <p>${p.cost}</p>
-    <p>Could we find 20 minutes in the next two weeks to talk about it?</p>
-    <p>Thank you,<br>${v.name?esc(v.name):f("[Your name]")}</p>
-    <p class="note"><em>Figures are from ${esc(c.name)}'s own reports to the SEC. Where each one appears is on the next page.</em></p>
-  </article>
-  ${sourcesHTML(c,v)}`;
-}
-/* ---- Sources page: where each figure appears in the company's own filings ---- */
 let EXH=null;  // exhibits.json: page, section and exact line for each figure (built weekly from the filings)
 function loadEx(){ return EXH?Promise.resolve(EXH):fetch("exhibits.json").then(r=>r.ok?r.json():{}).catch(()=>({})).then(d=>EXH=d||{}); }
-const tcase=t=>t&&t===t.toUpperCase()?t.toLowerCase().replace(/\b\w/g,m=>m.toUpperCase()).replace(/\b(Of|And|In|The)\b/g,m=>m.toLowerCase()).replace(/^./,m=>m.toUpperCase()):t;
-function where(x){ if(!x) return ""; const p=[]; if(x.page) p.push("page "+esc(x.page)); if(x.sec) p.push("“"+esc(tcase(x.sec))+"”"); return p.length?", "+p.join(", "):""; }
-function rowQuote(x){ const r=esc(x.row||""), n=esc(x.num||""); return r.includes(n)&&n?r.replace(n,`<mark>${n}</mark>`):`${r} <mark>${n}</mark>`; }
 function keepAfter(c){return c.ni - c.base*c.hours*COST/1e6;}
-function filed(c){const s=(c.sources||[]).map(x=>x[0]).join(" ").match(/filed (\d{4}-\d{2}-\d{2})/);return s?new Date(s[1]+"T12:00").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"}):"";}
-function quotes(c){
-  const q=c.checks||[], med=q.find(x=>/median/i.test(x));
-  const rest=q.filter(x=>x!==med);
-  const emp=(c.empAll&&rest.find(x=>/united states|U\.S\./.test(x)))||rest[0];
-  return {emp,med};
-}
-function frag(url,q){  // link that opens the filing scrolled to the passage, highlighted (most browsers)
-  if(!url||!q) return url;
-  const w=q.replace(/\s+/g," ").trim().split(" "), enc=t=>encodeURIComponent(t).replace(/-/g,"%2D");
-  if(w.length<=9) return url+"#:~:text="+enc(w.join(" "));
-  return url+"#:~:text="+enc(w.slice(0,5).join(" "))+","+enc(w.slice(-4).join(" "));
-}
-function markIn(q,forms){  // highlight the figure inside the quote, or the whole quote
-  const e=esc(q);
-  for(const f of forms){ if(f && e.includes(f)) return e.replace(f,`<mark>${f}</mark>`); }
-  return `<mark>${e}</mark>`;
-}
-function sourcesHTML(c,v){
-  const fy=esc(c.fy.split(" (")[0]), fd=filed(c), tenk=srcFor(c,/annual report/i)||srcFor(c,/net income/i), q=quotes(c), X=(EXH&&EXH[c.id])||{};
-  if(X.emp&&X.emp.quote) q.emp=X.emp.quote; if(X.med&&X.med.quote) q.med=X.med.quote;
-  const unitNote=x=>x&&x.unit?`<span class="exnote">Dollars in ${esc(x.unit)}. The highlighted figure is the ${fy}; the others are earlier years.</span>`:"";
-  const ar=`${esc(c.name)} annual report (Form 10-K) for the ${fy}${fd?", filed "+fd:""}`;
-  const M=m=>"$"+m.toLocaleString("en-US",{minimumFractionDigits:1,maximumFractionDigits:1})+" million";
-  const ex=[];
-  ex.push(["Net income: "+big(c.ni), X.ni
-    ? `${ar}${where(X.ni)}:<blockquote>${rowQuote(X.ni)}</blockquote>${unitNote(X.ni)}`
-    : `${ar}. Income statement, "Net income" line: <mark>${M(c.ni)}</mark>.`, X.ni?X.ni.link:tenk]);
-  const millions=c.emp>=1e6?(c.emp/1e6).toFixed(1)+" million":"";
-  ex.push([`${us(c)?"U.S. employees":"Employees"}: about ${c.emp.toLocaleString()}`,
-    q.emp?`${ar}${where(X.emp)}:<blockquote>“${markIn(q.emp,[c.emp.toLocaleString(),millions])}”</blockquote>`:`${ar}.`,
-    X.emp?X.emp.link:(q.emp?frag(tenk,q.emp):tenk)]);
-  ex.push(["Profit per employee: about "+money(c.perEmp), `Worked out: ${M(c.ni)} net income ÷ ${c.emp.toLocaleString()} employees.`, ""]);
-  if(c.payout){
-    const parts=[]; if(c.div) parts.push(`dividends paid <mark>${M(c.div)}</mark>`); if(c.buy) parts.push(`stock bought back <mark>${M(c.buy)}</mark>`);
-    const xs=[X.div&&c.div?X.div:null, X.buy&&c.buy?X.buy:null].filter(Boolean);
-    ex.push(["Paid to shareholders: "+big(c.payout), xs.length
-      ? `${ar}${where(xs[0])}:${xs.map(x=>`<blockquote>${rowQuote(x)}</blockquote>`).join("")}${unitNote(xs[0])}${xs.length<parts.length?` Also: ${parts.join(" and ")}.`:""}`
-      : `${ar}. Cash flow statement: ${parts.join(" and ")}.`, xs.length?xs[0].link:srcFor(c,/dividends|buybacks/i)]);
-  }
-  if(v.cur && v.cur*2000<c.med) ex.push(["Median employee pay: "+money(c.med),
-    q.med?`${esc(c.name)} proxy statement${where(X.med)||", CEO pay ratio disclosure"}:<blockquote>“${markIn(q.med,[money(c.med),"$ "+c.med.toLocaleString()])}”</blockquote>`:`${esc(c.name)} proxy statement, CEO pay ratio disclosure: <mark>${money(c.med)}</mark>.`,
-    X.med?X.med.link:(q.med?frag(c.medSrc,q.med):c.medSrc)]);
-  const cost=c.base*c.hours*COST/1e6;
-  ex.push(["Profit kept after the raise: about "+big(keepAfter(c)),
-    `Worked out: ${hr(c.base)} an hour × ${c.emp.toLocaleString()} employees × 1,500 hours a year (a mix of full- and part-time), times 0.82 because the company pays about 8% payroll tax on raises but saves 24% in income tax on them. That costs about ${big(cost)}, leaving about ${big(keepAfter(c))} of ${big(c.ni)}.`, ""]);
-  return `<article class="letter exhibits">
-    <h2>Where these numbers come from</h2>
-    <p class="note">Each figure in the letter, from ${esc(c.name)}'s own reports to the U.S. Securities and Exchange Commission (SEC). Links open the filing; most browsers highlight the quoted passage.</p>
-    ${ex.map(([t,b,u],i)=>`<section class="ex"><h3>${i+1}. ${t}</h3><p>${b}</p>${u?`<p class="exlink"><a href="${u}" rel="noopener">${esc(u.split("#")[0])}</a></p>`:""}</section>`).join("")}
-  </article>`;
-}
-function copyRaise(btn){
-  const c=cur(); if(!c) return;
-  const box=document.getElementById("r-letter");
-  const html=`<div style="font-family:Georgia,serif;font-size:12pt;line-height:1.5">${box.innerHTML
-      .replace(/<span class="fill">/g,'<span style="background:#ffe3a8">')
-      .replace(/<mark>/g,'<mark style="background:#ffe066">')
-      .replace('<article class="letter exhibits">','<hr style="page-break-before:always;break-before:page"><article>')}</div>`;
-  const text=raiseText(c);
-  const done=()=>{const o=btn.textContent;btn.textContent="Copied: paste into email or a document";setTimeout(()=>btn.textContent=o,2200);};
-  if(navigator.clipboard&&window.ClipboardItem){
-    navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([html],{type:"text/html"}),"text/plain":new Blob([text],{type:"text/plain"})})]).then(done).catch(()=>copyText(text,btn,"Copied"));
-  } else copyText(text,btn,"Copied");
-}
-function raiseText(c){
-  const v=rvals(c), plain=t=>t.replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"');
-  const p=raiseParts(c,v,t=>t,t=>t);
-  return plain([
-    `Dear ${v.mgr||"[Manager's name]"},`,"",
-    "I'd like to set up a time to talk about my pay.","",
-    p.intro+" "+p.did,"",
-    p.askLine,"",
-    "I believe the company can afford it.",
-    ...p.facts.map(x=>"- "+x),"",
-    p.cost,"",
-    "Could we find 20 minutes in the next two weeks to talk about it?","",
-    "Thank you,",v.name||"[Your name]","",
-    "------------------------------------------------------------",
-    "WHERE THESE NUMBERS COME FROM",
-    ...[...document.querySelectorAll("#r-letter .ex")].map(sec=>{
-      const a=sec.querySelector(".exlink a"); const t=[...sec.children].filter(x=>!x.classList.contains("exlink")).map(x=>x.innerText.trim()).join("\n");
-      return t+(a?"\n"+a.getAttribute("href"):"")+"\n";
-    })].join("\n"));
-}
-function printLetter(){document.querySelectorAll(".printme").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on #r-letter")||document.querySelector("#company .tabpanel.on #i-sheet")||document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
+function printLetter(){document.querySelectorAll(".printme").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on #i-sheet")||document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
 window.addEventListener("afterprint",()=>document.body.classList.remove("printing-letter"));
 window.addEventListener("hashchange",showCompany);
 if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
