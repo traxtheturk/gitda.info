@@ -102,6 +102,23 @@
   .letter h2{margin-top:0;font-size:28px}
   .letter .note{color:#5b5f57}
   .fill{background:#ffe3a8;padding:0 4px;border-radius:3px}
+  .infosheet .brand{font:800 14px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a6a1f;margin:0 0 6px}
+  .infosheet h2{font-size:34px;line-height:1.15;margin:0 0 10px}
+  .infosheet .lede{font-size:17px;margin:0 0 18px}
+  .infosheet h3{font-size:19px;margin:20px 0 4px}
+  .infosheet p{margin:6px 0}
+  .bignums{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .bignums div{border:2px solid #1d1f1c;border-radius:10px;padding:12px 14px}
+  .bignums b{display:block;font:800 30px system-ui,sans-serif;line-height:1.1}
+  .bignums b a{color:#1d1f1c;text-decoration:none}
+  .bignums span{display:block;font-size:15px;margin-top:4px}
+  .bignums span a{color:#1d1f1c}
+  .infofoot{display:grid;grid-template-columns:1fr 130px;gap:18px;align-items:center;border-top:2px solid #1d1f1c;margin-top:20px;padding-top:12px}
+  .infofoot h3{margin-top:0}
+  .infofoot .srcs{font:13px system-ui,sans-serif;color:#4a4d47}
+  .qr svg{width:130px;height:130px;display:block}
+  .infosheet .talk{margin-top:16px;font-size:17px}
+  @media (max-width:640px){.bignums{grid-template-columns:1fr}.infosheet h2{font-size:26px}.infofoot{grid-template-columns:1fr 96px}.qr svg{width:96px;height:96px}}
     .sources li{margin-bottom:6px;font-size:15px}
   footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 44px;font-size:14px;color:var(--muted)}
   a{color:var(--accent2)}
@@ -612,8 +629,16 @@ function showCompany(){
       </table>
     </div>
     <div class="tabs" role="tablist">
-      <button class="tab${tab==="coworkers"?" on":""}" role="tab" aria-selected="${tab==="coworkers"}" onclick="setTab('coworkers')">Letter to coworkers</button>
-      <button class="tab${tab==="raise"?" on":""}" role="tab" aria-selected="${tab==="raise"}" onclick="setTab('raise')">Ask for a raise</button>
+      ${[["info","The info"],["coworkers","Letter to coworkers"],["raise","Ask for a raise"]].map(([k,l])=>`<button class="tab${tab===k?" on":""}" data-t="${k}" role="tab" aria-selected="${tab===k}" onclick="setTab('${k}')">${l}</button>`).join("")}
+    </div>
+    <div class="tabpanel${tab==="info"?" on":""}" id="tp-info">
+      <p class="note">One page of facts from ${esc(c.name)}'s own reports. No ask, no sign-up. Print it for the break room, or send the link from your phone, when you're both off the clock.</p>
+      <div class="share">
+        <button class="btn sm" onclick="printLetter()">Print or save as PDF</button>
+        <button class="btn ghost sm" onclick="shareInfo(this)">Send the link</button>
+        <button class="btn ghost sm" onclick="copyText(infoText(cur()),this,'Copied')">Copy as a text message</button>
+      </div>
+      <div id="i-sheet">${infoHTML(c)}</div>
     </div>
     <div class="tabpanel${tab==="coworkers"?" on":""}" id="tp-coworkers">
     <p class="note">${template
@@ -628,16 +653,62 @@ function showCompany(){
     <h3>Sources</h3>
     <ul class="sources">${(c.checks||[]).map(q=>`<li>Checked: “${esc(q)}”</li>`).join("")}${c.sources.map(([t,u])=>`<li><a href="${u}" rel="noopener">${esc(t)}</a></li>`).join("")}<li><a href="${c.medSrc}" rel="noopener">Proxy statement: median ${c.medScope==="U.S."?"U.S. ":""}employee pay ${money(c.med)} (${esc(c.medYear)})</a></li></ul>`;
   ["r-name","r-mgr","r-title","r-years","r-cur","r-ask","r-did"].forEach(id=>document.getElementById(id).addEventListener("input",()=>drawRaise(c)));
-  drawRaise(c); loadEx().then(()=>drawRaise(c));
+  drawRaise(c); drawInfo(c); loadEx().then(()=>{drawRaise(c);drawInfo(c);});
   box.scrollIntoView({behavior:"smooth"});
 }
 /* ---- Ask for a raise: one person's letter to their manager ---- */
-let tab="coworkers";
+let tab="info";
 function setTab(t){
   tab=t;
-  document.querySelectorAll("#company .tab").forEach(b=>{const on=b.textContent.startsWith(t==="raise"?"Ask":"Letter");b.classList.toggle("on",on);b.setAttribute("aria-selected",on);});
-  document.getElementById("tp-coworkers").classList.toggle("on",t==="coworkers");
-  document.getElementById("tp-raise").classList.toggle("on",t==="raise");
+  document.querySelectorAll("#company .tab").forEach(b=>{const on=b.dataset.t===t;b.classList.toggle("on",on);b.setAttribute("aria-selected",on);});
+  ["info","coworkers","raise"].forEach(k=>document.getElementById("tp-"+k).classList.toggle("on",t===k));
+}
+/* ---- The info: a one-page fact sheet for the break room ---- */
+function siteUrl(c){return "https://gitda.info/#"+c.id;}
+function infoHTML(c){
+  const X=(EXH&&EXH[c.id])||{}, fy=esc(c.fy.split(" (")[0]);
+  const L=(t,x,u)=>{const h=(x&&x.link)||u; return h?`<a href="${h}" rel="noopener">${t}</a>`:t;};
+  const pg=(label,x)=>x&&x.page?`${label} p. ${esc(x.page)}`:label;
+  const boxes=[
+    [L(big(c.ni),X.ni,srcFor(c,/net income/i)), `profit in the ${fy}`],
+    [L(money(c.perEmp),X.ni,srcFor(c,/net income/i)), `profit for each of its about ${L(c.emp.toLocaleString(),X.emp,srcFor(c,/annual report/i))} ${us(c)}employees`],
+  ];
+  if(c.payout) boxes.push([L(big(c.payout),X.buy||X.div,srcFor(c,/dividends|buybacks/i)), `paid to shareholders that year (${payoutParts(c)})`]);
+  if(c.med) boxes.push([L(money(c.med),X.med,c.medSrc), `median ${c.medScope==="U.S."?"U.S. ":""}employee pay (${esc(c.medYear)}): half of employees make less`]);
+  const srcs=[pg("Profit: annual report (10-K)",X.ni), pg("Employees: 10-K",X.emp), c.payout?pg("Shareholder payouts: 10-K",X.buy||X.div):"", c.med?pg("Median pay: proxy statement",X.med):""].filter(Boolean);
+  return `<article class="letter infosheet">
+    <p class="brand">git da info</p>
+    <h2>${esc(c.name)} made ${big(c.ni)} in profit in its latest year.</h2>
+    <p class="lede">Here's what the company reported about its money and the people who earn it. Every number is from ${esc(c.name)}'s own reports to the U.S. Securities and Exchange Commission (SEC).</p>
+    <div class="bignums">${boxes.map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join("")}</div>
+    <h3>What could that pay for?</h3>
+    <p>By our math from those same reports, ${esc(c.name)} could raise every ${us(c)}employee's pay by <strong>${hr(c.base)} an hour</strong> and still keep about <strong>${big(keepAfter(c))}</strong> a year in profit.</p>
+    <h3>It's OK to talk about this</h3>
+    <p>Federal law protects most workers' right to talk with each other about pay and working conditions. Keep it to breaks and off the clock.</p>
+    <div class="infofoot">
+      <div><h3>Check it yourself</h3><p>Scan the code, or go to <strong>gitda.info/#${esc(c.id)}</strong>, for the math and a link to the exact page of each filing.</p><p class="srcs">${srcs.map(esc).join(" · ")}</p></div>
+      <div class="qr" id="i-qr" aria-label="QR code for ${esc(siteUrl(c))}"></div>
+    </div>
+    <p class="talk">Want to talk about it? <span class="fill">____________________</span></p>
+  </article>`;
+}
+function infoText(c){
+  let t=`${c.name} made ${big(c.ni)} in profit in its latest year (${c.fy.split(" (")[0]}). That's about ${money(c.perEmp)} for each of its ~${c.emp.toLocaleString()} ${us(c)}employees.`;
+  if(c.payout) t+=` It paid ${big(c.payout)} to shareholders.`;
+  if(c.med) t+=` Median employee pay: ${money(c.med)}.`;
+  return t+` All from the company's own SEC filings, page by page: ${siteUrl(c)}`;
+}
+function shareInfo(btn){
+  const c=cur(); if(!c) return;
+  if(navigator.share) navigator.share({title:`${c.name}: git da info`,text:infoText(c).replace(" "+siteUrl(c),""),url:siteUrl(c)}).catch(()=>{});
+  else copyText(siteUrl(c),btn,"Link copied");
+}
+let QRLIB=null;
+function loadQR(){ return QRLIB||(QRLIB=new Promise(r=>{const s=document.createElement("script");s.src="qrcode.js";s.onload=()=>r(window.qrcode);s.onerror=()=>r(null);document.head.appendChild(s);})); }
+function drawInfo(c){
+  const box=document.getElementById("i-sheet"); if(!box) return;
+  box.innerHTML=infoHTML(c);
+  loadQR().then(q=>{const el=document.getElementById("i-qr"); if(!q||!el) return; const g=q(0,"M"); g.addData(siteUrl(c)); g.make(); el.innerHTML=g.createSvgTag({cellSize:4,margin:0,scalable:true});});
 }
 function srcFor(c,re){const s=(c.sources||[]).find(([t])=>re.test(t));return s?s[1]:(c.sources&&c.sources[0]?c.sources[0][1]:"");}
 function raiseForm(c){
@@ -790,7 +861,7 @@ function raiseText(c){
       return t+(a?"\n"+a.getAttribute("href"):"")+"\n";
     })].join("\n"));
 }
-function printLetter(){document.querySelectorAll(".printme").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on #r-letter")||document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
+function printLetter(){document.querySelectorAll(".printme").forEach(l=>l.classList.remove("printme"));const l=document.querySelector("#company .tabpanel.on #r-letter")||document.querySelector("#company .tabpanel.on #i-sheet")||document.querySelector("#company .tabpanel.on .letter");if(l)l.classList.add("printme");document.body.classList.add("printing-letter");window.print();setTimeout(()=>document.body.classList.remove("printing-letter"),500);}
 window.addEventListener("afterprint",()=>document.body.classList.remove("printing-letter"));
 window.addEventListener("hashchange",showCompany);
 if(ranked.some(c=>c.id===location.hash.slice(1))) showCompany();
